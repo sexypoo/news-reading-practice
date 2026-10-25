@@ -120,3 +120,4 @@ td.num { font-family: var(--mono); font-variant-numeric: tabular-nums; white-spa
   .panel { padding: 16px; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.weak { display: block; margin-top: 6px; color: var(--muted); }

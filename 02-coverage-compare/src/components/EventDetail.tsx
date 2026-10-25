@@ -1,6 +1,6 @@
 import type { StoryEvent } from "../../pipeline/types.ts";
 import { SIDE_NAME, sideOf, type Outlet, type Side, type Tally } from "../lib/coverage.ts";
-import { fmtRange, fmtTime, pct } from "../lib/format.ts";
+import { fmtDate, fmtRange, fmtTime, pct } from "../lib/format.ts";
 import { Bar, Chip } from "./Bar.tsx";
 
 const COLS: Side[] = ["L", "C", "R", "U"];
@@ -39,6 +39,9 @@ export function EventDetail({ ev, t, outlets, headingId }: { ev: StoryEvent; t: 
       {t.blind && (
         <div className="callout" role="note">
           <b>블라인드스팟</b> · {blindName} 성향 매체는 이 사건을 거의 다루지 않았어요. {blindName} 쪽 매체만 본다면 이 뉴스를 모르고 지나쳤을 가능성이 큽니다.
+          {t.pool[t.blind] < 4 && (
+            <span className="weak"> 다만 판정 근거가 된 {blindName} 매체가 {t.pool[t.blind]}곳뿐이라 신호가 약합니다.</span>
+          )}
         </div>
       )}
 
@@ -52,7 +55,7 @@ export function EventDetail({ ev, t, outlets, headingId }: { ev: StoryEvent; t: 
                 {items.map(a => (
                   <li key={a.id}>
                     <a href={a.link} target="_blank" rel="noopener noreferrer" className="head-title">{a.title}</a>
-                    <span className="head-meta">{byId.get(a.outletId)?.name ?? a.outletId}{a.publishedAt ? ` · ${fmtTime(a.publishedAt)}` : " · 시각 정보 없음"}</span>
+                    <span className="head-meta">{byId.get(a.outletId)?.name ?? a.outletId}{a.publishedAt ? ` · ${a.dateOnly ? fmtDate(a.publishedAt) : fmtTime(a.publishedAt)}` : " · 시각 정보 없음"}</span>
                   </li>
                 ))}
               </ul>

@@ -56,14 +56,18 @@ export function parseFeed(xml: string, outletId: string, seenAt: string): Articl
     const link = cleanLink(it.link ?? it.guid);
     if (!title || !link.startsWith("http")) return [];
     // 국민일보 피드처럼 지면 발행일을 미리 적어 미래 시각이 오는 경우가 있어, 수집 시각보다 1시간 넘게 뒤면 버린다.
-    const date = parseDate(it.pubDate ?? it["dc:date"]);
-    const publishedAt = date && Date.parse(date) - Date.parse(seenAt) > 3600e3 ? null : date;
+    let date = parseDate(it.pubDate ?? it["dc:date"]);
+    if (date && Date.parse(date) - Date.parse(seenAt) > 3600e3) date = null;
+    // 한겨레 피드는 날짜가 없다. 설명 속 사진 주소(…/2026/1025/…)에 있는 날짜를 일 단위로 쓴다.
+    const img = date ? null : /\/(20\d\d)\/(\d\d)(\d\d)\//.exec(String(it.description ?? ""));
+    const publishedAt = date ?? (img ? new Date(`${img[1]}-${img[2]}-${img[3]}T00:00:00+09:00`).toISOString() : null);
     return [{
       id: hashId(link),
       outletId,
       title,
       link,
       publishedAt,
+      ...(img ? { dateOnly: true } : {}),
       seenAt,
       source: "rss" as const,
     }];

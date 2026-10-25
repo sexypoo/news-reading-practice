@@ -7,6 +7,7 @@ export type Article = {
   title: string;
   link: string;
   publishedAt: string | null; // 피드에 날짜가 없으면 null
+  dateOnly?: boolean; // 날짜만 알고 시각은 모름(한겨레)
   seenAt: string; // 처음 수집한 시각
   source: "rss" | "bigkinds";
 };
