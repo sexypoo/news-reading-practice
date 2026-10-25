@@ -1,0 +1,19 @@
+[
+  { "id": "chosun", "name": "조선일보", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "donga", "name": "동아일보", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "hani", "name": "한겨레", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "khan", "name": "경향신문", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "kmib", "name": "국민일보", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "segye", "name": "세계일보", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "seoul", "name": "서울신문", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "hankyung", "name": "한국경제", "type": "신문", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "yna", "name": "연합뉴스", "type": "통신", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "newsis", "name": "뉴시스", "type": "통신", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "sbs", "name": "SBS", "type": "방송", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "jtbc", "name": "JTBC", "type": "방송", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "mbn", "name": "MBN", "type": "방송", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "tvchosun", "name": "TV조선", "type": "방송", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "ohmynews", "name": "오마이뉴스", "type": "인터넷", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "pressian", "name": "프레시안", "type": "인터넷", "lean": null, "leanSource": [], "status": "draft" },
+  { "id": "mediatoday", "name": "미디어오늘", "type": "인터넷", "lean": null, "leanSource": [], "status": "draft" }
+]

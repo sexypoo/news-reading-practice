@@ -1,0 +1,23 @@
+# RSS는 매체마다 최근 기사 수십 건만 보여 주므로, 자주 모아 쌓아야 "보도 안 함" 판정이 정확해진다.
+# 3시간마다 수집해 data/*.json이 바뀌면 커밋한다. (저장소 Settings → Actions → Workflow permissions를 "Read and write"로)
+name: collect
+on:
+  schedule: [{ cron: "15 */3 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run collect
+      - run: |
+          git config user.name "collect-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: RSS 수집 $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
