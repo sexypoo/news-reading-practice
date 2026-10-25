@@ -1,0 +1,22 @@
+/* 프레임 랩 공통 디자인 토큰 (프로토타입에서 가져옴). 각 프로젝트는 이 파일을 복사해서 쓴다.
+   성향 색은 정당 색(빨강·파랑)을 일부러 피한다: 보라 = 진보, 황토 = 보수, 회색 = 중도. */
+:root {
+  --paper: #f2f3f7; --surface: #ffffff; --ink: #181a28; --muted: #5b5f76; --line: #d8dae5; --soft: #e8e9f1;
+  --l2: #5b3fc4; --l1: #9d8be3; --c0: #8a8d9e; --r1: #e2b46a; --r2: #b46e10;
+  --marker: #ffe066; --marker-ink: #181a28; --good: #1f7a4d; --bad: #b3342b;
+  --display: "Gowun Batang", "Nanum Myeongjo", "AppleMyungjo", serif;
+  --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #11121b; --surface: #1a1c29; --ink: #e8e9f2; --muted: #9b9eb5; --line: #2d3042; --soft: #232535;
+  --l2: #9b84f2; --l1: #6b5aa8; --c0: #7d8094; --r1: #8f6a2e; --r2: #e3a447;
+  --marker: rgba(255, 210, 60, .38); --marker-ink: #fff6d6; --good: #4cc68a; --bad: #f07a70;
+  color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --paper: #11121b; --surface: #1a1c29; --ink: #e8e9f2; --muted: #9b9eb5; --line: #2d3042; --soft: #232535;
+  --l2: #9b84f2; --l1: #6b5aa8; --c0: #7d8094; --r1: #8f6a2e; --r2: #e3a447;
+  --marker: rgba(255, 210, 60, .38); --marker-ink: #fff6d6; --good: #4cc68a; --bad: #f07a70;
+  color-scheme: dark;
+}

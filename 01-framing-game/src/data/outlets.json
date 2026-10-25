@@ -1,0 +1,33 @@
+{
+  "status": "draft",
+  "method": "출처마다 진보 = -2, 진보·보수 어느 목록에도 없음 = 0, 보수 = +2로 바꾼 뒤 평균한다. 평균이 0보다 작으면 '진보 성향', 크면 '보수 성향'으로 부른다. 출처가 없는 매체는 lean을 null로 두고 게임의 정답 판정에 쓰지 않는다.",
+  "sources": [
+    {
+      "id": "underscore-lit",
+      "label": "언더스코어 연구진 · 문헌/웹 문서 기반 분류",
+      "detail": "언론 관련 문헌과 웹 문서를 참고해 연구진이 빅카인즈 수록 언론사를 진보·중도·보수로 직접 분류. 진보: 한겨레, 경향신문, MBC, 아주경제 / 보수: 조선일보, 중앙일보, 동아일보, 한국경제, 서울경제, 국민일보, 세계일보, 매일신문.",
+      "citation": "언더스코어, 「언론의 여론조사 보도, 왜 주의해서 살펴봐야 할까?」, 빅카인즈 이슈 리포트(분석 기간 2021.11~2022.3)",
+      "url": "https://www.bigkinds.or.kr/media/issueReportDetail.do?pageNm=7"
+    },
+    {
+      "id": "underscore-expert",
+      "label": "언더스코어 연구진 · 전문가 설문 분류",
+      "detail": "언론·연구 분야 전문가 10명이 매체별로 1(매우 진보)~5(매우 보수) 점수를 매긴 평균을 2.5·3.5에서 나눔(보고서 스스로 '임의적' 분기점이라고 밝힘). 진보: 한겨레, 경향신문, KBS, MBC, YTN / 보수: 조선일보, 중앙일보, 동아일보, 한국경제, 서울경제, 헤럴드경제, 아시아경제, 국민일보, 세계일보, 문화일보, 머니투데이, 영남일보.",
+      "citation": "같은 보고서, 전문가 설문 방식",
+      "url": "https://www.bigkinds.or.kr/media/issueReportDetail.do?pageNm=7"
+    }
+  ],
+  "caveats": [
+    "두 분류 모두 2022년 대선 무렵에 만들어졌다. 그 뒤 정권이 바뀌었고, 매체의 논조는 시기와 사안에 따라 달라질 수 있다.",
+    "세 단계(진보·중도·보수) 분류라서 '얼마나' 진보·보수인지는 알 수 없다. -2/+2는 강도가 아니라 방향만 뜻한다.",
+    "보고서는 중도 언론사 목록을 따로 밝히지 않는다. 연합뉴스는 이 보고서에 언급되지 않아 성향 값을 비워 두었다.",
+    "언론사 전체 성향이 기사 한 건의 제목을 결정하지 않는다. 이 게임의 정답은 '제목의 성향'이 아니라 '그 제목을 낸 매체가 어느 쪽으로 분류되는가'이다."
+  ],
+  "outlets": [
+    { "id": "hani", "name": "한겨레", "type": "신문", "lean": -2, "leanSource": ["underscore-lit: 진보", "underscore-expert: 진보"], "status": "draft" },
+    { "id": "khan", "name": "경향신문", "type": "신문", "lean": -2, "leanSource": ["underscore-lit: 진보", "underscore-expert: 진보"], "status": "draft" },
+    { "id": "chosun", "name": "조선일보", "type": "신문", "lean": 2, "leanSource": ["underscore-lit: 보수", "underscore-expert: 보수"], "status": "draft" },
+    { "id": "donga", "name": "동아일보", "type": "신문", "lean": 2, "leanSource": ["underscore-lit: 보수", "underscore-expert: 보수"], "status": "draft" },
+    { "id": "yna", "name": "연합뉴스", "type": "통신", "lean": null, "leanSource": [], "status": "draft" }
+  ]
+}

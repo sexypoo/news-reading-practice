@@ -1,0 +1,17 @@
+[
+  { "outlet": "hani", "section": "politics", "url": "https://www.hani.co.kr/rss/politics/" },
+  { "outlet": "hani", "section": "economy", "url": "https://www.hani.co.kr/rss/economy/" },
+  { "outlet": "hani", "section": "society", "url": "https://www.hani.co.kr/rss/society/" },
+  { "outlet": "khan", "section": "politics", "url": "https://www.khan.co.kr/rss/rssdata/politic_news.xml" },
+  { "outlet": "khan", "section": "economy", "url": "https://www.khan.co.kr/rss/rssdata/economy_news.xml" },
+  { "outlet": "khan", "section": "society", "url": "https://www.khan.co.kr/rss/rssdata/society_news.xml" },
+  { "outlet": "chosun", "section": "politics", "url": "https://www.chosun.com/arc/outboundfeeds/rss/category/politics/?outputType=xml" },
+  { "outlet": "chosun", "section": "economy", "url": "https://www.chosun.com/arc/outboundfeeds/rss/category/economy/?outputType=xml" },
+  { "outlet": "chosun", "section": "society", "url": "https://www.chosun.com/arc/outboundfeeds/rss/category/national/?outputType=xml" },
+  { "outlet": "donga", "section": "politics", "url": "https://rss.donga.com/politics.xml" },
+  { "outlet": "donga", "section": "economy", "url": "https://rss.donga.com/economy.xml" },
+  { "outlet": "donga", "section": "society", "url": "https://rss.donga.com/national.xml" },
+  { "outlet": "yna", "section": "politics", "url": "https://www.yna.co.kr/rss/politics.xml" },
+  { "outlet": "yna", "section": "economy", "url": "https://www.yna.co.kr/rss/economy.xml" },
+  { "outlet": "yna", "section": "society", "url": "https://www.yna.co.kr/rss/society.xml" }
+]
