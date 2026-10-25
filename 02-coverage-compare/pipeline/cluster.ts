@@ -4,7 +4,8 @@ import { hashId } from "./rss.ts";
 // 같은 사건 묶기: 제목을 글자 2-gram으로 쪼개 TF-IDF 벡터를 만들고, 코사인 유사도로 평균 연결(average-link)
 // 군집화를 한다. 한국어는 띄어쓰기·조사 변화가 많아 단어보다 2-gram이 같은 사건의 제목을 더 잘 잇는다.
 
-export const CLUSTER_DEFAULTS = { threshold: 0.15, minOutlets: 3, maxGapHours: 48 };
+// threshold: 같은 사건으로 묶는 기준. topicThreshold: 같은 큰 주제(예: 김정은 방중의 여러 국면)로 묶는 느슨한 기준.
+export const CLUSTER_DEFAULTS = { threshold: 0.15, topicThreshold: 0.08, minOutlets: 3, maxGapHours: 48 };
 
 // 제목에 자주 쓰는 한자 약칭을 한글로 풀어 다른 매체 제목과 이어지게 한다.
 const HANJA: Record<string, string> = {
@@ -61,7 +62,7 @@ function cosine(a: Vec, b: Vec): number {
 }
 
 export function clusterArticles(articles: Article[], opts = CLUSTER_DEFAULTS): StoryEvent[] {
-  const { threshold, minOutlets, maxGapHours } = opts;
+  const { threshold, topicThreshold, minOutlets, maxGapHours } = opts;
   const ws = articles.map(a => words(a.title));
   const vecs = tfidf(ws.map(grams));
   const times = articles.map(timeOf);
@@ -76,12 +77,14 @@ export function clusterArticles(articles: Article[], opts = CLUSTER_DEFAULTS): S
       const dated = articles[i].publishedAt && articles[j].publishedAt;
       if (dated && Math.abs(times[i] - times[j]) > maxGapHours * 3600e3) continue;
       const s = cosine(vecs[i], vecs[j]);
-      if (s >= threshold) sim.set(key(i, j), s);
+      if (s >= topicThreshold) sim.set(key(i, j), s);
     }
   }
 
   // 평균 연결 군집화: 평균 유사도가 가장 높은 두 묶음을 임계값 아래로 떨어질 때까지 합친다.
+  // threshold에서 멈춘 상태를 사건으로 저장해 두고, topicThreshold까지 더 합쳐 주제를 만든다.
   const members = new Map<number, number[]>(Array.from({ length: n }, (_, i) => [i, [i]]));
+  let eventMembers: number[][] | null = null;
   for (;;) {
     let best = -1, bi = -1, bj = -1;
     sim.forEach((sum, k) => {
@@ -89,7 +92,8 @@ export function clusterArticles(articles: Article[], opts = CLUSTER_DEFAULTS): S
       const avg = sum / (members.get(i)!.length * members.get(j)!.length);
       if (avg > best) { best = avg; bi = i; bj = j; }
     });
-    if (best < threshold) break;
+    if (best < threshold && !eventMembers) eventMembers = [...members.values()].map(m => [...m]);
+    if (best < topicThreshold) break;
     // bj를 bi에 합치고, bj와 이어져 있던 간선 합을 bi 쪽으로 옮긴다.
     const moved: [number, number][] = [];
     sim.forEach((sum, k) => {
@@ -108,9 +112,14 @@ export function clusterArticles(articles: Article[], opts = CLUSTER_DEFAULTS): S
   const wordDf = new Map<string, number>();
   ws.forEach(w => new Set(w).forEach(x => wordDf.set(x, (wordDf.get(x) ?? 0) + 1)));
 
+  eventMembers ??= [...members.values()];
+  const topicOf = new Map<number, number[]>();
+  members.forEach(m => m.forEach(i => topicOf.set(i, m)));
+
   const events: StoryEvent[] = [];
-  members.forEach(idx => {
+  eventMembers.forEach(idx => {
     const outletIds = [...new Set(idx.map(i => articles[i].outletId))];
+    const topicOutlets = new Set(topicOf.get(idx[0])!.map(i => articles[i].outletId));
     if (outletIds.length < minOutlets) return;
     // 대표 제목: 묶음 안 다른 기사들과 평균 유사도가 가장 높은 제목(메도이드)
     let medoid = idx[0], bestAvg = -1;
@@ -134,6 +143,7 @@ export function clusterArticles(articles: Article[], opts = CLUSTER_DEFAULTS): S
       firstAt: new Date(timeOf(sorted[0])).toISOString(),
       lastAt: new Date(timeOf(sorted[sorted.length - 1])).toISOString(),
       outletIds,
+      relatedOutletIds: [...topicOutlets].filter(o => !outletIds.includes(o)),
       articles: sorted,
     });
   });

@@ -19,13 +19,15 @@ export type StoryEvent = {
   firstAt: string;
   lastAt: string;
   outletIds: string[];
+  // 이 사건 묶음에는 없지만, 같은 큰 주제의 다른 묶음에서 관련 기사를 낸 매체
+  relatedOutletIds: string[];
   articles: Article[];
 };
 
 export type EventsFile = {
   generatedAt: string;
   window: { from: string; to: string };
-  method: { similarity: string; threshold: number; minOutlets: number; maxGapHours: number };
+  method: { similarity: string; threshold: number; topicThreshold: number; minOutlets: number; maxGapHours: number };
   feeds: { outletId: string; url: string; ok: boolean; items: number; error?: string }[];
   articleCount: number;
   // 매체별로 수집된 기사의 시간 범위. 사건이 시작되기 전부터 기사가 모여 있어야 "보도하지 않음"이라고 말할 수 있다.

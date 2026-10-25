@@ -1,6 +1,7 @@
 import { XMLParser } from "fast-xml-parser";
 import type { Article } from "./types.ts";
 import type { Feed } from "./feeds.ts";
+import { fetchMbc } from "./mbc.ts";
 
 const parser = new XMLParser({ ignoreAttributes: true, processEntities: true, htmlEntities: true, trimValues: true });
 
@@ -84,7 +85,7 @@ export async function fetchFeed(feed: Feed, seenAt: string, timeoutMs = 15000) {
 }
 
 export async function fetchAll(feeds: Feed[], seenAt = new Date().toISOString()) {
-  const results = await Promise.allSettled(feeds.map(f => fetchFeed(f, seenAt)));
+  const results = await Promise.allSettled(feeds.map(f => (f.kind === "mbc" ? fetchMbc(seenAt) : fetchFeed(f, seenAt))));
   const report = results.map((r, i) => ({
     outletId: feeds[i].outletId,
     url: feeds[i].url,

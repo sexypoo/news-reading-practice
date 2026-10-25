@@ -8,6 +8,7 @@ const COLS: Side[] = ["L", "C", "R", "U"];
 export function EventDetail({ ev, t, outlets, headingId }: { ev: StoryEvent; t: Tally; outlets: Outlet[]; headingId: string }) {
   const byId = new Map(outlets.map(o => [o.id, o]));
   const missing = outlets.filter(o => t.status[o.id] === "missing");
+  const related = outlets.filter(o => t.status[o.id] === "related");
   const unknown = outlets.filter(o => t.status[o.id] === "unknown");
   const groups = COLS.map(s => ({ s, items: ev.articles.filter(a => sideOf(byId.get(a.outletId)?.lean ?? null) === s) })).filter(g => g.items.length);
   const blindName = t.blind ? SIDE_NAME[t.blind] : "";
@@ -32,7 +33,7 @@ export function EventDetail({ ev, t, outlets, headingId }: { ev: StoryEvent; t: 
           {t.counts.U > 0 && <span>분류 없음 {t.counts.U}곳</span>}
         </div>
         <p className="rates">
-          보도율: 진보 매체 {t.pool.L}곳 중 {t.counts.L}곳({pct(t.rate.L)}) · 보수 매체 {t.pool.R}곳 중 {t.counts.R}곳({pct(t.rate.R)})
+          보도율(관련 기사 포함): 진보 매체 {t.pool.L}곳 중 {t.reach.L}곳({pct(t.rate.L)}) · 보수 매체 {t.pool.R}곳 중 {t.reach.R}곳({pct(t.rate.R)})
         </p>
       </section>
 
@@ -63,6 +64,14 @@ export function EventDetail({ ev, t, outlets, headingId }: { ev: StoryEvent; t: 
           ))}
         </div>
       </section>
+
+      {related.length > 0 && (
+        <section className="outlet-group" aria-label="관련 기사를 낸 매체">
+          <span className="label">다른 묶음에서 관련 기사를 낸 매체 ({related.length})</span>
+          <div className="outlets">{related.map(o => <Chip key={o.id} side={sideOf(o.lean)}>{o.name}</Chip>)}</div>
+          <p className="muted small">같은 큰 주제를 다른 각도로 다룬 기사가 있는 매체예요. 블라인드스팟 판정에서는 보도한 것으로 셉니다.</p>
+        </section>
+      )}
 
       <section className="outlet-group" aria-label="보도하지 않은 매체">
         <span className="label">보도하지 않은 매체 ({missing.length})</span>

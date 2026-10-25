@@ -4,20 +4,23 @@
     "citation": "빅카인즈(한국언론진흥재단) × 언더스코어, 「언론의 여론조사 보도, 왜 주의해서 살펴봐야 할까?」 BIG KINDS 이슈 리포트 (분석 기간 2021.11–2022.3), 각주 3",
     "url": "https://www.bigkinds.or.kr/media/issueReportDetail.do?pageNm=7",
     "scale": "언론·리서치 종사자 10명의 5점 척도 평균을 2.5·3.5에서 끊은 3단계(진보/중도/보수). 언론사별 평균값은 공개되지 않음",
-    "note": "환산: 5점 척도(1~5)를 −2~+2로 옮기면 '진보' 구간은 −0.5 미만, '보수' 구간은 +0.5 초과다. 평균값이 없어 구간의 대표값 '다소 진보(−1)'·'다소 보수(+1)'를 쓴다. 2026-10-25 원문에서 분류 목록 확인."
+    "note": "2021–22년 조사라 지금 지형과 다를 수 있다. 환산: 5점 척도(1~5)를 −2~+2로 옮기면 '진보' 구간은 −0.5 미만, '보수' 구간은 +0.5 초과다. 평균값이 공개되지 않아 구간의 대표값 '다소 진보(−1)'·'다소 보수(+1)'를 쓴다. 2026-10-25 원문에서 분류 목록 확인.",
+    "appliesTo": "신문·통신·인터넷"
   },
   {
     "id": "gallup-2025q4",
     "citation": "한국갤럽, 「한국인이 즐겨보는 뉴스 채널 2013–2025」 갤럽리포트 (2026.1.15), 8–9쪽 '주요 뉴스 채널 선호 집단별 프로파일 – 성향별'",
     "url": "https://www.gallup.co.kr/dir/GallupReport/GallupReport(20260115)_%EB%89%B4%EC%8A%A4%EC%B1%84%EB%84%90.pdf",
     "scale": "각 채널을 가장 즐겨 보는 사람들의 자기 보고 정치 성향 구성(보수·중도·진보 %). 2025년 10–12월 전화조사, 전국 18세 이상 3,001명",
-    "note": "방송사의 논조가 아니라 시청자 구성이다. 환산: (채널 선호자의 보수% − 진보%) − (전체 표본의 보수% − 진보% = 28 − 25)을 구해, ±100%p를 ±2로 선형 변환한다. 2026-10-25 원문 표에서 수치 확인."
+    "note": "방송사의 논조가 아니라 시청자 구성이다. 환산: (채널 선호자의 보수% − 진보%) − (전체 표본의 보수% − 진보% = 28 − 25)을 구해, ±100%p를 ±2로 선형 변환한다. 2026-10-25 원문 표에서 수치 확인.",
+    "appliesTo": "방송"
   },
   {
     "id": "mbfc",
     "citation": "Media Bias/Fact Check, 언론사별 Bias Rating 페이지 (조선일보 2026-04-17, 연합뉴스 2025-09-15, JTBC 2026-05-10 갱신)",
     "url": "https://mediabiasfactcheck.com/the-chosun-ilbo/",
     "scale": "미국 민간 평가기관의 편향 점수, 약 −10(좌)~+10(우). 주로 영문판 기사를 평가",
-    "note": "환산: 점수 ÷ 5. 해외·비학술 평가라 다른 근거보다 약하다. 연합뉴스: https://mediabiasfactcheck.com/yonhap-news-agency-bias/ , JTBC: https://mediabiasfactcheck.com/jtbc-news-bias-and-credibility/"
+    "note": "해외·비학술 평가이고 영문판 기사를 주로 보며 일부 매체만 있어, 성향 값 계산에는 쓰지 않고 매체 설명에 참고로만 적는다. 연합뉴스: https://mediabiasfactcheck.com/yonhap-news-agency-bias/ , JTBC: https://mediabiasfactcheck.com/jtbc-news-bias-and-credibility/",
+    "appliesTo": "참고용(값에 반영하지 않음)"
   }
 ]

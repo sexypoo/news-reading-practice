@@ -25,10 +25,11 @@ export const BLIND = {
   minCheckable: 2, // 보도율을 계산할 수 있는(수집 범위가 충분한) 매체가 그쪽에 2곳 이상
 };
 
-export type OutletStatus = "covered" | "missing" | "unknown";
+export type OutletStatus = "covered" | "related" | "missing" | "unknown";
 
 export type Tally = {
-  counts: Record<Side, number>; // 보도한 매체 수
+  counts: Record<Side, number>; // 이 사건 묶음에서 보도한 매체 수(분포 막대)
+  reach: Record<Side, number>; // 보도했거나 같은 주제의 다른 묶음에서 관련 기사를 낸 매체 수(보도율)
   pool: Record<Side, number>; // 판정 가능한 매체 수(보도함 + 보도 안 함)
   rate: Record<"L" | "R", number | null>; // 보도율
   covered: number; // 성향이 분류된 보도 매체 수
@@ -38,6 +39,7 @@ export type Tally = {
 
 export function tally(ev: StoryEvent, outlets: Outlet[], data: EventsFile): Tally {
   const counts: Record<Side, number> = { L: 0, C: 0, R: 0, U: 0 };
+  const reach: Record<Side, number> = { L: 0, C: 0, R: 0, U: 0 };
   const pool: Record<Side, number> = { L: 0, C: 0, R: 0, U: 0 };
   const status: Record<string, OutletStatus> = {};
   const okFeeds = new Set(data.feeds.filter(f => f.ok).map(f => f.outletId));
@@ -46,6 +48,14 @@ export function tally(ev: StoryEvent, outlets: Outlet[], data: EventsFile): Tall
     if (ev.outletIds.includes(o.id)) {
       status[o.id] = "covered";
       counts[s]++;
+      reach[s]++;
+      pool[s]++;
+      continue;
+    }
+    // 한 사건이 여러 묶음으로 쪼개질 수 있어, 같은 주제의 다른 묶음에 기사가 있으면 "보도 안 함"으로 세지 않는다.
+    if (ev.relatedOutletIds.includes(o.id)) {
+      status[o.id] = "related";
+      reach[s]++;
       pool[s]++;
       continue;
     }
@@ -55,7 +65,7 @@ export function tally(ev: StoryEvent, outlets: Outlet[], data: EventsFile): Tall
     status[o.id] = checkable ? "missing" : "unknown";
     if (checkable) pool[s]++;
   }
-  const rateOf = (s: "L" | "R") => (pool[s] >= BLIND.minCheckable ? counts[s] / pool[s] : null);
+  const rateOf = (s: "L" | "R") => (pool[s] >= BLIND.minCheckable ? reach[s] / pool[s] : null);
   const rate = { L: rateOf("L"), R: rateOf("R") };
   const covered = counts.L + counts.C + counts.R;
   let blind: Tally["blind"] = null;
@@ -63,7 +73,7 @@ export function tally(ev: StoryEvent, outlets: Outlet[], data: EventsFile): Tall
     if (rate.L < BLIND.lowRate && rate.R >= BLIND.highRate) blind = "L";
     else if (rate.R < BLIND.lowRate && rate.L >= BLIND.highRate) blind = "R";
   }
-  return { counts, pool, rate, covered, blind, status };
+  return { counts, reach, pool, rate, covered, blind, status };
 }
 
 export const describe = (t: Tally) =>

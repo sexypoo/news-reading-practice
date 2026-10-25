@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-10-25T19:17:19.112Z",
+ "updatedAt": "2026-10-25T21:49:47.965Z",
  "feeds": [
   {
    "outletId": "chosun",
@@ -59,7 +59,7 @@
    "outletId": "newsis",
    "url": "https://newsis.com/RSS/politics.xml",
    "ok": true,
-   "items": 48
+   "items": 55
   },
   {
    "outletId": "sbs",
@@ -72,6 +72,18 @@
    "url": "https://news-ex.jtbc.co.kr/v1/get/rss/section/politics",
    "ok": true,
    "items": 17
+  },
+  {
+   "outletId": "mbc",
+   "url": "https://imnews.imbc.com/news/2026/politics/",
+   "ok": true,
+   "items": 96
+  },
+  {
+   "outletId": "yonhaptv",
+   "url": "http://www.yonhapnewstv.co.kr/category/news/politics/feed/",
+   "ok": true,
+   "items": 11
   },
   {
    "outletId": "mbn",
@@ -139,6 +151,15 @@
    "link": "https://www.chosun.com/politics/politics_general/2026/10/25/E6VAU7IPHVDEFDAYCK7LTM3M4M/",
    "publishedAt": "2026-10-24T23:03:16.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1e89lcn",
+   "outletId": "chosun",
+   "title": "[단독] 한미 관계, 민간까지 삐걱… 4명 중 1명 비자 거부 당해",
+   "link": "https://www.chosun.com/politics/politics_general/2026/10/26/VHVX3YKCFZGNFLNLOTOQPIUILQ/",
+   "publishedAt": "2026-10-25T20:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -256,6 +277,15 @@
    "link": "https://www.chosun.com/politics/politics_general/2026/10/23/CCOYS2IG7BBDFK5FXEQDXFSNAY/",
    "publishedAt": "2026-10-23T05:29:56.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1y30vsl",
+   "outletId": "chosun",
+   "title": "AI엔 ‘정당하다’ 물어본 李… 국민 민심은 ‘품격 없다’ 싸늘",
+   "link": "https://www.chosun.com/politics/politics_general/2026/10/26/LJHPCWUE5FD7TKLXRV37533BN4/",
+   "publishedAt": "2026-10-25T20:53:30.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -556,6 +586,15 @@
    "source": "rss"
   },
   {
+   "id": "129p457",
+   "outletId": "donga",
+   "title": "‘YS의 右형우’ 최형우 前내무장관 별세",
+   "link": "https://www.donga.com/news/People/article/all/20261026/134905885/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "12uzfur",
    "outletId": "donga",
    "title": "해군 최초 ‘1만 시간 무사고’ 비행기록 조종사 탄생",
@@ -628,6 +667,15 @@
    "source": "rss"
   },
   {
+   "id": "1a81mpe",
+   "outletId": "donga",
+   "title": "APEC 3주앞 ‘中 뒷배’ 과시한 김정은, 대미협상 몸값 높이기",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134906047/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "1b4z7d2",
    "outletId": "donga",
    "title": "‘명태균 입’ 안믿은 법원… “유일한 직접증거 明진술 신빙성 약해”",
@@ -664,6 +712,15 @@
    "source": "rss"
   },
   {
+   "id": "1ejbjy5",
+   "outletId": "donga",
+   "title": "이태원 참사 4주기, 유가족 위로",
+   "link": "https://www.donga.com/news/Society/article/all/20261026/134905855/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "1ekofuv",
    "outletId": "donga",
    "title": "외교부, 캄보디아 등 7개국 치안관계자 초청…재외국민 보호 협력",
@@ -688,6 +745,24 @@
    "link": "https://www.donga.com/news/Politics/article/all/20261024/134901075/1",
    "publishedAt": "2026-10-24T07:41:00.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1h7wj80",
+   "outletId": "donga",
+   "title": "‘조희대 탄핵’ 놓고 범여권 갈등 갈수록 격화… 김민석 “국조 포함 차근차근” 조국 “서둘러야”",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134905853/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1jmq5hr",
+   "outletId": "donga",
+   "title": "오세훈 “총선 다가와, 통합에 최선” 2심 무죄에 야권 벌써 들썩",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134906040/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -772,12 +847,75 @@
    "source": "rss"
   },
   {
+   "id": "2u4az0",
+   "outletId": "donga",
+   "title": "해군 최초 ‘1만 시간 무사고’ 조종사 나왔다",
+   "link": "https://www.donga.com/news/People/article/all/20261026/134905909/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "2xqksf",
+   "outletId": "donga",
+   "title": "신압록강대교, 개통 9일만에 北-中 밀착 통로로",
+   "link": "https://www.donga.com/news/Inter/article/all/20261026/134906045/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "30jpes",
+   "outletId": "donga",
+   "title": "법무장관 후보 박균택-양부남 압축, 둘 다 李변호인-檢 출신",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134905857/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "3gh5qz",
+   "outletId": "donga",
+   "title": "김정은, 中가는 트럼프 보란듯 ‘당일치기 방중’",
+   "link": "https://www.donga.com/news/Inter/article/all/20261026/134905992/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "3o0o7h",
+   "outletId": "donga",
+   "title": "김정은 전격 방중으로 ‘사망설’ 또 허위 판명",
+   "link": "https://www.donga.com/news/Inter/article/all/20261026/134906043/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "3t5ij",
+   "outletId": "donga",
+   "title": "靑, ‘코인 과세’ 재유예 가닥 “청년자산 사다리 존중”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261026/134905994/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "5gjiue",
    "outletId": "donga",
    "title": "李 “반도체 주52시간 예외, 새 제도 만들 필요 있나”",
    "link": "https://www.donga.com/news/Politics/article/all/20261023/134899690/2",
    "publishedAt": "2026-10-23T16:40:00.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "5spcbu",
+   "outletId": "donga",
+   "title": "국정원 보고뒤 “김정은, 中리창 만나”… 뒤늦게 “왕후닝으로 변경” 정정 소동",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134906036/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -943,6 +1081,15 @@
    "source": "rss"
   },
   {
+   "id": "sjqa4o",
+   "outletId": "donga",
+   "title": "장동혁 ‘국힘 최장수 대표’… 與 “버티기 장인”",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134906034/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "srtpwj",
    "outletId": "donga",
    "title": "김민석 “수첩 안 찍히겠지 했는데”…장동혁 “국힘답지 않게”",
@@ -958,6 +1105,15 @@
    "link": "https://www.donga.com/news/Politics/article/all/20261025/134904311/1",
    "publishedAt": "2026-10-25T12:24:00.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "udrnf6",
+   "outletId": "donga",
+   "title": "국감 마무리 앞둔 여야, 820조 ‘예산 전쟁’ 시작",
+   "link": "https://www.donga.com/news/Politics/article/all/20261026/134905851/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -985,6 +1141,15 @@
    "link": "https://www.donga.com/news/Politics/article/all/20261023/134899966/2",
    "publishedAt": "2026-10-23T16:40:00.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "x3n02y",
+   "outletId": "donga",
+   "title": "“증시 하락에 코인까지 과세땐…” 청년 반발 우려에 유예 기운듯",
+   "link": "https://www.donga.com/news/Economy/article/all/20261026/134905922/2",
+   "publishedAt": "2026-10-25T19:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -2917,6 +3082,356 @@
    "source": "rss"
   },
   {
+   "id": "109a0ul",
+   "outletId": "mbc",
+   "title": "북한 \"한국, 자체 핵무기 개발한다는 건가\"‥유엔에서 또 남북 '설전'",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860575_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "112zjr0",
+   "outletId": "mbc",
+   "title": "'정의의 여신상'에 오세훈 '활짝'‥민주 \"기이한 행사\"",
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6860472_37004.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "183w60c",
+   "outletId": "mbc",
+   "title": "'초과근무 범벅' 숨진 외교관‥마지막 일주일 봤더니",
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6860595_37004.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1a07dff",
+   "outletId": "mbc",
+   "title": "민주, 장동혁 '국힘 최장수 대표' 기록에 \"버티기 장인\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860537_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1bq5jyb",
+   "outletId": "mbc",
+   "title": "이 대통령 \"2분기 경상수지 흑자, 獨·日 합계 넘어‥큰 기회의 물결\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860573_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1bsi44p",
+   "outletId": "mbc",
+   "title": "[단독] 방사청, LIG D&A 대드론 체계 관련 '방산업체 지정 취소' 검토",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860416_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1g2acjv",
+   "outletId": "mbc",
+   "title": "[통일전망대] '불장식'에 '레드등' 달라진 북한 야경",
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6860479_37004.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1g8qg2a",
+   "outletId": "mbc",
+   "title": "[단독] '방산 비리' LIG에 추가 제재‥'방산업체 지정 취소' 검토",
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6860474_37004.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1g9hg2g",
+   "outletId": "mbc",
+   "title": "\"대법원이 오세훈 진실 밝혀야\", \"특검 억지 기소 사죄\"‥여야 충돌",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860413_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1gbxsq6",
+   "outletId": "mbc",
+   "title": "김정은 위원장 '깜짝' 방중‥의미는?",
+   "link": "https://imnews.imbc.com/replay/2026/nwdesk/article/6860470_37004.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1jgxknt",
+   "outletId": "mbc",
+   "title": "국힘 \"北, '한국 배제' 뚜렷‥李정부, '북한 선의'에만 기대\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860557_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1jimp5c",
+   "outletId": "mbc",
+   "title": "김정은, 당일치기 방중‥\"피로 맺은 친선 영원\"",
+   "link": "https://imnews.imbc.com/replay/2026/nw1200/article/6860532_36967.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1md7ogx",
+   "outletId": "mbc",
+   "title": "여야, '상도동계 핵심' 최형우 전 내무장관 빈소 조문",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860562_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1mzwoqk",
+   "outletId": "mbc",
+   "title": "'사망설' 북한 김정은, 오늘 신압록강대교 건너 방중‥건재 과시",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860448_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1nj4x5k",
+   "outletId": "mbc",
+   "title": "해군 최초 '1만 시간 무사고 비행' 헬기 조종사 탄생",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860530_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1qqim8t",
+   "outletId": "mbc",
+   "title": "'정의의 여신상'에 주먹 '불끈'‥민주 \"기이한 행사\"",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6860502_37012.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1r3cip5",
+   "outletId": "mbc",
+   "title": "'2심 무죄' 오세훈 \"총선 다가와‥당 통합 위해 최선\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860449_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1s5vvdf",
+   "outletId": "mbc",
+   "title": "정점식 \"여당 '조희대 국정조사'는 탄핵 간 보기용 꼼수\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860560_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1vfauwc",
+   "outletId": "mbc",
+   "title": "조국 \"민주, 내부 권력투쟁에 시간 허비‥사법개혁 적기 놓쳐\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860556_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1x8gpku",
+   "outletId": "mbc",
+   "title": "접경지역 폭발음 올해만 9백 회‥불안 고조",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6860390_37012.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1y65st7",
+   "outletId": "mbc",
+   "title": "'사망설' 김정은 전격 방중‥서열 4위 왕후닝 만나",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6860500_37012.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "5vqqcn",
+   "outletId": "mbc",
+   "title": "법무장관 후보에 검사 출신 박균택·양부남 2인 압축‥막판 고심",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860515_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "8x1js5",
+   "outletId": "mbc",
+   "title": "'사망설' 북한 김정은, 공개석상 등장‥\"최강의 군대 건설\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860412_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "9jt5ut",
+   "outletId": "mbc",
+   "title": "'깜짝 방중' 김정은‥\"피로 맺은 친선 영원히 계승\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860508_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "b3k4i4",
+   "outletId": "mbc",
+   "title": "국힘, 법무장관 후보 2인 압축에 \"대통령 죄 지우기 인선\" 비판",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860527_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "cuy5k5",
+   "outletId": "mbc",
+   "title": "민주 \"한동훈 딸 스펙은 짬짜미 의혹투성이\"‥한 \"정치 보복\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860531_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "f35f4o",
+   "outletId": "mbc",
+   "title": "국힘 주진우 \"지난 총선 개표 상황표·개표 결괏값 다른 투표소 41곳\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860545_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "iqxbik",
+   "outletId": "mbc",
+   "title": "김민석, '조희대 탄핵' 묻자 \"국조 포함 차근차근\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860422_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "jfxshn",
+   "outletId": "mbc",
+   "title": "민주, '박정희 포럼' 논란에 \"국힘, 독재 미화 판 깔아\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860414_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "jh4syk",
+   "outletId": "mbc",
+   "title": "이 대통령 \"아시안패러게임 대표팀 한계를 넘은 주인공\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860466_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "n9gn49",
+   "outletId": "mbc",
+   "title": "한 총리 \"이태원 참사 다시 깊이 사과‥진상 명백히 밝혀야\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860467_36911.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "t65082",
+   "outletId": "mbc",
+   "title": "민주 \"대법원장 권한 비대‥해결 가능한 부분 따박따박 추진\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860576_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "uuv4ah",
+   "outletId": "mbc",
+   "title": "민주 \"대북 압박만 외쳐서는 안 돼‥국힘, 적반하장식 정쟁 멈춰야\"",
+   "link": "https://imnews.imbc.com/news/2026/politics/article/6860579_36911.html",
+   "publishedAt": "2026-10-24T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "z2weh0",
+   "outletId": "mbc",
+   "title": "'사망설' 김정은, 軍 행사 등장 \"강군 건설\"",
+   "link": "https://imnews.imbc.com/replay/2026/nw1200/article/6860419_36967.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "zdw94v",
+   "outletId": "mbc",
+   "title": "\"MDL 일치 논의\"‥북에 군사회담 재차 제안",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/6860391_37012.html",
+   "publishedAt": "2026-10-23T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "1a8pedv",
    "outletId": "mbn",
    "title": "'YS 영원한 오른팔' 최형우 전 내무장관 별세…향년 91세",
@@ -3556,6 +4071,15 @@
    "source": "rss"
   },
   {
+   "id": "11avyl2",
+   "outletId": "newsis",
+   "title": "막바지 접어든 국감…오늘 법사위서 '조희대 탄핵·국정조사' 두고 공방",
+   "link": "https://www.newsis.com/view/NISX20261025_0003839943",
+   "publishedAt": "2026-10-25T20:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "11kvka1",
    "outletId": "newsis",
    "title": "'후보 등록 전 출마 문자' 유동균 마포구청장 벌금 90만원",
@@ -3583,12 +4107,30 @@
    "source": "rss"
   },
   {
+   "id": "197shj4",
+   "outletId": "newsis",
+   "title": "[단독]경찰청, '경찰의 날' 날짜 변경 검토…'미군정vs임정' 뿌리 논쟁",
+   "link": "https://www.newsis.com/view/NISX20261023_0003839129",
+   "publishedAt": "2026-10-25T21:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "198agmr",
    "outletId": "newsis",
    "title": "사법리스크 고비 넘긴 오세훈…당내 영향력 키우며 '보수 통합' 역할하나",
    "link": "https://www.newsis.com/view/NISX20261023_0003839199",
    "publishedAt": "2026-10-24T21:00:00.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1avq113",
+   "outletId": "newsis",
+   "title": "[오늘의 주요일정]행정안전부(10월26일 월요일)",
+   "link": "https://www.newsis.com/view/NISX20261025_0003839786",
+   "publishedAt": "2026-10-25T21:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -3637,12 +4179,39 @@
    "source": "rss"
   },
   {
+   "id": "1ivj1r4",
+   "outletId": "newsis",
+   "title": "코스피 한 달 새 18.8% 급락에…10대 그룹 시총 1100조 증발[간추린 주말 뉴스]",
+   "link": "https://www.newsis.com/view/NISX20261025_0003840251",
+   "publishedAt": "2026-10-25T21:30:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "1jpl0c0",
    "outletId": "newsis",
    "title": "이 대통령, 내일 '농어민과 대화'…농지조사·CPTPP 해법 모색",
    "link": "https://www.newsis.com/view/NISX20261025_0003840224",
    "publishedAt": "2026-10-25T11:21:24.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1ktmklv",
+   "outletId": "newsis",
+   "title": "[오늘의 주요일정]국회(10월26일 월요일)",
+   "link": "https://www.newsis.com/view/NISX20261025_0003840236",
+   "publishedAt": "2026-10-25T20:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1l3m6au",
+   "outletId": "newsis",
+   "title": "[오늘의 주요일정]정치(10월26일 월요일)",
+   "link": "https://www.newsis.com/view/NISX20261025_0003840235",
+   "publishedAt": "2026-10-25T20:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -3979,6 +4548,15 @@
    "source": "rss"
   },
   {
+   "id": "w97xwt",
+   "outletId": "newsis",
+   "title": "무죄 판결 후 정치 보폭 넓히는 오세훈…\"국힘, 분열보다 단합·통합\"",
+   "link": "https://www.newsis.com/view/NISX20261025_0003840142",
+   "publishedAt": "2026-10-25T20:00:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "zovj2m",
    "outletId": "newsis",
    "title": "[인사]국무조정실·국무총리비서실",
@@ -4300,6 +4878,15 @@
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008813369",
    "publishedAt": "2026-10-24T15:10:00.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1o2hdu4",
+   "outletId": "sbs",
+   "title": "\"피로 맺어진 친선\" 강조…버스 공장 찾아 '관심'",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008814229",
+   "publishedAt": "2026-10-25T21:36:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -4834,6 +5421,15 @@
    "source": "rss"
   },
   {
+   "id": "1cxjq0v",
+   "outletId": "tvchosun",
+   "title": "李지지율 다시 하락해 35.3%…국힘 42.6%·민주 36.0% [리얼미터]",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/10/26/2026102690011.html",
+   "publishedAt": "2026-10-25T21:44:14.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "1gjwpk3",
    "outletId": "tvchosun",
    "title": "김정은, 당일치기 방중 후 北 돌아가…'서열 4위' 왕후닝 신압록강대교서 배웅",
@@ -4843,12 +5439,30 @@
    "source": "rss"
   },
   {
+   "id": "1ke20ut",
+   "outletId": "tvchosun",
+   "title": "잠행하던 유시민, 구두 판매원으로 나선다…무슨 일?",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/10/26/2026102690013.html",
+   "publishedAt": "2026-10-25T21:43:15.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "1nazxgn",
    "outletId": "tvchosun",
    "title": "'항미원조' 기념관 이어 버스공장 찾아…신압록강대교 건너 '경협 확대' 강조",
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/10/25/2026102590080.html",
    "publishedAt": "2026-10-25T10:06:19.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "1o5o1fv",
+   "outletId": "tvchosun",
+   "title": "주진우 \"李변호인 출신 박균택이 법무장관?…심각한 이해충돌\"",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/10/26/2026102690002.html",
+   "publishedAt": "2026-10-25T20:50:47.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -5725,6 +6339,15 @@
    "source": "rss"
   },
   {
+   "id": "8c1ql8",
+   "outletId": "yna",
+   "title": "막바지 접어든 국감…대법관 재제청·소방 예산 등 쟁점",
+   "link": "https://www.yna.co.kr/view/AKR20261025030300001",
+   "publishedAt": "2026-10-25T20:00:02.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "9mx5ae",
    "outletId": "yna",
    "title": "北 IT인력, AI로 신분 위조해 해외취업…韓기업에 채용된 정황도",
@@ -5941,6 +6564,15 @@
    "source": "rss"
   },
   {
+   "id": "pd0162",
+   "outletId": "yna",
+   "title": "\"범죄피해자 원스톱센터 출범 2년, 기관별 '칸막이'는 여전\"",
+   "link": "https://www.yna.co.kr/view/AKR20261025030100001",
+   "publishedAt": "2026-10-25T21:35:00.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
    "id": "por936",
    "outletId": "yna",
    "title": "與 \"北, 미중러 상대 입지 넓히는 중…압박만으로는 대응 안돼\"",
@@ -5992,6 +6624,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261023181600063",
    "publishedAt": "2026-10-23T11:52:40.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "rhfsa8",
+   "outletId": "yna",
+   "title": "올해 경찰 수사심의 100건 중 15건꼴 보완·재수사 결정…급증세",
+   "link": "https://www.yna.co.kr/view/AKR20261022161900001",
+   "publishedAt": "2026-10-25T20:00:02.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   },
   {
@@ -6127,6 +6768,105 @@
    "link": "https://www.yna.co.kr/view/AKR20261023148200065",
    "publishedAt": "2026-10-23T07:46:26.000Z",
    "seenAt": "2026-10-25T19:17:19.112Z",
+   "source": "rss"
+  },
+  {
+   "id": "111zcgc",
+   "outletId": "yonhaptv",
+   "title": "조국 \"이대로면 패퇴\"…안팎 견제 직면 김민석",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261025195431356",
+   "publishedAt": "2026-10-25T10:54:33.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1agoi53",
+   "outletId": "yonhaptv",
+   "title": "이 대통령, 경상수지 흑자 2위에 \"우리 경제 큰 기회의 물결\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261025193038XpB",
+   "publishedAt": "2026-10-25T10:30:39.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1ep2d7m",
+   "outletId": "yonhaptv",
+   "title": "법무장관 박균택·양부남 압축에…\"송곳검증\"·\"전문 역량\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261025193401FOf",
+   "publishedAt": "2026-10-25T10:34:02.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1j0zd9j",
+   "outletId": "yonhaptv",
+   "title": "與 \"北, 미중러 상대 입지 넓혀가\"…野 \"우리는 뒷짐만\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH202610260516234HV",
+   "publishedAt": "2026-10-25T20:16:24.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "1pb9qcy",
+   "outletId": "yonhaptv",
+   "title": "與 \"北, 미중러 상대 입지 넓혀가\"…野 \"우리는 뒷짐만\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261025193341664",
+   "publishedAt": "2026-10-25T10:33:43.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "358szh",
+   "outletId": "yonhaptv",
+   "title": "장동혁 '최장수' 기록에도 커지는 '보수통합론'",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261025195515WdK",
+   "publishedAt": "2026-10-25T10:55:15.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "aoukbl",
+   "outletId": "yonhaptv",
+   "title": "李, 농어민과 대화…농지조사·CPTPP 의견 청취",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261026052028s3Z",
+   "publishedAt": "2026-10-25T20:20:28.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "lpkeje",
+   "outletId": "yonhaptv",
+   "title": "靑, 이 대통령 취임 1년 연설문집 발간…SNS 메시지도 수록",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261025193152bfR",
+   "publishedAt": "2026-10-25T10:31:55.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "ri2fxf",
+   "outletId": "yonhaptv",
+   "title": "남쪽으로 포구 향한 北 122mm '자주포' 포착…전진 배치로 '무력 시위'",
+   "link": "https://www.yonhapnewstv.co.kr/news/AKR20261025195828jJ9",
+   "publishedAt": "2026-10-25T10:58:28.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "see941",
+   "outletId": "yonhaptv",
+   "title": "北, 접경지 '자주포' 전진 배치…무력시위 전개",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261026050829CSG",
+   "publishedAt": "2026-10-25T20:08:30.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
+   "source": "rss"
+  },
+  {
+   "id": "x44pzo",
+   "outletId": "yonhaptv",
+   "title": "여야 대표, 'YS 오른팔' 故최형우 빈소 조문",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261026054617Igm",
+   "publishedAt": "2026-10-25T20:46:17.000Z",
+   "seenAt": "2026-10-25T21:47:02.669Z",
    "source": "rss"
   }
  ]

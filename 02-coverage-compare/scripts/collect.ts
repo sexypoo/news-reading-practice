@@ -51,7 +51,7 @@ if ("bigkinds" in args) {
     const outletIds = [...new Set(articles.map(a => a.outletId))];
     if (outletIds.length < opts.minOutlets) return [];
     const ts = articles.map(a => a.publishedAt!).sort();
-    return [{ id: `bk-${topic}`, title: topic, keywords: [], firstAt: ts[0], lastAt: ts[ts.length - 1], outletIds, articles }];
+    return [{ id: `bk-${topic}`, title: topic, keywords: [], firstAt: ts[0], lastAt: ts[ts.length - 1], outletIds, relatedOutletIds: [], articles }];
   });
   for (const e of events) for (const a of e.articles) if (!byId.has(a.id)) kept.push(a);
 } else {
