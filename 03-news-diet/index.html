@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="평소 보는 언론사, 포털, 유튜브, 커뮤니티와 빈도를 고르면 내 정보 식단의 성향 분포와 다양성을 진단합니다. 응답은 브라우저 밖으로 나가지 않습니다." />
+    <meta name="theme-color" content="#f2f3f7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#11121b" media="(prefers-color-scheme: dark)" />
+    <title>내 뉴스 식단 진단</title>
+    <script>
+      try { var t = localStorage.getItem("news-diet:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

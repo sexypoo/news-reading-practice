@@ -1,0 +1,289 @@
+import { useEffect, useRef } from "react";
+import { LEAN_IS_DRAFT, OUTLET_BY_ID, SOURCES } from "../lib/data";
+import { diagnose, recommend } from "../lib/diagnose";
+import { FREQ_LABEL, FREQ_WEIGHT, LEAN_NAME, SIDE_NAME, SIDES, computeDiet, leanLabel, type DietResult } from "../lib/score";
+import { GROUPS, type Answers, type DietSource, type Lean } from "../lib/types";
+import { Method } from "./Method";
+import { ShareBar } from "./ShareBar";
+import { DraftBadge, LeanChip, fmt, pct } from "./ui";
+
+const pos = (v: number) => `${((v + 2) / 4) * 100}%`;
+const ORIGIN_LABEL: Record<DietSource["origin"], string> = {
+  rated: "근거 있음",
+  "unrated-outlet": "성향 미분류",
+  aggregator: "혼합(포털)",
+  unrated: "분류 불가",
+  unclear: "출처 불명",
+};
+
+interface Props {
+  answers: Answers;
+  mode: "mine" | "shared" | "sample";
+  onEdit: () => void;
+  onRestart: () => void;
+  onAbout: () => void;
+}
+
+export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
+  const shared = mode !== "mine";
+  const r = computeDiet(SOURCES, answers);
+  const tips = diagnose(r);
+  const rec = recommend(SOURCES, answers, r);
+  const used = SOURCES.filter((s) => (answers.freq[s.id] ?? 0) > 0);
+  const headRef = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    headRef.current?.focus();
+    window.scrollTo({ top: 0 });
+  }, []);
+
+  return (
+    <div className="stack" style={{ gap: 20 }}>
+      <div className="row between">
+        <div className="stack" style={{ gap: 4 }}>
+          <span className="label">{mode === "shared" ? "공유받은 진단 결과" : mode === "sample" ? "예시: 가상의 대학생 A" : "진단 결과"}</span>
+          <h2 ref={headRef} tabIndex={-1} style={{ fontSize: 28 }}>
+            {r.avgLean === null ? "성향을 말할 수 없는 식단" : `내 식단은 ${leanLabel(r.avgLean)} 쪽`}
+          </h2>
+        </div>
+        <div className="row">
+          {LEAN_IS_DRAFT && <DraftBadge />}
+          {shared ? (
+            <button className="btn" onClick={onRestart}>
+              내 식단도 진단하기
+            </button>
+          ) : (
+            <button className="btn ghost" onClick={onEdit}>
+              응답 고치기
+            </button>
+          )}
+        </div>
+      </div>
+      {LEAN_IS_DRAFT && (
+        <p className="notice" role="note">
+          <b>검토 중</b>
+          <span>
+            언론사 성향 값은 공개된 연구·조사에서 가져온 <b>초안(draft)</b>이에요. 분류 기준이 확정되지 않았으니 숫자보다 경향으로 읽어 주세요.{" "}
+            <button className="linkish" onClick={onAbout}>
+              근거 보기
+            </button>
+          </span>
+        </p>
+      )}
+
+      <div className="result">
+        <div className="col">
+          <section className="panel section" aria-labelledby="h-pos">
+            <h3 id="h-pos">성향 위치</h3>
+            <Track r={r} self={answers.selfPosition} />
+            <ul className="legend">
+              <li>
+                <i aria-hidden="true" />
+                실제 식단: {r.avgLean === null ? "계산 불가" : `${leanLabel(r.avgLean)} (${fmt(r.avgLean)})`}
+              </li>
+              <li>
+                <i className="self" aria-hidden="true" />
+                내가 생각하는 나: {answers.selfPosition === null ? "답하지 않음" : LEAN_NAME[answers.selfPosition]}
+              </li>
+              {r.avgLeanWithSelf !== null && (
+                <li>
+                  <i className="with" aria-hidden="true" />내 느낌 포함: {leanLabel(r.avgLeanWithSelf)} ({fmt(r.avgLeanWithSelf)})
+                </li>
+              )}
+            </ul>
+            <p className="muted small">
+              성향 위치는 성향 근거가 있는 언론사만으로 계산해요. 이번 식단에서는 전체의 <b>{pct(r.coverage)}</b>가 여기에 해당해요.
+              {r.gap !== null && Math.abs(r.gap) >= 0.5 && ` 스스로 생각하는 위치와 ${fmt(Math.abs(r.gap), 1)}칸 차이가 나요.`}
+            </p>
+          </section>
+
+          <section className="panel section" aria-labelledby="h-score">
+            <h3 id="h-score">점수</h3>
+            <dl className="stats">
+              <Stat label="성향 균형" value={r.balance} unit="/100" hint="진보·중도·보수가 고를수록 높음" />
+              <Stat label="매체 다양성" value={r.variety} unit="/100" hint="여섯 종류 경로가 고를수록 높음" />
+              <Stat label="실질 매체 수" value={r.effectiveSources ? fmt(r.effectiveSources, 1) : null} unit="곳" hint={`고른 출처 ${r.usedCount}곳을 빈도로 보정`} />
+              <Stat label="출처 불명" value={Math.round(r.unclearShare * 100)} unit="%" hint="커뮤니티·SNS·메신저·추천 피드" />
+              <Stat label="성향 판단 가능" value={Math.round(r.coverage * 100)} unit="%" hint="근거 있는 언론사 비중" />
+              <Stat label="포털(혼합)" value={Math.round(r.aggregatorShare * 100)} unit="%" hint="여러 언론사가 섞여 있음" />
+            </dl>
+          </section>
+
+          <section className="panel section" aria-labelledby="h-dist">
+            <h3 id="h-dist">무엇을 먹고 있나</h3>
+            <Distribution r={r} />
+          </section>
+        </div>
+
+        <div className="col">
+          <section className="panel section" aria-labelledby="h-tips">
+            <h3 id="h-tips">진단</h3>
+            <ul className="insights">
+              {tips.map((t) => (
+                <li key={t.id}>
+                  <span>{t.text}</span>
+                  <small>규칙: {t.rule}</small>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="panel section" aria-labelledby="h-rec">
+            <h3 id="h-rec">더해 볼 만한 매체</h3>
+            {rec ? (
+              <>
+                <p className="muted small">
+                  지금 식단에서 가장 적은 <b>{SIDE_NAME[rec.side]}</b> 쪽 언론사 중 아직 안 보는 곳을, 매체 종류가 겹치지 않게 골랐어요. 성향 값은 초안이에요.
+                </p>
+                <ul className="recs">
+                  {rec.picks.map((p) => (
+                    <li key={p.id}>
+                      <strong>{p.name}</strong>
+                      <span className="muted small">{p.group}</span>
+                      <LeanChip lean={p.lean} />
+                    </li>
+                  ))}
+                </ul>
+              </>
+            ) : (
+              <p className="muted small">성향 근거가 있는 언론사를 고르지 않아 추천을 만들 수 없어요. 대신 포털에서 본 기사의 언론사 이름을 확인하는 것부터 시작해 보세요.</p>
+            )}
+            <p className="muted small">
+              성향과 상관없이: 같은 사건을 통신사 기사(사실 위주)와 비교하거나, 언론사들이 운영하는 팩트체크 기사를 함께 찾아보는 습관도 도움이 돼요.
+            </p>
+          </section>
+
+          {!shared && <ShareBar answers={answers} r={r} />}
+
+          <section className="panel section" aria-labelledby="h-mine">
+            <h3 id="h-mine">내가 고른 출처</h3>
+            <div className="tablewrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">출처</th>
+                    <th scope="col">빈도(가중치)</th>
+                    <th scope="col">성향</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {used.map((s) => {
+                    const f = answers.freq[s.id] ?? 0;
+                    const selfLean = answers.selfRated[s.id] as Lean | undefined;
+                    return (
+                      <tr key={s.id}>
+                        <td>
+                          {s.name}
+                          <div className="muted" style={{ fontSize: 12 }}>
+                            {s.group}
+                          </div>
+                        </td>
+                        <td className="num">
+                          {FREQ_LABEL[f]} ({FREQ_WEIGHT[f]})
+                        </td>
+                        <td>
+                          <LeanChip lean={s.lean} unknownLabel={ORIGIN_LABEL[s.origin]} />
+                          {selfLean !== undefined && <div className="muted" style={{ fontSize: 12, marginTop: 4 }}>내 느낌: {LEAN_NAME[selfLean]}</div>}
+                          {s.origin === "rated" && OUTLET_BY_ID[s.id]?.status === "draft" && <div className="muted" style={{ fontSize: 12, marginTop: 4 }}>초안</div>}
+                        </td>
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <Method r={r} answers={answers} />
+    </div>
+  );
+}
+
+function Stat({ label, value, unit, hint }: { label: string; value: number | string | null; unit: string; hint: string }) {
+  return (
+    <div className="stat">
+      <dt className="label">{label}</dt>
+      <dd>
+        {value === null ? "–" : value}
+        {value !== null && <small> {unit}</small>}
+        <div className="hint">{hint}</div>
+      </dd>
+    </div>
+  );
+}
+
+function Track({ r, self }: { r: DietResult; self: Lean | null }) {
+  const desc = [
+    r.avgLean === null ? "실제 식단 위치는 계산할 수 없음" : `실제 식단 위치 ${fmt(r.avgLean)} (${leanLabel(r.avgLean)})`,
+    self === null ? "" : `스스로 생각하는 위치 ${self} (${LEAN_NAME[self]})`,
+  ]
+    .filter(Boolean)
+    .join(", ");
+  return (
+    <div>
+      <div className="track" role="img" aria-label={`진보 -2부터 보수 +2까지의 척도. ${desc}`}>
+        <div className="line" />
+        {[-2, -1, 0, 1, 2].map((t) => (
+          <div key={t} className="tick" style={{ left: pos(t) }} />
+        ))}
+        {self !== null && <div className="pin self" style={{ left: pos(self) }} />}
+        {r.avgLeanWithSelf !== null && <div className="pin with" style={{ left: pos(r.avgLeanWithSelf) }} />}
+        {r.avgLean !== null && <div className="pin" style={{ left: pos(r.avgLean) }} />}
+      </div>
+      <div className="ends" aria-hidden="true">
+        <span className="label">진보 −2</span>
+        <span className="label">중도 0</span>
+        <span className="label">보수 +2</span>
+      </div>
+    </div>
+  );
+}
+
+function Distribution({ r }: { r: DietResult }) {
+  const t = r.total || 1;
+  const other = r.total - r.ratedWeight;
+  const parts = [
+    ...SIDES.map((s) => ({ key: s, cls: `bg-${s}`, label: `${SIDE_NAME[s]} 언론사`, w: r.sideShare[s] * r.ratedWeight })),
+    { key: "N", cls: "bg-none", label: "성향 계산 제외", w: other },
+  ];
+  return (
+    <div className="stack">
+      <div className="stack" style={{ gap: 6 }}>
+        <span className="label">성향 (전체 식단 기준)</span>
+        <div className="bar" aria-hidden="true">
+          {parts.map((p) => p.w > 0 && <span key={p.key} className={p.cls} style={{ width: `${(p.w / t) * 100}%` }} />)}
+        </div>
+        <ul className="legend">
+          {parts.map((p) => (
+            <li key={p.key}>
+              <i className={`sw ${p.cls}`} aria-hidden="true" />
+              {p.label} {pct(p.w / t)}
+            </li>
+          ))}
+        </ul>
+        {r.ratedWeight > 0 && (
+          <p className="muted small">
+            성향을 알 수 있는 부분만 놓고 보면 진보 {pct(r.sideShare.L)} · 중도 {pct(r.sideShare.C)} · 보수 {pct(r.sideShare.R)}.
+          </p>
+        )}
+      </div>
+      <div className="stack" style={{ gap: 6 }}>
+        <span className="label">매체 종류</span>
+        <div className="bar" aria-hidden="true">
+          {GROUPS.map((g, i) =>
+            r.groupWeight[g] > 0 ? <span key={g} style={{ width: `${(r.groupWeight[g] / t) * 100}%`, background: "var(--ink)", opacity: 1 - i * 0.14 }} /> : null,
+          )}
+        </div>
+        <ul className="legend">
+          {GROUPS.map((g, i) => (
+            <li key={g}>
+              <i className="sw" style={{ background: "var(--ink)", opacity: 1 - i * 0.14 }} aria-hidden="true" />
+              {g} {pct(r.groupWeight[g] / t)}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
