@@ -58,11 +58,11 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
           )}
         </div>
       </div>
-      {LEAN_IS_DRAFT && (
+      {(
         <p className="notice" role="note">
-          <b>검토 중</b>
+          <b>{LEAN_IS_DRAFT ? "검토 중" : "근거"}</b>
           <span>
-            언론사 성향은 한국갤럽(2024, 방송 시청자 성향)과 빅카인즈(2022, 신문 분류)에서 가져온 <b>초안</b>이에요. 근거가 있는 곳은 28곳 중 16곳뿐이고 방향만 알 수 있어서, 숫자보다 경향으로 읽어 주세요.{" "}
+            언론사 성향은 한국갤럽(2024, 방송 시청자 성향)과 빅카인즈(2022, 신문 분류)에서 가져왔어요{LEAN_IS_DRAFT && <> (<b>초안</b>)</>}. 근거가 있는 곳은 28곳 중 16곳뿐이고 방향만 알 수 있어서, 숫자보다 경향으로 읽어 주세요.{" "}
             <button className="linkish" onClick={onAbout}>
               근거 보기
             </button>
@@ -132,7 +132,7 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
             {rec ? (
               <>
                 <p className="muted small">
-                  지금 식단에서 가장 적은 <b>{SIDE_NAME[rec.side]}</b> 쪽 언론사 중 아직 안 보는 곳을, 매체 종류가 겹치지 않게 골랐어요. 성향 값은 초안이에요.
+                  지금 식단에서 가장 적은 <b>{SIDE_NAME[rec.side]}</b> 쪽 언론사 중 아직 안 보는 곳을, 매체 종류가 겹치지 않게 골랐어요. 성향 값의 근거는 ‘방법과 데이터’에 있어요.
                 </p>
                 <ul className="recs">
                   {rec.picks.map((p) => (

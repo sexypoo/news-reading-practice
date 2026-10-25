@@ -129,7 +129,7 @@ export async function drawShareImage(r: DietResult, self: Lean | null, draft: bo
   ctx.font = `400 23px ${BODY}`;
   const foot = [
     `성향 판단 가능 ${Math.round(r.coverage * 100)}% · 성향 위치는 근거 있는 언론사만으로 계산`,
-    draft ? "언론사 성향 값은 연구·조사 기반 초안(분류 기준 검토 중)" : "언론사 성향 값 출처는 사이트에 공개",
+    draft ? "언론사 성향 값은 연구·조사 기반 초안(분류 기준 검토 중)" : "언론사 성향: 한국갤럽 2024(방송)·빅카인즈 2022(신문), 방향만 표시",
     "응답은 브라우저 안에서만 계산했고 어디에도 보내지 않았어요",
   ];
   foot.forEach((t, i) => ctx.fillText(t, P, 1130 + i * 38, W - 2 * P));

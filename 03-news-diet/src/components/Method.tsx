@@ -28,7 +28,7 @@ export function Method({ r, answers }: { r: DietResult; answers: Answers }) {
             출처 불명: 커뮤니티·SNS·메신저·추천 피드 → 제외, '출처 불명' 비율로 따로 셈
           </div>
 
-          <h4 className="label">2-1. 언론사 성향 값 (초안)</h4>
+          <h4 className="label">2-1. 언론사 성향 값 (확정 기준)</h4>
           <div className="formula">
             방송: 한국갤럽 2024Q2 선호자 구성비로 d = 진보% − 보수%{"\n"}  d ≥ +10%p → 진보 쪽(−2) · d ≤ −10%p → 보수 쪽(+2) · 그 사이 → 중도(0){"\n"}
             신문: 빅카인즈 2022 진보·보수 분류 → 진보 쪽(−2) / 보수 쪽(+2){"\n"}
