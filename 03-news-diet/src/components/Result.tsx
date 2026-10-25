@@ -62,7 +62,7 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
         <p className="notice" role="note">
           <b>검토 중</b>
           <span>
-            언론사 성향 값은 공개된 연구·조사에서 가져온 <b>초안(draft)</b>이에요. 분류 기준이 확정되지 않았으니 숫자보다 경향으로 읽어 주세요.{" "}
+            언론사 성향은 한국갤럽(2024, 방송 시청자 성향)과 빅카인즈(2022, 신문 분류)에서 가져온 <b>초안</b>이에요. 근거가 있는 곳은 28곳 중 16곳뿐이고 방향만 알 수 있어서, 숫자보다 경향으로 읽어 주세요.{" "}
             <button className="linkish" onClick={onAbout}>
               근거 보기
             </button>
@@ -91,7 +91,7 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
               )}
             </ul>
             <p className="muted small">
-              성향 위치는 성향 근거가 있는 언론사만으로 계산해요. 이번 식단에서는 전체의 <b>{pct(r.coverage)}</b>가 여기에 해당해요.
+              성향 위치는 성향 근거가 있는 언론사만으로 계산해요. −2는 그 언론사가 모두 진보 쪽, +2는 모두 보수 쪽이라는 뜻이에요. 이번 식단에서는 전체의 <b>{pct(r.coverage)}</b>가 여기에 해당해요.
               {r.gap !== null && Math.abs(r.gap) >= 0.5 && ` 스스로 생각하는 위치와 ${fmt(Math.abs(r.gap), 1)}칸 차이가 나요.`}
             </p>
           </section>
@@ -244,7 +244,7 @@ function Distribution({ r }: { r: DietResult }) {
   const t = r.total || 1;
   const other = r.total - r.ratedWeight;
   const parts = [
-    ...SIDES.map((s) => ({ key: s, cls: `bg-${s}`, label: `${SIDE_NAME[s]} 언론사`, w: r.sideShare[s] * r.ratedWeight })),
+    ...SIDES.map((s) => ({ key: s, cls: `bg-${s}`, label: s === "C" ? "중도 언론사" : `${SIDE_NAME[s]} 쪽 언론사`, w: r.sideShare[s] * r.ratedWeight })),
     { key: "N", cls: "bg-none", label: "성향 계산 제외", w: other },
   ];
   return (

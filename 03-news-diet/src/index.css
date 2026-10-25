@@ -105,10 +105,10 @@ main { padding-block: 24px 48px; }
 .pin.with::after { border-color: var(--ink); border-style: dotted; background: transparent; width: 12px; left: -6px; }
 .ends { display: flex; justify-content: space-between; }
 .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12.5px; color: var(--muted); margin: 0; padding: 0; list-style: none; }
-.legend i { display: inline-block; width: 12px; height: 16px; border-radius: 6px; border: 3px solid var(--ink); background: var(--surface); vertical-align: -2px; margin-right: 5px; }
+.legend i:not(.sw) { display: inline-block; width: 12px; height: 16px; border-radius: 6px; border: 3px solid var(--ink); background: var(--surface); vertical-align: -2px; margin-right: 5px; }
 .legend i.self { border-style: dashed; border-color: var(--muted); background: transparent; }
 .legend i.with { border-style: dotted; }
-.legend i.sw { width: 10px; height: 10px; border: 0; border-radius: 2px; vertical-align: -1px; }
+.legend i.sw { display: inline-block; margin-right: 5px; width: 10px; height: 10px; border: 0; border-radius: 2px; vertical-align: -1px; }
 
 .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin: 0; }
 .stat { background: var(--paper); border-radius: 8px; padding: 10px 12px; display: grid; gap: 0; align-content: start; }

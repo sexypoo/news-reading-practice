@@ -3,41 +3,61 @@
   "id": "chosun",
   "name": "조선일보",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 보수"
  },
  {
   "id": "joongang",
   "name": "중앙일보",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 보수"
  },
  {
   "id": "donga",
   "name": "동아일보",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 보수"
  },
  {
   "id": "hani",
   "name": "한겨레",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": -2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 진보"
  },
  {
   "id": "khan",
   "name": "경향신문",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": -2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 진보"
  },
  {
   "id": "hankook",
@@ -45,15 +65,20 @@
   "type": "신문",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "kmib",
   "name": "국민일보",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 보수"
  },
  {
   "id": "seoul",
@@ -61,23 +86,31 @@
   "type": "신문",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "segye",
   "name": "세계일보",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 보수"
  },
  {
   "id": "munhwa",
   "name": "문화일보",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 전문가 분류만 보수(문헌 분류에는 없음)"
  },
  {
   "id": "mk",
@@ -85,15 +118,20 @@
   "type": "신문",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "hankyung",
   "name": "한국경제",
   "type": "신문",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "빅카인즈 문헌·전문가 분류 모두 보수"
  },
  {
   "id": "yonhap",
@@ -101,7 +139,8 @@
   "type": "통신",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "newsis",
@@ -109,7 +148,8 @@
   "type": "통신",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "news1",
@@ -117,55 +157,78 @@
   "type": "통신",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "kbs",
   "name": "KBS",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "gallup-2024q2",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 선호자 보수 42·중도 22·진보 14 → −28%p. 빅카인즈 전문가 분류(2022)는 진보라 시점에 따라 상충, 최신 이용자 자료를 우선함"
  },
  {
   "id": "mbc",
   "name": "MBC",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": -2,
+  "leanSource": [
+   "gallup-2024q2",
+   "bigkinds-2022-lit",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 보수 12·중도 29·진보 54 → +42%p. 빅카인즈 두 분류도 진보"
  },
  {
   "id": "sbs",
   "name": "SBS",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "gallup-2024q2"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 보수 36·중도 32·진보 19 → −17%p"
  },
  {
   "id": "jtbc",
   "name": "JTBC",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": -2,
+  "leanSource": [
+   "gallup-2024q2"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 보수 19·중도 36·진보 40 → +21%p"
  },
  {
   "id": "ytn",
   "name": "YTN",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 0,
+  "leanSource": [
+   "gallup-2024q2",
+   "bigkinds-2022-expert"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 보수 32·중도 28·진보 30 → −2%p(고름). 빅카인즈 전문가 분류(2022)는 진보라 상충, 최신 이용자 자료를 우선함"
  },
  {
   "id": "tvchosun",
   "name": "TV조선",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 2,
+  "leanSource": [
+   "gallup-2024q2"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 보수 61·중도 20·진보 9 → −52%p"
  },
  {
   "id": "channela",
@@ -173,7 +236,8 @@
   "type": "방송",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2에서 선호자 50명 미만이라 구성비 미제시"
  },
  {
   "id": "mbn",
@@ -181,15 +245,19 @@
   "type": "방송",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2에서 선호자 50명 미만이라 구성비 미제시"
  },
  {
   "id": "yonhaptv",
   "name": "연합뉴스TV",
   "type": "방송",
-  "lean": null,
-  "leanSource": [],
-  "status": "draft"
+  "lean": 0,
+  "leanSource": [
+   "gallup-2024q2"
+  ],
+  "status": "draft",
+  "leanNote": "갤럽 2024Q2 보수 27·중도 31·진보 30 → +3%p(고름)"
  },
  {
   "id": "ohmynews",
@@ -197,7 +265,8 @@
   "type": "인터넷",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "방송 프로그램의 분류(2차 인용)만 있어 쓰지 않음"
  },
  {
   "id": "pressian",
@@ -205,7 +274,8 @@
   "type": "인터넷",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "dailian",
@@ -213,7 +283,8 @@
   "type": "인터넷",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  },
  {
   "id": "newdaily",
@@ -221,6 +292,7 @@
   "type": "인터넷",
   "lean": null,
   "leanSource": [],
-  "status": "draft"
+  "status": "draft",
+  "leanNote": "공개된 연구·조사에서 분류를 찾지 못함"
  }
 ]

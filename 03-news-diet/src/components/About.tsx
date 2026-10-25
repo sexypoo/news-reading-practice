@@ -10,7 +10,18 @@ export function About() {
         <span className="label">방법과 데이터</span>
         <h2 id="h-about">성향 값은 어디서 왔나요?</h2>
         <p>
-          언론사의 정치 성향은 근거 없이 매기지 않았어요. 아래 표의 값은 모두 공개된 연구·조사에서 가져왔고, 출처가 여러 개면 평균했어요. 근거를 찾지 못한 언론사는 <b>성향 미분류</b>로 두고 성향 계산에서 뺐어요.
+          언론사의 정치 성향은 근거 없이 매기지 않았어요. 조사해 보니 한국 언론사 전체를 하나의 점수로 잰 공개 자료는 없었고, 쓸 수 있는 근거는 두 가지였어요.
+        </p>
+        <ul>
+          <li>
+            <b>방송 7곳</b>: 한국갤럽 2024년 2분기 조사에서 그 채널을 즐겨 보는 사람들의 성향 구성비. (진보% − 보수%)가 +10%p 이상이면 진보 쪽, −10%p 이하면 보수 쪽, 그 사이면 중도(이용자 성향이 고름)로 정했어요. 매체의 보도 내용이 아니라 <b>시청자의 성향</b>이라는 점에 주의하세요.
+          </li>
+          <li>
+            <b>신문</b>: 빅카인즈 이슈리포트(2022)의 진보·보수 분류(문헌 분류, 전문가 10명 설문 분류). 두 분류가 다르면 표에 적었고, 방송은 더 최신인 갤럽 자료를 우선했어요.
+          </li>
+        </ul>
+        <p>
+          두 자료 모두 <b>방향</b>(진보 쪽/보수 쪽)만 알려 주고 ‘약간’, ‘매우’ 같은 <b>세기</b>는 알려 주지 않아요. 그래서 성향 값은 진보 쪽 −2, 중도 0, 보수 쪽 +2 세 가지만 써요. 식단 위치 −2는 ‘근거 있는 출처가 모두 진보 쪽’이라는 뜻이지 ‘아주 진보적인 매체’라는 뜻이 아니에요. 근거를 찾지 못한 언론사는 <b>성향 미분류</b>로 두고 계산에서 뺐어요. 성향은 시기에 따라 바뀌므로 기준 연도(2022, 2024)를 함께 봐 주세요.
         </p>
         {LEAN_IS_DRAFT && (
           <p className="notice" role="note">
@@ -31,7 +42,7 @@ export function About() {
               <tr>
                 <th scope="col">언론사</th>
                 <th scope="col">종류</th>
-                <th scope="col">성향(−2~+2)</th>
+                <th scope="col">방향(값)</th>
                 <th scope="col">근거</th>
                 <th scope="col">상태</th>
               </tr>
@@ -42,16 +53,16 @@ export function About() {
                   <th scope="row" style={{ color: "var(--ink)", fontSize: 13.5 }}>
                     {o.name}
                   </th>
-                  <td>{o.type}</td>
-                  <td>
+                  <td style={{ whiteSpace: "nowrap" }}>{o.type}</td>
+                  <td style={{ whiteSpace: "nowrap" }}>
                     <LeanChip lean={o.lean} unknownLabel="미분류" />
-                    {o.lean !== null && <span className="muted" style={{ fontFamily: "var(--mono)", fontSize: 12, marginLeft: 6 }}>{o.lean > 0 ? `+${o.lean}` : o.lean}</span>}
+                    {o.lean !== null && <span className="muted" style={{ fontFamily: "var(--mono)", fontSize: 12, marginLeft: 6 }}>({o.lean > 0 ? `+${o.lean}` : o.lean})</span>}
                   </td>
                   <td className="small">
                     {o.leanSource.length ? o.leanSource.map((id) => LEAN_SOURCE_BY_ID[id]?.short ?? id).join(", ") : <span className="muted">확인된 근거 없음</span>}
                     {o.leanNote && <div className="muted" style={{ fontSize: 12 }}>{o.leanNote}</div>}
                   </td>
-                  <td className="small">{o.status === "draft" ? "초안" : "확정"}</td>
+                  <td className="small" style={{ whiteSpace: "nowrap" }}>{o.status === "draft" ? "초안" : "확정"}</td>
                 </tr>
               ))}
             </tbody>
