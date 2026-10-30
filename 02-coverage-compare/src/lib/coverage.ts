@@ -1,21 +1,26 @@
 import type { EventsFile, StoryEvent } from "../../pipeline/types.ts";
 
+// shared/outlets.json(세 앱 공통 원본)의 복사본 형식. 값은 방향만: 진보 −1, 중도 0, 보수 +1, 근거 없음 null.
 export type Outlet = {
   id: string;
   name: string;
   type: "신문" | "방송" | "통신" | "인터넷";
-  lean: number | null; // -2(진보) .. 2(보수)
-  leanSource: string[];
-  leanDetail?: string;
+  lean: -1 | 0 | 1 | null;
+  leanSource: string | null;
+  leanDetail: string;
   status: "draft" | "confirmed";
 };
+
+export type LeanSource = {
+  id: string; citation: string; url: string; period: string; appliesTo: string; conversion: string; list?: string; checked: string;
+};
+
+export type OutletsFile = { updatedAt: string; method: string; caveats: string[]; sources: LeanSource[]; outlets: Outlet[] };
 
 export type Side = "L" | "C" | "R" | "U";
 export const SIDE_NAME: Record<Side, string> = { L: "진보", C: "중도", R: "보수", U: "분류 없음" };
 
-// 중도 구간: |lean| < 0.5 이면 중도. 소수점 평균값도 받을 수 있게 구간으로 나눈다.
-export const sideOf = (lean: number | null): Side =>
-  lean === null ? "U" : lean <= -0.5 ? "L" : lean >= 0.5 ? "R" : "C";
+export const sideOf = (lean: Outlet["lean"]): Side => (lean === null ? "U" : lean < 0 ? "L" : lean > 0 ? "R" : "C");
 
 // 블라인드스팟 기준 (화면의 '방법' 섹션에 그대로 공개한다)
 export const BLIND = {

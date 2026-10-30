@@ -1,18 +1,18 @@
 import { useId, useMemo, useState } from "react";
 import snapshot from "../data/events.json";
 import outletsJson from "../data/outlets.json";
-import sourcesJson from "../data/lean-sources.json";
 import type { EventsFile } from "../pipeline/types.ts";
-import { describe, tally, type Outlet } from "./lib/coverage.ts";
+import { describe, tally, type OutletsFile } from "./lib/coverage.ts";
 import { fmtTime } from "./lib/format.ts";
 import { Bar } from "./components/Bar.tsx";
 import { EventDetail } from "./components/EventDetail.tsx";
-import { Method, type LeanSource } from "./components/Method.tsx";
+import { Method } from "./components/Method.tsx";
 import { ThemeToggle } from "./components/ThemeToggle.tsx";
 import { useMedia } from "./lib/useMedia.ts";
 
-const OUTLETS = outletsJson as Outlet[];
-const SOURCES = sourcesJson as LeanSource[];
+// data/outlets.json은 shared/outlets.json의 복사본이다(npm run sync:outlets). 여기서 값을 고치지 않는다.
+const LEANS = outletsJson as OutletsFile;
+const OUTLETS = LEANS.outlets;
 type Filter = "all" | "blindL" | "blindR";
 
 export default function App() {
@@ -130,7 +130,7 @@ export default function App() {
           )}
         </div>
 
-        <Method data={data} outlets={outlets} sources={SOURCES} />
+        <Method data={data} outlets={outlets} leans={LEANS} />
       </main>
 
       <footer className="wrap footer small muted">

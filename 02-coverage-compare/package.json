@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "collect": "node --env-file-if-exists=.env.local scripts/collect.ts"
+    "collect": "node --env-file-if-exists=.env.local scripts/collect.ts",
+    "sync:outlets": "cp ../shared/outlets.json data/outlets.json"
   },
   "dependencies": {
     "fast-xml-parser": "^5.11.2",

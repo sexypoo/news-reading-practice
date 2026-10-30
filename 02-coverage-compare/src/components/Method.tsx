@@ -1,11 +1,10 @@
 import type { EventsFile } from "../../pipeline/types.ts";
-import { BLIND, SIDE_NAME, sideOf, type Outlet } from "../lib/coverage.ts";
+import { BLIND, SIDE_NAME, sideOf, type Outlet, type OutletsFile } from "../lib/coverage.ts";
 import { fmtTime } from "../lib/format.ts";
 import { Chip } from "./Bar.tsx";
 
-export type LeanSource = { id: string; citation: string; url: string; scale: string; note: string; appliesTo: string };
-
-export function Method({ data, outlets, sources }: { data: EventsFile; outlets: Outlet[]; sources: LeanSource[] }) {
+export function Method({ data, outlets, leans }: { data: EventsFile; outlets: Outlet[]; leans: OutletsFile }) {
+  const { sources } = leans;
   const byId = new Map(outlets.map(o => [o.id, o]));
   const srcIdx = new Map(sources.map((s, i) => [s.id, i + 1]));
   const draft = outlets.some(o => o.status === "draft");
@@ -19,24 +18,29 @@ export function Method({ data, outlets, sources }: { data: EventsFile; outlets: 
       <details open>
         <summary>언론사 성향은 어떻게 분류했나요?{draft && <span className="draft-tag">분류 기준 검토 중</span>}</summary>
         <div className="method-body">
-          <p>성향 값은 −2(진보)부터 +2(보수)까지이며, 근거가 되는 외부 자료가 있는 값만 씁니다. 재는 대상이 다른 자료를 섞지 않도록 <b>매체 유형마다 대표 출처 하나</b>를 씁니다: 신문·통신·인터넷 매체는 빅카인즈 전문가 설문(매체의 논조, 2021–22년 조사), 방송은 한국갤럽 조사(그 채널을 즐겨 보는 <b>시청자</b>의 성향 구성, 2025년 4분기). 해외 평가(MBFC)는 참고로만 적고 값에는 반영하지 않습니다. −0.5 이하는 진보, +0.5 이상은 보수, 그 사이는 중도로 묶습니다. 대표 출처에 없는 매체는 <b>분류 없음</b>으로 두고 보도율 계산에서 뺍니다.</p>
+          <p>성향은 방향만 나타냅니다: <b>진보 · 중도 · 보수 · 분류 없음</b>. "얼마나" 진보·보수인지는 표시하지 않습니다. 재는 대상이 다른 자료를 섞지 않도록 <b>매체 유형마다 대표 출처 하나</b>를 쓰고, 출처끼리 평균하지 않습니다.</p>
+          <ul>
+            <li><b>신문·통신·인터넷</b>: 빅카인즈 × 언더스코어 이슈 리포트의 전문가 설문 분류(2021.11–2022.3 조사). 거기 없는 매체만 같은 보고서의 문헌 분류로 채웁니다.</li>
+            <li><b>방송</b>: 한국갤럽 「한국인이 즐겨보는 뉴스 채널」 2025년 4분기. 그 채널을 가장 즐겨 보는 <b>시청자</b>의 (보수% − 진보%)가 전체 응답자보다 10%p 넘게 높으면 보수, 10%p 넘게 낮으면 진보, 그 사이면 중도입니다.</li>
+            <li>해외 평가(Media Bias/Fact Check)는 참고로만 적고 분류에 쓰지 않습니다. 대표 출처에 없는 매체는 <b>분류 없음</b>으로 두고 보도율 계산에서 뺍니다.</li>
+          </ul>
+          <p>한계</p>
+          <ul>{leans.caveats.map(c => <li key={c}>{c}</li>)}</ul>
           {draft && <p className="callout">아직 <b>초안(draft)</b>입니다. 아래 값은 출처의 수치를 옮긴 것이지만, 어떤 출처를 쓰고 어떻게 환산할지는 제작자가 검토 후 확정할 예정입니다.</p>}
           <div className="table-wrap">
             <table>
               <caption className="sr-only">언론사별 성향 값과 출처</caption>
-              <thead><tr><th scope="col">매체</th><th scope="col">유형</th><th scope="col">값</th><th scope="col">구분</th><th scope="col">근거</th><th scope="col">상태</th></tr></thead>
+              <thead><tr><th scope="col">매체</th><th scope="col">유형</th><th scope="col">분류</th><th scope="col">근거</th></tr></thead>
               <tbody>
                 {outlets.map(o => (
                   <tr key={o.id}>
                     <th scope="row">{o.name}</th>
                     <td>{o.type}</td>
-                    <td className="num">{o.lean === null ? "–" : (o.lean > 0 ? "+" : "") + o.lean.toFixed(2)}</td>
                     <td><Chip side={sideOf(o.lean)}>{SIDE_NAME[sideOf(o.lean)]}</Chip></td>
                     <td className="small">
-                      {o.leanSource.length ? o.leanSource.map(id => <a key={id} href={`#src-${id}`} className="srcref">[{srcIdx.get(id) ?? id}]</a>) : "근거 없음"}
-                      {o.leanDetail && <span className="muted"> {o.leanDetail}</span>}
+                      {o.leanSource ? <a href={`#src-${o.leanSource}`} className="srcref">[{srcIdx.get(o.leanSource) ?? o.leanSource}]</a> : null}
+                      <span className="muted">{o.leanDetail}</span>
                     </td>
-                    <td className="small">{o.status === "draft" ? "초안" : "확정"}</td>
                   </tr>
                 ))}
               </tbody>
@@ -47,7 +51,7 @@ export function Method({ data, outlets, sources }: { data: EventsFile; outlets: 
               {sources.map(s => (
                 <li key={s.id} id={`src-${s.id}`}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer">{s.citation}</a>
-                  <span className="muted"> · 적용: {s.appliesTo}. 척도: {s.scale}. {s.note}</span>
+                  <span className="muted"> · 조사 시점: {s.period}. 적용: {s.appliesTo}. 환산: {s.conversion}{s.list ? ` 분류 목록: ${s.list}.` : ""} ({s.checked})</span>
                 </li>
               ))}
             </ol>
