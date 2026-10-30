@@ -1,18 +1,43 @@
-/** 공통 데이터 형식 (../shared/DECISIONS.md의 outlets.json 형식을 따른다). */
+/** 공통 데이터 형식 (../shared/DECISIONS.md의 shared/outlets.json 형식을 따른다). */
 export type OutletType = "신문" | "방송" | "통신" | "인터넷";
-export type Lean = -2 | -1 | 0 | 1 | 2;
+/** 언론사 성향: 방향만. 진보 −1, 중도 0, 보수 +1. */
+export type Lean = -1 | 0 | 1;
+/** 스스로 생각하는 위치(5단계): 진보 −2 … 보수 +2. 식단 척도와 비교할 땐 ÷2 한다. */
+export type SelfLean = -2 | -1 | 0 | 1 | 2;
 
 export interface Outlet {
   id: string;
   name: string;
   type: OutletType;
-  /** -2(진보) ~ 2(보수). 근거가 없으면 null(성향 미분류). */
+  /** 근거가 없으면 null(분류 없음). */
   lean: Lean | null;
-  /** lean-sources.json의 id 목록. */
-  leanSource: string[];
+  /** sources의 id 하나(bigkinds-expert, bigkinds-lit, gallup-YYYYqN) 또는 null. */
+  leanSource: string | null;
+  /** 출처의 원래 수치·분류(화면 공개용). */
+  leanDetail: string;
   status: "draft" | "confirmed";
-  /** 성향 값을 어떻게 얻었는지 한 줄 설명(화면 공개용). */
-  leanNote?: string;
+}
+
+export interface LeanSourceRef {
+  id: string;
+  citation: string;
+  url?: string;
+  /** 조사 시점 */
+  period: string;
+  appliesTo: string;
+  /** 출처 값 → −1/0/+1 환산 방법 */
+  conversion: string;
+  list?: string;
+  checked?: string;
+}
+
+/** shared/outlets.json 파일 전체 */
+export interface OutletsFile {
+  updatedAt: string;
+  method: string;
+  caveats: string[];
+  sources: LeanSourceRef[];
+  outlets: Outlet[];
 }
 
 /** 언론사가 아닌 정보 경로: 포털, 유튜브, 커뮤니티, SNS, 메신저. */
@@ -52,8 +77,8 @@ export interface Answers {
   freq: Record<string, Freq>;
   /** 사용자가 직접 느낀 성향(분류 불가 출처에만). 근거 값과 섞지 않고 따로 계산한다. */
   selfRated: Record<string, Lean>;
-  /** 스스로 생각하는 자기 위치. 응답 안 함이면 null. */
-  selfPosition: Lean | null;
+  /** 스스로 생각하는 자기 위치(5단계). 응답 안 함이면 null. */
+  selfPosition: SelfLean | null;
 }
 
 export const EMPTY_ANSWERS: Answers = { freq: {}, selfRated: {}, selfPosition: null };

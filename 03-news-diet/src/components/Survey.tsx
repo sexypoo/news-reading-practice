@@ -1,8 +1,8 @@
 import { useEffect, useRef } from "react";
 import { PLATFORM_BY_ID, SOURCES } from "../lib/data";
-import { FREQ_HINT, FREQ_LABEL, LEAN_NAME } from "../lib/score";
-import type { Answers, DietSource, Freq, Group, Lean } from "../lib/types";
-import { leanColor } from "./ui";
+import { FREQ_HINT, FREQ_LABEL, SELF_NAME } from "../lib/score";
+import type { Answers, DietSource, Freq, Group, Lean, SelfLean } from "../lib/types";
+import { selfColor, sideText } from "./ui";
 
 export interface Step {
   id: string;
@@ -21,7 +21,8 @@ export const STEPS: Step[] = [
   { id: "self", title: "나는 스스로를 어디쯤이라고 생각하나요?", desc: "결과를 보기 전에 먼저 답해 주세요. 결과를 본 뒤에 답하면 결과에 끌려가기 쉬워요." },
 ];
 
-const LEANS: Lean[] = [-2, -1, 0, 1, 2];
+const SELF_LEANS: SelfLean[] = [-2, -1, 0, 1, 2];
+const LEANS: Lean[] = [-1, 0, 1];
 
 interface Props {
   step: number;
@@ -82,12 +83,12 @@ export function Survey({ step, answers, onChange, onStep, onFinish }: Props) {
       ) : (
         <fieldset className="scale5">
           <legend className="sr-only">스스로 생각하는 정치 성향</legend>
-          {LEANS.map((l) => (
+          {SELF_LEANS.map((l) => (
             <label key={l}>
               <input type="radio" name="self-pos" checked={answers.selfPosition === l} onChange={() => onChange({ ...answers, selfPosition: l })} />
               <span>
-                <i style={{ background: leanColor(l) }} aria-hidden="true" />
-                {LEAN_NAME[l]}
+                <i style={{ background: selfColor(l) }} aria-hidden="true" />
+                {SELF_NAME[l]}
               </span>
             </label>
           ))}
@@ -156,7 +157,7 @@ function SourceRow({ src, answers, onFreq, onSelf }: { src: DietSource; answers:
             <option value="">잘 모르겠음 (계산 안 함)</option>
             {LEANS.map((l) => (
               <option key={l} value={l}>
-                {LEAN_NAME[l]}
+                {sideText(l)}
               </option>
             ))}
           </select>

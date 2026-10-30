@@ -6,12 +6,12 @@ import type { Answers, DietSource } from "./types";
 
 // 테스트용 가상 출처. 실제 매체 데이터와 무관하다.
 const S: DietSource[] = [
-  { id: "l2", name: "가상 진보 신문", group: "신문·통신", lean: -2, origin: "rated" },
-  { id: "l1", name: "가상 중도진보 방송", group: "방송", lean: -1, origin: "rated" },
+  { id: "l2", name: "가상 진보 신문", group: "신문·통신", lean: -1, origin: "rated" },
+  { id: "l1", name: "가상 진보 방송", group: "방송", lean: -1, origin: "rated" },
   { id: "c0", name: "가상 통신사", group: "신문·통신", lean: 0, origin: "rated" },
-  { id: "r1", name: "가상 중도보수 방송", group: "방송", lean: 1, origin: "rated" },
-  { id: "r2", name: "가상 보수 신문", group: "신문·통신", lean: 2, origin: "rated" },
-  { id: "r2web", name: "가상 보수 인터넷", group: "인터넷 언론", lean: 2, origin: "rated" },
+  { id: "r1", name: "가상 보수 방송", group: "방송", lean: 1, origin: "rated" },
+  { id: "r2", name: "가상 보수 신문", group: "신문·통신", lean: 1, origin: "rated" },
+  { id: "r2web", name: "가상 보수 인터넷", group: "인터넷 언론", lean: 1, origin: "rated" },
   { id: "nolean", name: "가상 미분류 신문", group: "신문·통신", lean: null, origin: "unrated-outlet" },
   { id: "portal", name: "가상 포털", group: "포털", lean: null, origin: "aggregator" },
   { id: "yt", name: "가상 정치 유튜브", group: "유튜브·팟캐스트", lean: null, origin: "unrated", selfRatable: true },
@@ -46,7 +46,13 @@ describe("roundLean: 진보·보수 대칭", () => {
   });
   it("-0이 아닌 0을 돌려준다", () => {
     expect(Object.is(roundLean(-0.2), 0)).toBe(true);
+  });
+  it("식단 위치(−1~+1) 이름은 2배 해서 다섯 단계로, 양쪽 대칭", () => {
     expect(leanLabel(-0.2)).toBe("중도");
+    expect(leanLabel(-0.25)).toBe("중도진보");
+    expect(leanLabel(0.25)).toBe("중도보수");
+    expect(leanLabel(-0.75)).toBe("진보");
+    expect(leanLabel(1)).toBe("보수");
   });
 });
 
@@ -60,10 +66,10 @@ describe("computeDiet", () => {
   });
 
   it("빈도 가중치 1·3·7로 가중 평균 성향을 낸다", () => {
-    // l2 매일(7) + r1 가끔(1) → (-2*7 + 1*1) / 8 = -1.625
+    // l2 매일(7) + r1 가끔(1) → (-1*7 + 1*1) / 8 = -0.75
     const r = computeDiet(S, A({ l2: 3, r1: 1 }));
     expect(r.total).toBe(8);
-    expect(r.avgLean).toBeCloseTo(-1.625);
+    expect(r.avgLean).toBeCloseTo(-0.75);
     expect(r.sideShare.L).toBeCloseTo(7 / 8);
     expect(r.sideShare.R).toBeCloseTo(1 / 8);
   });
@@ -102,19 +108,21 @@ describe("computeDiet", () => {
   });
 
   it("직접 매긴 성향은 근거 기반 평균과 섞지 않고 따로 계산한다", () => {
-    const r = computeDiet(S, A({ c0: 1, yt: 3 }, { selfRated: { yt: 2 } }));
+    const r = computeDiet(S, A({ c0: 1, yt: 3 }, { selfRated: { yt: 1 } }));
     expect(r.avgLean).toBe(0);
-    expect(r.avgLeanWithSelf).toBeCloseTo((0 * 1 + 2 * 7) / 8);
+    expect(r.avgLeanWithSelf).toBeCloseTo((0 * 1 + 1 * 7) / 8);
   });
 
   it("근거 기반 출처에 직접 매긴 값은 무시한다", () => {
-    const r = computeDiet(S, A({ c0: 1 }, { selfRated: { c0: 2 } }));
+    const r = computeDiet(S, A({ c0: 1 }, { selfRated: { c0: 1 } }));
     expect(r.avgLeanWithSelf).toBeNull();
   });
 
-  it("자기 위치 차이 = 자기 위치 - 식단 평균", () => {
-    const r = computeDiet(S, A({ l2: 3 }, { selfPosition: 0 }));
-    expect(r.gap).toBe(2);
+  it("자기 위치 차이 = 자기 위치 ÷ 2 − 식단 평균", () => {
+    expect(computeDiet(S, A({ l2: 3 }, { selfPosition: 0 })).gap).toBe(1);
+    // 스스로 '진보'(−2 → −1)라고 보고 진보 언론만 보면 차이 0
+    expect(computeDiet(S, A({ l2: 3 }, { selfPosition: -2 })).gap).toBe(0);
+    expect(computeDiet(S, A({ r2: 3 }, { selfPosition: 1 })).gap).toBe(-0.5);
   });
 });
 
@@ -152,11 +160,12 @@ describe("recommend", () => {
 describe("share", () => {
   const ids = new Set(S.map((s) => s.id));
   it("인코딩한 응답을 그대로 되살린다", () => {
-    const a = A({ l2: 3, yt: 1 }, { selfRated: { yt: -1 }, selfPosition: -1 });
+    const a = A({ l2: 3, yt: 1 }, { selfRated: { yt: -1 }, selfPosition: -2 });
     expect(decodeAnswers("#" + encodeAnswers(a), ids)).toEqual(a);
   });
   it("모르는 id와 범위 밖 값은 버린다", () => {
-    expect(decodeAnswers("#v=1&d=l2.3~hack.3~r2.9&p=5", ids)).toEqual(A({ l2: 3 }));
-    expect(decodeAnswers("#v=2&d=l2.3", ids)).toBeNull();
+    expect(decodeAnswers("#v=2&d=l2.3~hack.3~r2.9&s=yt.2&p=5", ids)).toEqual(A({ l2: 3 }));
+    // v1은 직접 매긴 성향이 −2~+2였던 옛 형식이라 받지 않는다
+    expect(decodeAnswers("#v=1&d=l2.3", ids)).toBeNull();
   });
 });

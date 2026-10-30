@@ -22,7 +22,8 @@ export const THRESHOLDS = {
   unclear: 0.3,
   portal: 0.5,
   lowVariety: 40,
-  gap: 1,
+  /** 자기 위치 척도 한 칸 = 식단 척도 0.5 */
+  gap: 0.5,
 } as const;
 
 export function diagnose(r: DietResult): Tip[] {
@@ -96,8 +97,8 @@ export function diagnose(r: DietResult): Tip[] {
     const dir = r.gap < 0 ? "진보" : "보수";
     tips.push({
       id: "gap",
-      rule: `|스스로 생각하는 위치 − 식단 위치| ≥ ${T.gap}`,
-      text: `스스로 생각하는 위치보다 실제 식단이 한 칸 이상 떨어져 있어요(스스로를 식단보다 ${dir} 쪽으로 봄). 내가 고른 매체가 내 생각과 다른 방향의 이야기를 들려주고 있을 수 있어요.`,
+      rule: `|스스로 생각하는 위치 ÷ 2 − 식단 위치| ≥ ${T.gap} (자기 위치 한 칸)`,
+      text: `스스로 생각하는 위치와 실제 식단이 한 칸(0.5) 이상 떨어져 있어요(스스로를 식단보다 ${dir} 쪽으로 봄). 내가 고른 매체가 내 생각과 다른 방향의 이야기를 들려주고 있을 수 있어요.`,
     });
   }
 
@@ -121,7 +122,7 @@ export const RULES: string[] = [
   `커뮤니티·SNS·메신저 비중 ≥ ${pct(THRESHOLDS.unclear)}이면 원문 확인 안내`,
   `포털 비중 ≥ ${pct(THRESHOLDS.portal)}이면 언론사 이름 확인 안내`,
   `매체 다양성 < ${THRESHOLDS.lowVariety}이면 경로 추가 권유`,
-  `스스로 생각하는 위치와 식단 위치 차이 ≥ ${THRESHOLDS.gap}칸이면 차이 안내`,
+  `스스로 생각하는 위치(÷2)와 식단 위치 차이 ≥ ${THRESHOLDS.gap}(자기 위치 한 칸)이면 차이 안내`,
 ];
 
 /**

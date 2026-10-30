@@ -1,5 +1,5 @@
-import { LEAN_NAME, SIDE_NAME, SIDES, leanLabel, type DietResult } from "./score";
-import { GROUPS, type Lean } from "./types";
+import { SELF_NAME, SIDE_NAME, SIDES, leanLabel, selfToScale, type DietResult } from "./score";
+import { GROUPS, type SelfLean } from "./types";
 
 /**
  * 공유용 이미지(1080×1350). 매체 이름은 넣지 않고 집계 숫자만 그린다.
@@ -18,7 +18,7 @@ function roundRect(ctx: CanvasRenderingContext2D, x: number, y: number, w: numbe
   ctx.roundRect(x, y, w, h, r);
 }
 
-export async function drawShareImage(r: DietResult, self: Lean | null, draft: boolean, site: string): Promise<HTMLCanvasElement> {
+export async function drawShareImage(r: DietResult, self: SelfLean | null, draft: boolean, site: string): Promise<HTMLCanvasElement> {
   await document.fonts?.ready;
   const W = 1080, H = 1350, P = 80;
   const cv = document.createElement("canvas");
@@ -43,7 +43,7 @@ export async function drawShareImage(r: DietResult, self: Lean | null, draft: bo
   ctx.fillStyle = g;
   roundRect(ctx, tx - 10, ty, tw + 20, 14, 7);
   ctx.fill();
-  const px = (v: number) => tx + ((v + 2) / 4) * tw;
+  const px = (v: number) => tx + ((v + 1) / 2) * tw; // 식단 척도 −1~+1
   const pin = (v: number, dashed: boolean) => {
     ctx.save();
     ctx.lineWidth = 6;
@@ -55,7 +55,7 @@ export async function drawShareImage(r: DietResult, self: Lean | null, draft: bo
     ctx.stroke();
     ctx.restore();
   };
-  if (self !== null) pin(self, true);
+  if (self !== null) pin(selfToScale(self), true);
   if (r.avgLean !== null) pin(r.avgLean, false);
   ctx.font = `500 24px ${MONO}`;
   ctx.fillStyle = C.muted;
@@ -67,7 +67,7 @@ export async function drawShareImage(r: DietResult, self: Lean | null, draft: bo
   ctx.textAlign = "left";
   ctx.font = `400 26px ${BODY}`;
   ctx.fillStyle = C.ink;
-  const legend = [`━ 실제 식단${r.avgLean === null ? " (계산 불가)" : ""}`, self === null ? "" : `┅ 내가 생각하는 나: ${LEAN_NAME[self]}`].filter(Boolean).join("     ");
+  const legend = [`━ 실제 식단${r.avgLean === null ? " (계산 불가)" : ""}`, self === null ? "" : `┅ 내가 생각하는 나: ${SELF_NAME[self]}`].filter(Boolean).join("     ");
   ctx.fillText(legend, P, ty + 130);
 
   // 점수 4칸
@@ -129,7 +129,7 @@ export async function drawShareImage(r: DietResult, self: Lean | null, draft: bo
   ctx.font = `400 23px ${BODY}`;
   const foot = [
     `성향 판단 가능 ${Math.round(r.coverage * 100)}% · 성향 위치는 근거 있는 언론사만으로 계산`,
-    draft ? "언론사 성향 값은 연구·조사 기반 초안(분류 기준 검토 중)" : "언론사 성향: 한국갤럽 2024(방송)·빅카인즈 2022(신문), 방향만 표시",
+    draft ? "언론사 성향 값은 연구·조사 기반 초안(분류 기준 검토 중)" : "언론사 성향: 방송 한국갤럽 2025년 4분기 · 신문 빅카인즈 2021–22, 방향만 표시",
     "응답은 브라우저 안에서만 계산했고 어디에도 보내지 않았어요",
   ];
   foot.forEach((t, i) => ctx.fillText(t, P, 1130 + i * 38, W - 2 * P));

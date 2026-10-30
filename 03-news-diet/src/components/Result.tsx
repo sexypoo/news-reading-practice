@@ -1,16 +1,20 @@
 import { useEffect, useRef } from "react";
-import { LEAN_IS_DRAFT, OUTLET_BY_ID, SOURCES } from "../lib/data";
+import { LEAN_IS_DRAFT, OUTLETS, OUTLET_BY_ID, SOURCES } from "../lib/data";
+
+const OUTLET_COUNT = OUTLETS.length;
+const RATED_WITH_LEAN = OUTLETS.filter((o) => o.lean !== null).length;
 import { diagnose, recommend } from "../lib/diagnose";
-import { FREQ_LABEL, FREQ_WEIGHT, LEAN_NAME, SIDE_NAME, SIDES, computeDiet, leanLabel, type DietResult } from "../lib/score";
-import { GROUPS, type Answers, type DietSource, type Lean } from "../lib/types";
+import { FREQ_LABEL, FREQ_WEIGHT, SELF_NAME, SIDE_NAME, SIDES, computeDiet, leanLabel, selfToScale, type DietResult } from "../lib/score";
+import { GROUPS, type Answers, type DietSource, type Lean, type SelfLean } from "../lib/types";
 import { Method } from "./Method";
 import { ShareBar } from "./ShareBar";
-import { DraftBadge, LeanChip, fmt, pct } from "./ui";
+import { DraftBadge, LeanChip, fmt, pct, sideText } from "./ui";
 
-const pos = (v: number) => `${((v + 2) / 4) * 100}%`;
+/** 식단 척도 −1(진보)~+1(보수)를 트랙 위 위치(%)로. */
+const pos = (v: number) => `${((v + 1) / 2) * 100}%`;
 const ORIGIN_LABEL: Record<DietSource["origin"], string> = {
   rated: "근거 있음",
-  "unrated-outlet": "성향 미분류",
+  "unrated-outlet": "분류 없음",
   aggregator: "혼합(포털)",
   unrated: "분류 불가",
   unclear: "출처 불명",
@@ -62,7 +66,7 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
         <p className="notice" role="note">
           <b>{LEAN_IS_DRAFT ? "검토 중" : "근거"}</b>
           <span>
-            언론사 성향은 한국갤럽(2024, 방송 시청자 성향)과 빅카인즈(2022, 신문 분류)에서 가져왔어요{LEAN_IS_DRAFT && <> (<b>초안</b>)</>}. 근거가 있는 곳은 28곳 중 16곳뿐이고 방향만 알 수 있어서, 숫자보다 경향으로 읽어 주세요.{" "}
+            언론사 성향은 방송은 한국갤럽 2025년 4분기(시청자 성향 구성), 신문은 빅카인즈 2021–22년 전문가 설문 분류에서 가져왔어요{LEAN_IS_DRAFT && <> (<b>초안</b>)</>}. 방향(진보·중도·보수)만 쓰고, 근거가 있는 곳은 {OUTLET_COUNT}곳 중 {RATED_WITH_LEAN}곳이에요.{" "}
             <button className="linkish" onClick={onAbout}>
               근거 보기
             </button>
@@ -82,7 +86,7 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
               </li>
               <li>
                 <i className="self" aria-hidden="true" />
-                내가 생각하는 나: {answers.selfPosition === null ? "답하지 않음" : LEAN_NAME[answers.selfPosition]}
+                내가 생각하는 나: {answers.selfPosition === null ? "답하지 않음" : `${SELF_NAME[answers.selfPosition]} (${fmt(selfToScale(answers.selfPosition))})`}
               </li>
               {r.avgLeanWithSelf !== null && (
                 <li>
@@ -91,8 +95,8 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
               )}
             </ul>
             <p className="muted small">
-              성향 위치는 성향 근거가 있는 언론사만으로 계산해요. −2는 그 언론사가 모두 진보 쪽, +2는 모두 보수 쪽이라는 뜻이에요. 이번 식단에서는 전체의 <b>{pct(r.coverage)}</b>가 여기에 해당해요.
-              {r.gap !== null && Math.abs(r.gap) >= 0.5 && ` 스스로 생각하는 위치와 ${fmt(Math.abs(r.gap), 1)}칸 차이가 나요.`}
+              성향 위치는 성향 근거가 있는 언론사만으로 계산해요. −1은 그 언론사가 모두 진보, +1은 모두 보수라는 뜻이에요. 이번 식단에서는 전체의 <b>{pct(r.coverage)}</b>가 여기에 해당해요.
+              {r.gap !== null && Math.abs(r.gap) >= 0.25 && ` 스스로 생각하는 위치와 ${fmt(Math.abs(r.gap), 2)}(자기 위치 척도로 ${fmt(Math.abs(r.gap) * 2, 1)}칸) 차이가 나요.`}
             </p>
           </section>
 
@@ -182,7 +186,7 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
                         </td>
                         <td>
                           <LeanChip lean={s.lean} unknownLabel={ORIGIN_LABEL[s.origin]} />
-                          {selfLean !== undefined && <div className="muted" style={{ fontSize: 12, marginTop: 4 }}>내 느낌: {LEAN_NAME[selfLean]}</div>}
+                          {selfLean !== undefined && <div className="muted" style={{ fontSize: 12, marginTop: 4 }}>내 느낌: {sideText(selfLean)}</div>}
                           {s.origin === "rated" && OUTLET_BY_ID[s.id]?.status === "draft" && <div className="muted" style={{ fontSize: 12, marginTop: 4 }}>초안</div>}
                         </td>
                       </tr>
@@ -213,28 +217,28 @@ function Stat({ label, value, unit, hint }: { label: string; value: number | str
   );
 }
 
-function Track({ r, self }: { r: DietResult; self: Lean | null }) {
+function Track({ r, self }: { r: DietResult; self: SelfLean | null }) {
   const desc = [
     r.avgLean === null ? "실제 식단 위치는 계산할 수 없음" : `실제 식단 위치 ${fmt(r.avgLean)} (${leanLabel(r.avgLean)})`,
-    self === null ? "" : `스스로 생각하는 위치 ${self} (${LEAN_NAME[self]})`,
+    self === null ? "" : `스스로 생각하는 위치 ${fmt(selfToScale(self))} (${SELF_NAME[self]})`,
   ]
     .filter(Boolean)
     .join(", ");
   return (
     <div>
-      <div className="track" role="img" aria-label={`진보 -2부터 보수 +2까지의 척도. ${desc}`}>
+      <div className="track" role="img" aria-label={`진보 −1부터 보수 +1까지의 척도. ${desc}`}>
         <div className="line" />
-        {[-2, -1, 0, 1, 2].map((t) => (
+        {[-1, -0.5, 0, 0.5, 1].map((t) => (
           <div key={t} className="tick" style={{ left: pos(t) }} />
         ))}
-        {self !== null && <div className="pin self" style={{ left: pos(self) }} />}
+        {self !== null && <div className="pin self" style={{ left: pos(selfToScale(self)) }} />}
         {r.avgLeanWithSelf !== null && <div className="pin with" style={{ left: pos(r.avgLeanWithSelf) }} />}
         {r.avgLean !== null && <div className="pin" style={{ left: pos(r.avgLean) }} />}
       </div>
       <div className="ends" aria-hidden="true">
-        <span className="label">진보 −2</span>
+        <span className="label">진보 −1</span>
         <span className="label">중도 0</span>
-        <span className="label">보수 +2</span>
+        <span className="label">보수 +1</span>
       </div>
     </div>
   );
@@ -244,7 +248,7 @@ function Distribution({ r }: { r: DietResult }) {
   const t = r.total || 1;
   const other = r.total - r.ratedWeight;
   const parts = [
-    ...SIDES.map((s) => ({ key: s, cls: `bg-${s}`, label: s === "C" ? "중도 언론사" : `${SIDE_NAME[s]} 쪽 언론사`, w: r.sideShare[s] * r.ratedWeight })),
+    ...SIDES.map((s) => ({ key: s, cls: `bg-${s}`, label: `${SIDE_NAME[s]} 언론사`, w: r.sideShare[s] * r.ratedWeight })),
     { key: "N", cls: "bg-none", label: "성향 계산 제외", w: other },
   ];
   return (

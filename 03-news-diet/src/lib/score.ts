@@ -1,4 +1,4 @@
-import { GROUPS, type Answers, type DietSource, type Group, type Lean } from "./types";
+import { GROUPS, type Answers, type DietSource, type Group, type SelfLean } from "./types";
 
 /**
  * 빈도 → 가중치. 대략 "일주일에 며칠 보는가"로 정했다.
@@ -11,7 +11,10 @@ export const FREQ_HINT = ["", "주 1일 이하", "주 2~5일", "거의 매일"] 
 export type Side = "L" | "C" | "R";
 export const SIDES: Side[] = ["L", "C", "R"];
 export const SIDE_NAME: Record<Side, string> = { L: "진보", C: "중도", R: "보수" };
-export const LEAN_NAME: Record<Lean, string> = { [-2]: "진보", [-1]: "중도진보", 0: "중도", 1: "중도보수", 2: "보수" };
+/** 스스로 생각하는 위치 5단계 이름. 식단 위치(−1~+1)를 부를 때도 2배 해서 이 이름을 쓴다. */
+export const SELF_NAME: Record<SelfLean, string> = { [-2]: "진보", [-1]: "중도진보", 0: "중도", 1: "중도보수", 2: "보수" };
+/** 5단계 자기 위치를 식단 척도(−1~+1)로: ÷2. 진보 −1, 중도진보 −0.5, … */
+export const selfToScale = (s: SelfLean) => s / 2;
 
 export const sideOf = (lean: number): Side => (lean < 0 ? "L" : lean > 0 ? "R" : "C");
 
@@ -48,7 +51,7 @@ export interface DietResult {
   coverage: number;
   /** 근거 기반 출처 안에서 진보·중도·보수 비율. ratedWeight가 0이면 모두 0. */
   sideShare: Record<Side, number>;
-  /** 근거 기반 출처의 가중 평균 성향(-2~2). 없으면 null. */
+  /** 근거 기반 출처의 가중 평균 성향(−1~+1). 없으면 null. */
   avgLean: number | null;
   /** 사용자가 직접 매긴 성향까지 포함한 평균. 직접 매긴 게 없으면 null. */
   avgLeanWithSelf: number | null;
@@ -62,9 +65,9 @@ export interface DietResult {
   /** 원 출처를 확인하기 어려운 경로의 비중(0~1). */
   unclearShare: number;
   aggregatorShare: number;
-  /** 분류 불가 + 성향 미분류 언론사 비중(0~1). */
+  /** 분류 불가 + 분류 없는 언론사 비중(0~1). */
   unratedShare: number;
-  /** 스스로 생각하는 위치 - 실제 평균. 양수면 스스로를 실제보다 보수 쪽으로 봄. */
+  /** 스스로 생각하는 위치(÷2) − 실제 평균. 양수면 스스로를 실제보다 보수 쪽으로 봄. 0.5가 자기 위치 척도 한 칸. */
   gap: number | null;
 }
 
@@ -125,16 +128,17 @@ export function computeDiet(sources: DietSource[], answers: Answers): DietResult
     unclearShare: total ? unclear / total : 0,
     aggregatorShare: total ? aggregator / total : 0,
     unratedShare: total ? unrated / total : 0,
-    gap: answers.selfPosition !== null && avgLean !== null ? answers.selfPosition - avgLean : null,
+    gap: answers.selfPosition !== null && avgLean !== null ? selfToScale(answers.selfPosition) - avgLean : null,
   };
 }
 
 /**
- * -2~2 평균을 가장 가까운 다섯 단계로. Math.round는 -0.5→0, 0.5→1처럼 한쪽으로 치우치므로
+ * −2~2 값을 가장 가까운 다섯 단계로. Math.round는 −0.5→0, 0.5→1처럼 한쪽으로 치우치므로
  * 절댓값을 반올림해 진보·보수 양쪽을 똑같이 다룬다.
  */
-export function roundLean(v: number): Lean {
+export function roundLean(v: number): SelfLean {
   const r = Math.sign(v) * Math.round(Math.abs(v));
-  return (Math.max(-2, Math.min(2, r)) || 0) as Lean;
+  return (Math.max(-2, Math.min(2, r)) || 0) as SelfLean;
 }
-export const leanLabel = (v: number): string => LEAN_NAME[roundLean(v)];
+/** 식단 위치(−1~+1)의 이름: 2배 해서 다섯 단계로 반올림. −0.25 → 중도진보, −0.75 → 진보. */
+export const leanLabel = (v: number): string => SELF_NAME[roundLean(v * 2)];

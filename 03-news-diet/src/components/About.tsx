@@ -1,27 +1,33 @@
-import { LEAN_IS_DRAFT, LEAN_SOURCE_BY_ID, LEAN_SOURCES, OUTLETS, PLATFORMS } from "../lib/data";
+import { LEAN_IS_DRAFT, LEAN_SOURCE_BY_ID, LEAN_SOURCES, OUTLETS, OUTLETS_FILE, PLATFORMS } from "../lib/data";
 import { DraftBadge, LeanChip } from "./ui";
 
 const ORIGIN_TEXT = { aggregator: "혼합(성향 계산 제외)", unrated: "분류 불가", unclear: "출처 불명" } as const;
+const SOURCE_SHORT: Record<string, string> = {
+  "bigkinds-expert": "빅카인즈 전문가 설문",
+  "bigkinds-lit": "빅카인즈 문헌 분류",
+};
+const shortName = (id: string) => SOURCE_SHORT[id] ?? (/^gallup-(\d{4})q(\d)$/.exec(id) ? id.replace(/^gallup-(\d{4})q(\d)$/, "한국갤럽 $1년 $2분기") : id);
 
 export function About() {
+  const rated = OUTLETS.filter((o) => o.lean !== null).length;
   return (
     <div className="stack" style={{ gap: 24 }}>
       <section className="prose" aria-labelledby="h-about">
         <span className="label">방법과 데이터</span>
         <h2 id="h-about">성향 값은 어디서 왔나요?</h2>
         <p>
-          언론사의 정치 성향은 근거 없이 매기지 않았어요. 조사해 보니 한국 언론사 전체를 하나의 점수로 잰 공개 자료는 없었고, 쓸 수 있는 근거는 두 가지였어요.
+          언론사의 정치 성향은 근거 없이 매기지 않았어요. 한국 언론사 전체를 하나의 점수로 잰 공개 자료는 없어서, 매체 유형마다 대표 출처 하나를 정해 쓰고 출처끼리 평균하지 않아요. 이 기준은 같은 포트폴리오의 세 앱(프레이밍 게임, 보도 비교, 뉴스 식단)이 함께 써요.
         </p>
         <ul>
           <li>
-            <b>방송 7곳</b>: 한국갤럽 2024년 2분기 조사에서 그 채널을 즐겨 보는 사람들의 성향 구성비. (진보% − 보수%)가 +10%p 이상이면 진보 쪽, −10%p 이하면 보수 쪽, 그 사이면 중도(이용자 성향이 고름)로 정했어요. 매체의 보도 내용이 아니라 <b>시청자의 성향</b>이라는 점에 주의하세요.
+            <b>방송</b>: 한국갤럽 「한국인이 즐겨보는 뉴스 채널」 최신 차수(2025년 4분기). 그 채널을 가장 즐겨 보는 사람들의 (보수% − 진보%)에서 전체 응답자의 같은 값(+3%p)을 뺀 차이가 +10%p 초과면 보수, −10%p 미만이면 진보, 그 사이면 중도예요. 방송사의 논조가 아니라 <b>시청자 구성</b>이라는 점에 주의하세요.
           </li>
           <li>
-            <b>신문</b>: 빅카인즈 이슈리포트(2022)의 진보·보수 분류(문헌 분류, 전문가 10명 설문 분류). 두 분류가 다르면 표에 적었고, 방송은 더 최신인 갤럽 자료를 우선했어요.
+            <b>신문·통신·인터넷</b>: 빅카인즈 × 언더스코어 이슈 리포트(2021.11–2022.3)의 전문가 설문 분류. 거기 없는 매체만 같은 보고서의 문헌 분류로 채워요. 보고서가 중도 목록을 밝히지 않아서, 목록에 없는 매체는 중도가 아니라 <b>분류 없음</b>이에요.
           </li>
         </ul>
         <p>
-          두 자료 모두 <b>방향</b>(진보 쪽/보수 쪽)만 알려 주고 ‘약간’, ‘매우’ 같은 <b>세기</b>는 알려 주지 않아요. 그래서 성향 값은 진보 쪽 −2, 중도 0, 보수 쪽 +2 세 가지만 써요. 식단 위치 −2는 ‘근거 있는 출처가 모두 진보 쪽’이라는 뜻이지 ‘아주 진보적인 매체’라는 뜻이 아니에요. 근거를 찾지 못한 언론사는 <b>성향 미분류</b>로 두고 계산에서 뺐어요. 성향은 시기에 따라 바뀌므로 기준 연도(2022, 2024)를 함께 봐 주세요.
+          두 자료 모두 <b>방향</b>만 알려 주고 ‘약간’, ‘매우’ 같은 세기는 알려 주지 않아요. 그래서 값은 진보 −1, 중도 0, 보수 +1 세 가지와 분류 없음만 써요. 식단 위치 −1은 ‘근거 있는 언론사가 모두 진보’라는 뜻이지 ‘아주 진보적인 매체’라는 뜻이 아니에요. 지금 {OUTLETS.length}곳 중 {rated}곳에 값이 있어요.
         </p>
         {LEAN_IS_DRAFT ? (
           <p className="notice" role="note">
@@ -31,9 +37,15 @@ export function About() {
         ) : (
           <p className="notice" role="note">
             <b>기준 확정</b>
-            <span>2026년 10월 25일에 위 규칙(갤럽 ±10%p, 빅카인즈 범주, 방향만)으로 확정했어요. 성향은 시기에 따라 바뀌므로 새 조사가 나오면 다시 반영해요.</span>
+            <span>2026년 10월 30일에 세 앱 공통 기준으로 확정했어요(데이터 갱신 {OUTLETS_FILE.updatedAt}). 갤럽 새 차수가 나오면 다시 반영해요.</span>
           </p>
         )}
+        <h3>한계</h3>
+        <ul>
+          {OUTLETS_FILE.caveats.map((c) => (
+            <li key={c}>{c}</li>
+          ))}
+        </ul>
         <p>
           정치 유튜브 채널, 팟캐스트, 커뮤니티는 믿을 만한 성향 측정 자료가 부족해서 <b>분류 불가</b> 또는 <b>출처 불명</b>으로 두었어요. 대신 유튜브·팟캐스트는 원하면 ‘내 느낌’을 적을 수 있고, 이 값은 근거 기반 위치와 섞지 않고 따로 보여 줘요.
         </p>
@@ -47,27 +59,32 @@ export function About() {
               <tr>
                 <th scope="col">언론사</th>
                 <th scope="col">종류</th>
-                <th scope="col">방향(값)</th>
+                <th scope="col">성향(값)</th>
                 <th scope="col">근거</th>
-                <th scope="col">상태</th>
               </tr>
             </thead>
             <tbody>
               {OUTLETS.map((o) => (
                 <tr key={o.id}>
-                  <th scope="row" style={{ color: "var(--ink)", fontSize: 13.5 }}>
+                  <th scope="row" style={{ color: "var(--ink)", fontSize: 13.5, whiteSpace: "nowrap" }}>
                     {o.name}
                   </th>
                   <td style={{ whiteSpace: "nowrap" }}>{o.type}</td>
                   <td style={{ whiteSpace: "nowrap" }}>
-                    <LeanChip lean={o.lean} unknownLabel="미분류" />
+                    <LeanChip lean={o.lean} />
                     {o.lean !== null && <span className="muted" style={{ fontFamily: "var(--mono)", fontSize: 12, marginLeft: 6 }}>({o.lean > 0 ? `+${o.lean}` : o.lean})</span>}
                   </td>
                   <td className="small">
-                    {o.leanSource.length ? o.leanSource.map((id) => LEAN_SOURCE_BY_ID[id]?.short ?? id).join(", ") : <span className="muted">확인된 근거 없음</span>}
-                    {o.leanNote && <div className="muted" style={{ fontSize: 12 }}>{o.leanNote}</div>}
+                    {o.leanSource ? (
+                      <>
+                        <b>{shortName(o.leanSource)}</b>
+                        {LEAN_SOURCE_BY_ID[o.leanSource] && <span className="muted"> · {LEAN_SOURCE_BY_ID[o.leanSource].period.split(" (")[0].split(",")[0]}</span>}
+                      </>
+                    ) : (
+                      <span className="muted">확인된 근거 없음</span>
+                    )}
+                    <div className="muted" style={{ fontSize: 12 }}>{o.leanDetail}</div>
                   </td>
-                  <td className="small" style={{ whiteSpace: "nowrap" }}>{o.status === "draft" ? "초안" : "확정"}</td>
                 </tr>
               ))}
             </tbody>
@@ -77,26 +94,25 @@ export function About() {
 
       <section className="panel section" aria-labelledby="h-refs">
         <h3 id="h-refs">참고 자료</h3>
-        {LEAN_SOURCES.length ? (
-          <ol className="small" style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 10 }}>
-            {LEAN_SOURCES.map((s) => (
-              <li key={s.id}>
-                <b>{s.short}</b> — {s.citation}
-                {s.url && (
-                  <>
-                    {" "}
-                    <a href={s.url} target="_blank" rel="noreferrer">
-                      원문
-                    </a>
-                  </>
-                )}
-                <div className="muted">측정 방법: {s.method}</div>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <p className="muted small">아직 확인된 자료가 없어요.</p>
-        )}
+        <ol className="small" style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 12 }}>
+          {LEAN_SOURCES.map((s) => (
+            <li key={s.id}>
+              <b>{shortName(s.id) === s.id ? s.citation : shortName(s.id)}</b>
+              {shortName(s.id) !== s.id && <> — {s.citation}</>}
+              {s.url && (
+                <>
+                  {" "}
+                  <a href={s.url} target="_blank" rel="noreferrer">
+                    원문
+                  </a>
+                </>
+              )}
+              <div className="muted">조사 시점: {s.period} · 적용: {s.appliesTo}</div>
+              <div className="muted">환산: {s.conversion}</div>
+              {s.checked && <div className="muted">확인: {s.checked}</div>}
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="panel section" aria-labelledby="h-platforms">

@@ -7,7 +7,7 @@ import { fmt } from "./ui";
 export function Method({ r, answers }: { r: DietResult; answers: Answers }) {
   const sideW = SIDES.map((s) => fmt(r.sideShare[s] * r.ratedWeight, 1));
   const groupW = GROUPS.map((g) => r.groupWeight[g]);
-  const selfLine = answers.selfPosition === null ? "자기 위치 응답 없음" : `차이 = ${answers.selfPosition} − ${r.avgLean === null ? "?" : fmt(r.avgLean)} = ${r.gap === null ? "?" : fmt(r.gap)}`;
+  const selfLine = answers.selfPosition === null ? "자기 위치 응답 없음" : `차이 = ${answers.selfPosition} ÷ 2 − ${r.avgLean === null ? "?" : fmt(r.avgLean)} = ${r.gap === null ? "?" : fmt(r.gap)}`;
   return (
     <section className="panel" aria-labelledby="h-method">
       <details>
@@ -21,24 +21,24 @@ export function Method({ r, answers }: { r: DietResult; answers: Answers }) {
 
           <h4 className="label">2. 출처 분류</h4>
           <div className="formula">
-            근거 있음: 연구·조사로 성향 값(-2~+2)이 있는 언론사 → 성향 계산에 포함{"\n"}
-            성향 미분류: 언론사지만 확인된 근거가 없음 → 제외{"\n"}
+            근거 있음: 공통 기준으로 성향 값(−1·0·+1)이 있는 언론사 → 성향 계산에 포함{"\n"}
+            분류 없음: 언론사지만 확인된 근거가 없음 → 제외{"\n"}
             혼합(포털): 여러 언론사가 섞여 있음 → 제외{"\n"}
             분류 불가: 유튜브·팟캐스트 채널 등 근거 자료 부족 → 제외(내 느낌은 따로){"\n"}
             출처 불명: 커뮤니티·SNS·메신저·추천 피드 → 제외, '출처 불명' 비율로 따로 셈
           </div>
 
-          <h4 className="label">2-1. 언론사 성향 값 (확정 기준)</h4>
+          <h4 className="label">2-1. 언론사 성향 값 (세 앱 공통 확정 기준)</h4>
           <div className="formula">
-            방송: 한국갤럽 2024Q2 선호자 구성비로 d = 진보% − 보수%{"\n"}  d ≥ +10%p → 진보 쪽(−2) · d ≤ −10%p → 보수 쪽(+2) · 그 사이 → 중도(0){"\n"}
-            신문: 빅카인즈 2022 진보·보수 분류 → 진보 쪽(−2) / 보수 쪽(+2){"\n"}
-            근거가 방향만 알려 주므로 세기(±1)는 쓰지 않음. 자세한 출처는 ‘방법과 데이터’
+            방송: 한국갤럽 2025년 4분기 선호자 구성비로{"\n"}  d = (선호자 보수% − 진보%) − (전체 응답자 보수% − 진보% = +3%p){"\n"}  d &gt; +10%p → 보수(+1) · d &lt; −10%p → 진보(−1) · 그 사이 → 중도(0){"\n"}
+            신문·통신·인터넷: 빅카인즈 2021–22 전문가 설문 분류(없으면 문헌 분류){"\n"}  진보 → −1 · 보수 → +1 · 목록에 없음 → 분류 없음{"\n"}
+            근거가 방향만 알려 주므로 세기는 쓰지 않음. 자세한 출처는 ‘방법과 데이터’
           </div>
 
           <h4 className="label">3. 성향 위치</h4>
           <div className="formula">
-            위치 = Σ(성향 × 가중치) ÷ Σ(근거 있는 출처의 가중치){"\n"}= {r.avgLean === null ? "근거 있는 출처 없음" : `${fmt(r.avgLean * r.ratedWeight, 2)} ÷ ${r.ratedWeight} = ${fmt(r.avgLean)}`}
-            {"\n"}다섯 단계 이름은 절댓값을 반올림해 진보·보수를 대칭으로 정함 (±0.5 → ±1)
+            위치 = Σ(성향 × 가중치) ÷ Σ(근거 있는 출처의 가중치), 범위 −1(진보) ~ +1(보수){"\n"}= {r.avgLean === null ? "근거 있는 출처 없음" : `${fmt(r.avgLean * r.ratedWeight, 2)} ÷ ${r.ratedWeight} = ${fmt(r.avgLean)}`}
+            {"\n"}이름: 위치 × 2를 절댓값 기준으로 반올림해 다섯 단계(진보·중도진보·중도·중도보수·보수)로, 진보·보수 대칭{"\n"}스스로 생각하는 위치(다섯 단계 −2~+2)는 ÷2 해서 같은 척도에 놓음
             {"\n"}
             {selfLine}
           </div>
