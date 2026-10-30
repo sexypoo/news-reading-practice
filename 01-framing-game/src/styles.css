@@ -149,12 +149,15 @@ mark.tok-miss { background: color-mix(in srgb, var(--marker) 45%, transparent); 
 .gcard { display: grid; gap: 6px; align-content: start; }
 .gcard h3 { font-size: 20px; }
 .examples { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 14px; }
-.draft { border-color: var(--r2); background: color-mix(in srgb, var(--r1) 14%, var(--surface)); display: grid; gap: 4px; }
+.more { margin-top: 12px; }
+.more summary { cursor: pointer; font-weight: 600; font-size: 14px; }
 .method h3 { font-size: 20px; margin-bottom: 8px; }
 .method h4 { font-family: var(--body); font-size: 15px; margin: 16px 0 6px; }
 .table-scroll { overflow-x: auto; margin-top: 12px; }
-.otable { width: 100%; min-width: 560px; border-collapse: collapse; font-size: 14px; }
+.otable { width: 100%; min-width: 640px; border-collapse: collapse; font-size: 14px; }
 .otable th[scope="row"] { white-space: nowrap; }
+.otable td:nth-child(2), .otable td:nth-child(3), .otable td:nth-child(4) { white-space: nowrap; }
+.otable td:nth-child(5) { min-width: 260px; }
 .otable th, .otable td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .otable thead th { font-family: var(--mono); font-size: 12px; color: var(--muted); font-weight: 500; }
 .otable .num { font-family: var(--mono); }

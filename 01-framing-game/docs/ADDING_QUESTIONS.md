@@ -19,7 +19,7 @@ npm run collect -- 키워드1 키워드2
 좋은 짝의 조건:
 
 - **같은 사건, 같은 날 전후**의 보도일 것. 의견 기사·칼럼·사진 기사보다는 일반 기사 제목.
-- 진보 쪽은 `lean < 0`, 보수 쪽은 `lean > 0`인 매체. 성향 출처가 없는 매체(`lean: null`, 예: 연합뉴스)는 `others`에만 넣습니다.
+- 진보 쪽은 `lean: -1`, 보수 쪽은 `lean: 1`인 매체. 중도(`0`)나 분류 없음(`null`, 예: 연합뉴스) 매체는 `others`에만 넣습니다.
 - 한쪽 제목에만 프레임 단어가 몰리지 않게. 세트 전체에서 진보·보수의 기법 수가 같아야 합니다(`npm run check:data`가 확인).
 - '쉬운' 문제만 모으지 말 것. 진보 매체가 진보 정부를 비판하거나 양쪽이 같은 은유를 쓰는 사례가 오히려 학습에 좋습니다.
 
@@ -43,7 +43,7 @@ npm run collect -- 키워드1 키워드2
 - `title`, `date`, `url`은 `data/candidates/*.json`에서 **복사해서 붙여 넣으세요**(직접 타이핑하지 말 것).
 - `frames[].text`는 제목 안에 그대로 있는 부분 문자열이어야 합니다. 같은 말이 두 번 나오면 첫 번째가 칠해집니다.
 - `tech`는 `src/data/techniques.ts`의 기법 id 중 하나: `number`, `contrast`, `repeat`, `motive`, `evaluation`, `intensifier`, `angle`, `metaphor`, `label`, `quote`, `verb`, `causal`.
-- 새 언론사를 쓰려면 `src/data/outlets.json`에 먼저 추가하고, **출처가 있는 성향 값만** 넣습니다. 출처가 없으면 `lean: null`.
+- 언론사 성향은 프레임 랩 공통 기준(`shared/outlets.json`)을 복사한 것입니다. `src/data/outlets.json`을 직접 고치지 마세요. 새 매체가 필요하면 공통 기준에 먼저 추가한 뒤 `npm run sync:outlets`로 복사합니다(`outlet` 값은 공통 기준의 `id`).
 
 ## 4. 확인
 

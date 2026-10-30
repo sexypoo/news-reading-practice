@@ -29,9 +29,11 @@ export interface Outlet {
   id: string;
   name: string;
   type: "신문" | "방송" | "통신" | "인터넷";
-  lean: number | null;
-  leanSource: string[];
-  status: "draft" | "confirmed";
+  /** 방향만: 진보 -1, 중도 0, 보수 +1, 근거 없음 null */
+  lean: -1 | 0 | 1 | null;
+  leanSource: string | null;
+  leanDetail: string;
+  status: "confirmed";
 }
 
 export type Mode = "quick" | "deep";

@@ -82,7 +82,7 @@ export function OtherHeadline({ headline: h }: { headline: Headline }) {
   return (
     <li className={`other ${side ? `side-${side}` : "side-none"}`}>
       <span className="outlet">
-        {side ? <span className={`chip ${side}`}>{SIDE_NAME[side]} 성향 분류</span> : <span className="chip C">성향 분류 없음</span>}
+        {side ? <span className={`chip ${side}`}>{SIDE_NAME[side]} 성향 분류</span> : <span className="chip C">{OUTLETS[h.outlet]?.lean === 0 ? "중도 분류" : "성향 분류 없음"}</span>}
         <b>{OUTLETS[h.outlet]?.name}</b> · {formatDate(h.date)}
       </span>
       <p className="t">{highlight(h.title, h.frames).map((s, k) => s.tech ? <mark key={k} title={TECHNIQUES[s.tech].name}>{s.text}</mark> : <span key={k}>{s.text}</span>)}</p>

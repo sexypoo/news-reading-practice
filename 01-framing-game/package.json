@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "check:data": "node scripts/check-data.mjs",
     "verify:headlines": "node scripts/verify-headlines.mjs",
-    "collect": "node scripts/collect-rss.mjs"
+    "collect": "node scripts/collect-rss.mjs",
+    "sync:outlets": "node scripts/sync-outlets.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

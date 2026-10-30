@@ -74,7 +74,7 @@ export default function App() {
 
       <footer>
         <div className="wrap">
-          헤드라인 저작권은 각 언론사에 있으며, 교육 목적으로 제목과 원문 링크만 인용합니다. 언론사 성향 분류는 <b>검토 중(draft)</b>인 초안이며 실제 언론사에 대한 평가가 아닙니다.
+          헤드라인 저작권은 각 언론사에 있으며, 교육 목적으로 제목과 원문 링크만 인용합니다. 언론사 성향 분류는 공개된 조사(2021–22년 빅카인즈 전문가 설문)를 옮긴 것으로, 이 게임이 내린 평가가 아닙니다.
           {" "}<button type="button" className="linkish" onClick={() => go("method")}>분류 기준 보기</button>
         </div>
       </footer>

@@ -122,7 +122,7 @@ export function Game({ onOpen }: { onOpen: (view: "techniques" | "method") => vo
         })}
       </div>
       <p className="muted small">
-        언론사 성향 분류는 출처가 있는 값만 쓰며 아직 <b>검토 중(draft)</b>입니다.{" "}
+        언론사 성향 분류는 출처가 있는 값만 씁니다(2021–22년 조사 기준).{" "}
         <button type="button" className="linkish" onClick={() => onOpen("method")}>분류 기준과 데이터 출처 보기</button>
       </p>
     </div>

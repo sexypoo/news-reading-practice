@@ -116,7 +116,7 @@ export function RoundView({ round, order, mode, index, total, onAnswer, onNext, 
               <ul className="others">{round.others.map(h => <OtherHeadline key={h.url} headline={h} />)}</ul>
             </>
           )}
-          <p className="disclaimer">형광펜과 기법 이름은 제작자의 해석입니다. 성향 분류는 매체 단위이며 검토 중(draft)입니다.</p>
+          <p className="disclaimer">형광펜과 기법 이름은 제작자의 해석입니다. 성향 분류는 기사가 아닌 매체 단위이며, 2021–22년 조사 기준입니다.</p>
           <div className="row">
             <button type="button" className="btn" onClick={onNext}>{index + 1 < total ? "다음 문제 →" : "결과 보기"}</button>
           </div>
