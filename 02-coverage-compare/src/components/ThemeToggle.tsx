@@ -23,8 +23,8 @@ export function ThemeToggle() {
     try { if (t === "system") localStorage.removeItem("theme"); else localStorage.setItem("theme", t); } catch { /* 저장 못 해도 동작 */ }
   }
   return (
-    <button className="btn ghost small" onClick={change} aria-label={`테마: ${NAME[theme]}. 눌러서 ${NAME[NEXT[theme]]}로 바꾸기`}>
-      테마 · {NAME[theme]}
+    <button className="link-btn" onClick={change} aria-label={`화면 테마 ${NAME[theme]}. 눌러서 ${NAME[NEXT[theme]]}로 바꾸기`}>
+      테마 {NAME[theme]}
     </button>
   );
 }
