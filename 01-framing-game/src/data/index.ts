@@ -31,5 +31,4 @@ export const leanSide = (outletId: string): "L" | "R" | null => {
   const l = OUTLETS[outletId]?.lean;
   return l === -1 ? "L" : l === 1 ? "R" : null;
 };
-export const LEAN_NAME = (l: Outlet["lean"]) => l === -1 ? "진보" : l === 1 ? "보수" : l === 0 ? "중도" : "분류 없음";
 export const SIDE_NAME = { L: "진보", R: "보수" } as const;

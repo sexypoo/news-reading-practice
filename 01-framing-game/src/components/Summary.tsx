@@ -59,67 +59,85 @@ export function Summary({ deck, results, mode, onRestart, onRetryWrong, onSwitch
   };
 
   return (
-    <section className="panel summary" aria-labelledby="sum-title">
-      <span className="label">결과 · {mode === "quick" ? "빠른 판정" : "단서 찾기"}</span>
-      <h2 id="sum-title">{total}문제 중 {correct}개를 맞혔어요.</h2>
-      <p className="muted">{message}</p>
-
-      <div className="stats">
-        <div className="stat"><span className="label">정답</span><span className="v">{correct}/{total}</span></div>
-        <div className="stat"><span className="label">어려움 문제</span><span className="v">{hardCorrect}/{hard.length}</span></div>
-        {clueRate != null && <div className="stat"><span className="label">단서 찾은 비율</span><span className="v">{clueRate}%</span></div>}
-        {clueRate != null && <div className="stat"><span className="label">해설과 다른 선택</span><span className="v">{clueExtra}개</span></div>}
-      </div>
-
-      <h3>기법별로 보면</h3>
-      <p className="muted small">
-        {mode === "deep" ? "막대는 그 기법이 쓰인 제목 중 단서를 하나라도 찾은 비율입니다." : "막대는 그 기법이 쓰인 제목 수, 빨간 부분은 그중 내가 틀린 문제의 제목 수입니다."}
-      </p>
-      <ul className="techbars">
-        {stats.map(([t, s]) => {
-          const max = Math.max(...stats.map(([, x]) => x.seen));
-          const w = mode === "deep" ? (s.found / s.seen) * 100 : (s.seen / max) * 100;
-          const inner = mode === "deep" ? 100 : (s.inWrong / s.seen) * 100;
-          return (
-            <li key={t}>
-              <button type="button" className="linkish tname" onClick={() => onOpen("techniques")}>{TECHNIQUES[t].name}</button>
-              <span className="tbar" aria-hidden="true"><span style={{ width: `${w}%` }}><span style={{ width: `${inner}%` }} /></span></span>
-              <span className="tval">{mode === "deep" ? `${s.found}/${s.seen} 찾음` : `${s.seen}번${s.inWrong ? ` · 틀린 문제 ${s.inWrong}` : ""}`}</span>
-            </li>
-          );
-        })}
-      </ul>
-      {weak.length > 0 && (
-        <div className="lesson">
-          <span className="label">다음에 더 살펴볼 기법</span>
-          {weak.map(t => <p key={t}><b>{TECHNIQUES[t].name}</b> — {TECHNIQUES[t].ask}</p>)}
+    <>
+      <section className="row first summary" aria-labelledby="sum-title">
+        <p className="name">결과</p>
+        <div className="body">
+          <p className="name-sub">{mode === "quick" ? "빠른 판정" : "단서 찾기"}</p>
+          <p className="big-num" aria-hidden="true">{correct}<span> / {total}</span></p>
+          <h2 id="sum-title" className="topic">{total}문제 중 {correct}개를 맞혔어요.</h2>
+          <p className="lead">{message}</p>
+          <dl className="stats">
+            <div><dt>어려움 문제</dt><dd>{hard.length}문제 중 {hardCorrect}개</dd></div>
+            {clueRate != null && <div><dt>단서 찾은 비율</dt><dd>{clueRate}%</dd></div>}
+            {clueRate != null && <div><dt>해설과 다르게 고른 단어</dt><dd>{clueExtra}개</dd></div>}
+          </dl>
+          <div className="actions">
+            <button type="button" className="btn primary" onClick={onRestart}>다시 하기</button>
+            {correct < total && <button type="button" className="btn quiet" onClick={onRetryWrong}>틀린 문제만 다시</button>}
+            <button type="button" className="btn quiet" onClick={onSwitchMode}>{mode === "quick" ? "단서 찾기로 하기" : "빠른 판정으로 하기"}</button>
+            <button type="button" className="btn quiet" onClick={share}>결과 공유</button>
+          </div>
+          <p className="note" role="status" aria-live="polite">{shareMsg}</p>
+          <p className="note">다시 하기는 문제 순서와 A, B 자리를 새로 섞습니다.{total < ROUNDS.length && " 틀린 문제만 다시 푼 결과는 최고 기록에 반영하지 않아요."}</p>
         </div>
-      )}
+      </section>
 
-      <h3>문제별 다시 보기</h3>
-      <ol className="recap">
-        {deck.map((d, k) => (
-          <li key={d.round.id} className={results[k]?.correct ? "ok" : "no"}>
-            <span className="mark-icon" aria-label={results[k]?.correct ? "맞힘" : "틀림"}>{results[k]?.correct ? "✓" : "✗"}</span>
-            <span><b>{d.round.topic}</b>
-              <span className="recap-links">
-                {(["L", "R"] as const).map(s => (
-                  <a key={s} href={d.round.pair[s].url} target="_blank" rel="noopener noreferrer">{OUTLETS[d.round.pair[s].outlet]?.name} 원문 ↗</a>
-                ))}
-              </span>
-            </span>
-          </li>
-        ))}
-      </ol>
+      <section className="row" aria-labelledby="tech-title">
+        <p className="name" id="tech-title">기법별로 보면</p>
+        <div className="body">
+          <p className="note">
+            {mode === "deep"
+              ? "칸 하나가 그 기법이 쓰인 제목 하나입니다. 진한 칸은 단서를 하나라도 찾은 제목입니다."
+              : "칸 하나가 그 기법이 쓰인 제목 하나입니다. 진한 칸은 내가 틀린 문제의 제목입니다."}
+          </p>
+          <ul className="list techs">
+            {stats.map(([t, st]) => {
+              const dark = mode === "deep" ? st.found : st.inWrong;
+              return (
+                <li key={t}>
+                  <button type="button" className="text-btn strong" onClick={() => onOpen("techniques")}>{TECHNIQUES[t].name}</button>
+                  <span className="tech-row">
+                    <span className="cells" aria-hidden="true">
+                      {Array.from({ length: st.seen }, (_, k) => <i key={k} className={k < dark ? "on" : undefined} />)}
+                    </span>
+                    <span className="num">{mode === "deep" ? `${st.seen}개 중 ${st.found}개 찾음` : `${st.seen}개${st.inWrong ? `, 틀린 문제 ${st.inWrong}개` : ""}`}</span>
+                  </span>
+                </li>
+              );
+            })}
+          </ul>
+          {weak.length > 0 && (
+            <div className="next-look">
+              <h3 className="subhead">다음에 더 살펴볼 기법</h3>
+              <ul className="list">
+                {weak.map(t => <li key={t}><b>{TECHNIQUES[t].name}</b><span>{TECHNIQUES[t].ask}</span></li>)}
+              </ul>
+            </div>
+          )}
+        </div>
+      </section>
 
-      <div className="row actions">
-        <button type="button" className="btn" onClick={onRestart}>다시 하기 (순서 새로 섞기)</button>
-        {correct < total && <button type="button" className="btn ghost" onClick={onRetryWrong}>틀린 문제만 다시</button>}
-        <button type="button" className="btn ghost" onClick={onSwitchMode}>{mode === "quick" ? "단서 찾기 모드로" : "빠른 판정 모드로"}</button>
-        <button type="button" className="btn ghost" onClick={share}>결과 공유</button>
-      </div>
-      <p className="small muted" role="status" aria-live="polite">{shareMsg}</p>
-      {total < ROUNDS.length && <p className="small muted">틀린 문제만 다시 푼 결과는 최고 기록에 반영하지 않아요.</p>}
-    </section>
+      <section className="row" aria-labelledby="recap-title">
+        <p className="name" id="recap-title">문제별 다시 보기</p>
+        <div className="body">
+          <ol className="list recap">
+            {deck.map((d, k) => (
+              <li key={d.round.id}>
+                <span className={`result ${results[k]?.correct ? "ok" : "no"}`}>{results[k]?.correct ? "맞힘" : "틀림"}</span>
+                <span className="recap-body">
+                  <b>{d.round.topic}</b>
+                  <span className="recap-links">
+                    {(["L", "R"] as const).map(s => (
+                      <a key={s} href={d.round.pair[s].url} target="_blank" rel="noopener noreferrer">{OUTLETS[d.round.pair[s].outlet]?.name} 원문</a>
+                    ))}
+                  </span>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+    </>
   );
 }
