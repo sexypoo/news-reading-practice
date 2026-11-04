@@ -194,7 +194,7 @@ thead th { font-size: var(--fs-xs); color: var(--ink-2); font-weight: 600; borde
 .refs { display: grid; margin: 0; padding: 0; list-style: none; max-width: 48em; font-size: var(--fs-s); counter-reset: ref; }
 .refs li { display: grid; gap: 6px; padding-block: 18px; border-top: 1px solid var(--rule); scroll-margin-top: 24px; }
 .refs li:last-child { border-bottom: 1px solid var(--rule); }
-.refs li:target p:first-child { background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 88% / 100% 42%; }
+.refs li:target p:first-child { background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 var(--hl-pos) / 100% var(--hl-band); color: var(--hl-ink); }
 .refs a { word-break: break-all; color: var(--ink-2); }
 
 .end { padding-block: var(--space-section) 64px; font-size: var(--fs-xs); color: var(--ink-2); }
