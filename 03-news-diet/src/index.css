@@ -57,9 +57,9 @@ button { cursor: pointer; }
 b, strong { font-weight: 600; }
 
 /* 형광펜: 결과를 볼 때 왼쪽에서 칠해지는 것 하나만 움직인다 */
-.hl { background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 88% / 0% 42%; color: inherit; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-.revealed .hl { background-size: 100% 42%; }
-@media (prefers-reduced-motion: no-preference) { .hl { transition: background-size .6s cubic-bezier(.2, .7, .1, 1); } }
+.hl { background: linear-gradient(var(--hl), var(--hl)) no-repeat 0 var(--hl-pos) / 0% var(--hl-band); color: inherit; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.revealed .hl { background-size: 100% var(--hl-band); color: var(--hl-ink); }
+@media (prefers-reduced-motion: no-preference) { .hl { transition: background-size .6s cubic-bezier(.2, .7, .1, 1), color .6s; } }
 
 /* 버튼 */
 .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }

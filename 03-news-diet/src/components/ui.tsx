@@ -15,7 +15,7 @@ export function LeanChip({ lean, unknownLabel = "분류 없음" }: { lean: Lean 
 }
 
 export function DraftBadge() {
-  return <span className="hl" style={{ backgroundSize: "100% 42%" }}>분류 기준 검토 중</span>;
+  return <span className="hl" style={{ backgroundSize: "100% var(--hl-band)", color: "var(--hl-ink)" }}>분류 기준 검토 중</span>;
 }
 
 export const pct = (x: number) => `${Math.round(x * 100)}%`;

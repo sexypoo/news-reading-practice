@@ -7,6 +7,9 @@
   --ink-3: #a3a3a3;   /* 아주 약한 글자, 비활성 */
   --rule: #ebebeb;    /* 목록 구분선 */
   --hl: #ffe45c;      /* 형광펜: 프레임 단어와 핵심 수치에만 */
+  --hl-ink: #000000;  /* 형광펜 위 글자색 */
+  --hl-band: 42%;      /* 형광펜 높이: 밝은 화면은 글자 아래쪽만 */
+  --hl-pos: 88%;
   --lib: #5b4bdb;     /* 진보 */
   --mid: #9a9a9a;     /* 중도 */
   --con: #c98a1b;     /* 보수 */
@@ -27,13 +30,13 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --paper: #121212; --ink: #ffffff; --ink-2: #a0a0a0; --ink-3: #6a6a6a; --rule: #2a2a2a;
-  --hl: rgba(255, 228, 92, .38); --lib: #9a8cff; --mid: #8a8a8a; --con: #e6a83e; --none: #444444;
+  --hl: #ffe45c; --hl-ink: #000000; --hl-band: 100%; --hl-pos: 50%; --lib: #9a8cff; --mid: #8a8a8a; --con: #e6a83e; --none: #444444;
   --good: #4cc483; --bad: #ff7466;
   color-scheme: dark;
 } }
 :root[data-theme="dark"] {
   --paper: #121212; --ink: #ffffff; --ink-2: #a0a0a0; --ink-3: #6a6a6a; --rule: #2a2a2a;
-  --hl: rgba(255, 228, 92, .38); --lib: #9a8cff; --mid: #8a8a8a; --con: #e6a83e; --none: #444444;
+  --hl: #ffe45c; --hl-ink: #000000; --hl-band: 100%; --hl-pos: 50%; --lib: #9a8cff; --mid: #8a8a8a; --con: #e6a83e; --none: #444444;
   --good: #4cc483; --bad: #ff7466;
   color-scheme: dark;
 }
