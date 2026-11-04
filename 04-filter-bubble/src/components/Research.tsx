@@ -34,7 +34,7 @@ export function Assumptions({ current }: { current: ModelParams }) {
         <tbody>
           {ASSUMPTIONS.map((a) => (
             <tr key={a.key}>
-              <th scope="row"><b>{a.name}</b><p className="muted">{a.what}</p></th>
+              <th scope="row"><b>{a.name}</b><p className="sub">{a.what}</p></th>
               <td className="num">{value(PRESETS.rabbit.params, a.key)}</td>
               <td className="num">{value(PRESETS.audit.params, a.key)}</td>
               <td className="num">{value(current, a.key)}</td>
@@ -53,9 +53,9 @@ export function Assumptions({ current }: { current: ModelParams }) {
 
 function List({ items }: { items: Finding[] }) {
   return (
-    <ul className="insights">
+    <ul className="list">
       {items.map((f) => (
-        <li key={f.text}>{f.text} <Cites ids={f.sources} /></li>
+        <li key={f.text}><span>{f.text}</span><Cites ids={f.sources} /></li>
       ))}
     </ul>
   );
@@ -64,12 +64,12 @@ function List({ items }: { items: Finding[] }) {
 export function Findings() {
   return (
     <div className="two">
-      <div className="panel">
-        <h3><span className="ev ev-shown">연구가 보여 준 것</span></h3>
+      <div>
+        <h3 className="ev ev-shown">연구가 보여 준 것</h3>
         <List items={SHOWN} />
       </div>
-      <div className="panel">
-        <h3><span className="ev ev-contested">아직 논쟁 중인 것</span></h3>
+      <div>
+        <h3 className="ev ev-contested">아직 논쟁 중인 것</h3>
         <List items={CONTESTED} />
       </div>
     </div>
@@ -82,7 +82,7 @@ export function References() {
       {SOURCES.map((s) => (
         <li key={s.id} id={`src-${s.id}`} tabIndex={-1}>
           <p>{s.cite} <a href={s.url} target="_blank" rel="noreferrer">{s.url.replace("https://", "")}</a></p>
-          <p className="muted">{s.finding}</p>
+          <p className="sub">{s.finding}</p>
         </li>
       ))}
     </ol>

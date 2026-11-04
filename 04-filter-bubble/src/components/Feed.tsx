@@ -1,6 +1,6 @@
 import { HOT_THRESHOLD } from "../model/pool";
 import type { FeedItem, Video } from "../model/types";
-import { LEAN_CLASS, LEAN_NAME, sideClass } from "../labels";
+import { LEAN_CLASS, LEAN_NAME } from "../labels";
 
 interface Props {
   feed: FeedItem[];
@@ -8,6 +8,9 @@ interface Props {
   disabled: boolean;
   onPick: (v: Video) => void;
 }
+
+/** 가상 재생 시간. 화면을 실제 피드처럼 보이게 하는 장식이며 모델과는 관계없다 */
+const duration = (id: number) => `${4 + ((id * 7) % 19)}:${String((id * 23) % 60).padStart(2, "0")}`;
 
 export function Feed({ feed, showLean, disabled, onPick }: Props) {
   return (
@@ -20,20 +23,18 @@ export function Feed({ feed, showLean, disabled, onPick }: Props) {
         return (
           <li key={v.id}>
             <button className="video" type="button" disabled={disabled} onClick={() => onPick(v)} aria-label={`${v.title}. ${desc}`}>
-              <div className={`thumb ${showLean ? `th-${LEAN_CLASS[v.lean]}` : "th-off"} ${hot ? "hot" : ""}`} aria-hidden="true">
-                <span>{v.title}</span>
-                <span className="views">조회수 {v.views}만</span>
-              </div>
-              <div className="cap" aria-hidden="true">
-                <p>{v.title}</p>
-                <div className="row meta">
-                  <span>{hot ? "자극적 썸네일" : "일반"}</span>
-                  <span className="row tags">
-                    {explore && <span className="tag">개인화 밖</span>}
-                    {showLean && <span className={`chip ${sideClass(v.lean)}`}>{LEAN_NAME[v.lean]}</span>}
-                  </span>
-                </div>
-              </div>
+              <span className={`thumb ${hot ? "hot" : ""}`} aria-hidden="true">
+                <span className="thumb-text">{v.title}</span>
+                <span className="time">{duration(v.id)}</span>
+                {showLean && <span className={`strip sw-${LEAN_CLASS[v.lean]}`} />}
+              </span>
+              <span className="title" aria-hidden="true">{v.title}</span>
+              <span className="meta" aria-hidden="true">
+                {showLean && <span className={`lean ${LEAN_CLASS[v.lean]}`}>{LEAN_NAME[v.lean]}</span>}
+                <span>조회수 {v.views}만회</span>
+                {hot && <span>자극적 썸네일</span>}
+                {explore && <span>개인화 밖 추천</span>}
+              </span>
             </button>
           </li>
         );

@@ -16,10 +16,10 @@ export function Compare() {
     const partisan = (u: number) => partisanHotPicker(u % 2 ? 1 : -1);
     const random = () => pickRandom;
     return [
-      { id: "rp", name: "강한 가정 · 한쪽만 클릭", short: "강한·한쪽만", tone: "strong", dashed: false, values: averageOneSide(PRESETS.rabbit.params, partisan, CLICKS, USERS) },
-      { id: "rr", name: "강한 가정 · 아무거나 클릭", short: "강한·무작위", tone: "strong", dashed: true, values: averageOneSide(PRESETS.rabbit.params, random, CLICKS, USERS) },
-      { id: "ap", name: "약한 가정 · 한쪽만 클릭", short: "약한·한쪽만", tone: "weak", dashed: false, values: averageOneSide(PRESETS.audit.params, partisan, CLICKS, USERS) },
-      { id: "ar", name: "약한 가정 · 아무거나 클릭", short: "약한·무작위", tone: "weak", dashed: true, values: averageOneSide(PRESETS.audit.params, random, CLICKS, USERS) },
+      { id: "rp", name: "강한 가정, 한쪽만 클릭", short: "강한, 한쪽만", tone: "strong", dashed: false, values: averageOneSide(PRESETS.rabbit.params, partisan, CLICKS, USERS) },
+      { id: "rr", name: "강한 가정, 아무거나 클릭", short: "강한, 무작위", tone: "strong", dashed: true, values: averageOneSide(PRESETS.rabbit.params, random, CLICKS, USERS) },
+      { id: "ap", name: "약한 가정, 한쪽만 클릭", short: "약한, 한쪽만", tone: "weak", dashed: false, values: averageOneSide(PRESETS.audit.params, partisan, CLICKS, USERS) },
+      { id: "ar", name: "약한 가정, 아무거나 클릭", short: "약한, 무작위", tone: "weak", dashed: true, values: averageOneSide(PRESETS.audit.params, random, CLICKS, USERS) },
     ];
   }, []);
   const [hover, setHover] = useState<number | null>(null);
@@ -66,7 +66,7 @@ export function Compare() {
       </svg>
       <p className="readout">
         <b>{at === 0 ? "첫 화면" : `${at}번 클릭 뒤`}</b>{" "}
-        {series.map((s) => `${s.name} ${pct(s.values[at])}`).join(" · ")}
+        {series.map((s) => `${s.name} ${pct(s.values[at])}`).join(", ")}
       </p>
       <details className="table-view">
         <summary>표로 보기</summary>
@@ -81,7 +81,7 @@ export function Compare() {
           </table>
         </div>
       </details>
-      <figcaption className="muted">
+      <figcaption className="sub">
         가상 사용자 {USERS}명씩 돌린 평균입니다. "한쪽만 클릭"은 절반은 진보 쪽, 절반은 보수 쪽에서 가장 자극적인 영상을 누르는 사용자, "아무거나 클릭"은 피드에서 무작위로 누르는 사용자예요.
         세로축은 피드 6칸 중 진보 또는 보수 한쪽이 차지한 비율이고, 첫 화면은 약 47%에서 시작합니다.
       </figcaption>

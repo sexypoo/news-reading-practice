@@ -6,7 +6,7 @@ import { LEAN_CLASS, LEAN_NAME } from "../labels";
 const MAX_COLS = 20;
 const H = 120;
 const COL_W = 14;
-const GAP = 4;
+const GAP = 5;
 
 interface Props {
   history: LeanVector[];
@@ -21,7 +21,7 @@ export function History({ history }: Props) {
   const setSel = (k: number | null) => setPicked(k === null ? null : { k, len: history.length });
   const active = picked && picked.len === history.length && picked.k < cols.length ? picked.k : cols.length - 1;
   const width = MAX_COLS * (COL_W + GAP);
-  const describe = (c: LeanVector) => LEANS.map((l, i) => `${LEAN_NAME[l]} ${c[i]}`).join(" · ");
+  const describe = (c: LeanVector) => LEANS.map((l, i) => `${LEAN_NAME[l]} ${c[i]}`).join(", ");
 
   return (
     <div className="history">
@@ -37,22 +37,22 @@ export function History({ history }: Props) {
                 const h = (c[i] / 6) * H;
                 if (!h) return null;
                 y -= h;
-                // 칸 사이 2px 틈: 색만으로 구분하지 않도록
-                return <rect key={l} x={x} y={y + 1} width={COL_W} height={Math.max(0, h - 2)} rx={2} className={`fill-${LEAN_CLASS[l]}`} />;
+                // 칸 사이 3px 틈: 색만으로 구분하지 않도록
+                return <rect key={l} x={x} y={y + 1.5} width={COL_W} height={Math.max(0, h - 3)} rx={2} className={`sw-${LEAN_CLASS[l]}`} />;
               })}
             </g>
           );
         })}
       </svg>
-      <div className="row between">
-        <span className="label">{offset ? `${offset}번째 클릭부터` : "시작"}</span>
-        <span className="label">{history.length - 1}번 클릭</span>
+      <div className="axis-text">
+        <span>{offset ? `${offset}번째 클릭부터` : "시작"}</span>
+        <span>{history.length - 1}번 클릭</span>
       </div>
       <p className="readout" aria-live="off">
         <b>{active + offset === 0 ? "첫 화면" : `${active + offset}번째 클릭 뒤`}</b> {describe(cols[active])}
       </p>
       <label className="step-range">
-        <span className="label">단계 고르기</span>
+        <span>단계 고르기</span>
         <input type="range" min={0} max={cols.length - 1} value={active} onChange={(e) => setSel(+e.target.value)} aria-valuetext={`${active + offset}번째 클릭`} />
       </label>
       <details className="table-view">
@@ -71,15 +71,5 @@ export function History({ history }: Props) {
         </div>
       </details>
     </div>
-  );
-}
-
-export function LeanLegend() {
-  return (
-    <ul className="legend" aria-label="성향 색 범례">
-      {LEANS.map((l) => (
-        <li key={l}><span className={`sw bg-${LEAN_CLASS[l]}`} aria-hidden="true" />{LEAN_NAME[l]}</li>
-      ))}
-    </ul>
   );
 }

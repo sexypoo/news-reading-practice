@@ -89,7 +89,7 @@ src/model/
 - 진보 쪽과 보수 쪽 영상은 같은 수(성향마다 10편·9편), 같은 자극성 값을 가진 **거울 짝**으로만 만들었습니다. 조회수도 짝끼리 같습니다.
 - 자동 클릭 데모는 진보 쪽·보수 쪽 버튼을 같은 조건으로 둡니다.
 - 테스트가 영상 풀의 대칭, 거울 짝 클릭의 거울 프로필, 양쪽 시청자의 쏠림 정도가 같은지를 확인합니다.
-- 성향 색은 정당 색을 피했습니다(보라 = 진보, 황토 = 보수).
+- 성향 색은 정당 색을 피했습니다(보라 = 진보, 회색 = 중도, 황토 = 보수). 다섯 성향은 이 세 색으로 나타내고, 중도진보·중도보수는 같은 색의 옅은 칸과 빈 동그라미로 구분합니다. 모든 표시에 글자 이름을 함께 씁니다.
 
 ## 4. 연구가 보여 준 것 / 아직 논쟁 중인 것
 
@@ -112,7 +112,13 @@ src/model/
 - 진보·보수를 일부러 대칭으로 만들었습니다.
 - 피드가 기우는 것과 생각이 바뀌는 것은 다릅니다.
 
-## 6. 실행
+## 6. 디자인
+
+포트폴리오 공통 디자인 기준 v2(`../shared/design/DESIGN.md`)를 따릅니다. 흰 바탕과 넓은 여백, 3:9 비대칭 격자, 카드와 그림자 없음, 글꼴은 Pretendard 하나(npm `pretendard`로 직접 호스팅)입니다. 토큰은 `../shared/tokens.css`를 `src/tokens.css`로 복사해 씁니다.
+
+맨 위 내비게이션의 다른 세 앱 링크는 아직 주소가 없어서 `#`로 두었습니다. 배포한 뒤 `src/App.tsx`의 `<nav className="top">`에 주소를 넣으면 됩니다.
+
+## 7. 실행
 
 Node.js 20 이상.
 
@@ -126,7 +132,7 @@ npm run preview  # 빌드 결과 미리 보기
 
 API 키나 서버가 필요 없는 정적 앱입니다.
 
-## 7. 배포
+## 8. 배포
 
 ### Vercel
 1. GitHub에 저장소를 올린다.
@@ -136,7 +142,7 @@ API 키나 서버가 필요 없는 정적 앱입니다.
 ### GitHub Pages
 `vite.config.ts`에 `base: "/<저장소 이름>/"`을 넣고 `dist/`를 Pages에 올린다(GitHub Actions의 `actions/deploy-pages` 사용).
 
-## 8. 실제 데이터를 더 쓰는 방법(제안)
+## 9. 실제 데이터를 더 쓰는 방법(제안)
 
 - **YouTube Data API로 추천을 받아 오는 것은 불가능합니다.** 관련 영상을 돌려주던 `relatedToVideoId` 검색 매개변수가 2023년 8월 7일 지원 종료되었습니다(YouTube Data API revision history). 공식 API로는 추천·관련 영상 목록을 얻을 수 없습니다.
 - 가능한 대안:
@@ -144,7 +150,7 @@ API 키나 서버가 필요 없는 정적 앱입니다.
   2. **가상 계정 감사(sock-puppet audit) 직접 수행**: 연구 방법으로는 가장 정확하지만 유튜브 이용약관, 연구 윤리, 자동화 차단 문제가 있습니다.
   3. **데이터 기부**: 참여자가 Google 테이크아웃 시청 기록을 직접 내려받아 브라우저 안에서만 분석하는 방식. 개인정보를 서버로 보내지 않게 설계해야 합니다.
 
-## 9. 참고 문헌
+## 10. 참고 문헌
 
 - Bakshy, E., Messing, S., & Adamic, L. A. (2015). Exposure to ideologically diverse news and opinion on Facebook. *Science*, 348(6239), 1130–1132. https://doi.org/10.1126/science.aaa1160
 - Brady, W. J., Wills, J. A., Jost, J. T., Tucker, J. A., & Van Bavel, J. J. (2017). Emotion shapes the diffusion of moralized content in social networks. *PNAS*, 114(28), 7313–7318. https://doi.org/10.1073/pnas.1618923114
