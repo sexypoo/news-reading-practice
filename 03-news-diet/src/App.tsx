@@ -59,57 +59,59 @@ export default function App() {
   };
   const hasAnswers = Object.values(answers.freq).some(Boolean);
 
+  const go = (v: View) => setView(v);
+
   return (
-    <>
+    <div className="page">
       <a className="skip" href="#main">
         본문으로 건너뛰기
       </a>
-      <header className="wrap masthead">
-        <div className="brand">
-          <h1>
-            <a href="./" onClick={(e) => (e.preventDefault(), setView({ name: "intro" }))}>
-              내 뉴스 식단 진단
-            </a>
-          </h1>
-          <p>평소 보는 매체와 빈도로 내 정보 식단의 성향과 다양성을 들여다봐요.</p>
-        </div>
-        <div className="spectrum" aria-hidden="true" />
-        <nav className="topnav" aria-label="주 메뉴">
-          <button aria-current={view.name === "intro" ? "page" : undefined} onClick={() => setView({ name: "intro" })}>
+      <header>
+        {/* 시리즈 내비게이션. 다른 앱 주소가 정해지면 href를 바꾼다(README 참고). */}
+        <nav className="top" aria-label="뉴스 읽기 연습">
+          <strong>뉴스 읽기 연습</strong>
+          <a href="#">프레이밍 게임</a>
+          <a href="#">보도 비교</a>
+          <a href="./" aria-current="page" onClick={(e) => (e.preventDefault(), go({ name: "intro" }))}>
+            뉴스 식단
+          </a>
+          <a href="#">필터버블</a>
+        </nav>
+        <nav className="sub" aria-label="뉴스 식단 메뉴">
+          <button aria-current={view.name === "intro" ? "page" : undefined} onClick={() => go({ name: "intro" })}>
             처음
           </button>
-          <button aria-current={view.name === "survey" ? "page" : undefined} onClick={() => (isShared ? startOwn() : setView({ name: "survey", step: 0 }))}>
+          <button aria-current={view.name === "survey" ? "page" : undefined} onClick={() => (isShared ? startOwn() : go({ name: "survey", step: 0 }))}>
             진단하기
           </button>
-          <button aria-current={view.name === "result" ? "page" : undefined} onClick={() => setView({ name: "result" })} disabled={!hasAnswers}>
+          <button aria-current={view.name === "result" ? "page" : undefined} onClick={() => go({ name: "result" })} disabled={!hasAnswers}>
             결과
           </button>
-          <button aria-current={view.name === "about" ? "page" : undefined} onClick={() => setView({ name: "about" })}>
+          <button aria-current={view.name === "about" ? "page" : undefined} onClick={() => go({ name: "about" })}>
             방법과 데이터
           </button>
-          <span className="spacer" />
           <label className="theme">
             <span className="sr-only">화면 테마</span>
             <select value={theme} onChange={(e) => setTheme(e.target.value as Theme)}>
-              <option value="system">◐ 시스템</option>
-              <option value="light">☀ 라이트</option>
-              <option value="dark">☾ 다크</option>
+              <option value="system">시스템 테마</option>
+              <option value="light">밝은 화면</option>
+              <option value="dark">어두운 화면</option>
             </select>
           </label>
         </nav>
       </header>
 
-      <main id="main" className="wrap">
+      <main id="main">
         <FreqHints />
         {view.name === "intro" && (
           <Intro
             hasAnswers={hasAnswers && !isShared}
-            onStart={() => (isShared ? startOwn() : setView({ name: "survey", step: 0 }))}
-            onResume={() => setView({ name: "result" })}
+            onStart={() => (isShared ? startOwn() : go({ name: "survey", step: 0 }))}
+            onResume={() => go({ name: "result" })}
             onSample={() => {
               setMode("sample"); // 예시는 내 저장소에 쓰지 않는다
               setAnswers(SAMPLE);
-              setView({ name: "result" });
+              go({ name: "result" });
             }}
             onClear={() => {
               clearAnswers();
@@ -122,70 +124,90 @@ export default function App() {
             step={view.step}
             answers={answers}
             onChange={update}
-            onStep={(n) => setView({ name: "survey", step: Math.max(0, Math.min(STEPS.length - 1, n)) })}
-            onFinish={() => setView({ name: "result" })}
+            onStep={(n) => go({ name: "survey", step: Math.max(0, Math.min(STEPS.length - 1, n)) })}
+            onFinish={() => go({ name: "result" })}
           />
         )}
         {view.name === "result" && hasAnswers && (
-          <Result answers={answers} mode={mode} onEdit={() => setView({ name: "survey", step: 0 })} onRestart={startOwn} onAbout={() => setView({ name: "about" })} />
+          <Result answers={answers} mode={mode} onEdit={() => go({ name: "survey", step: 0 })} onRestart={startOwn} onAbout={() => go({ name: "about" })} />
         )}
         {view.name === "about" && <About />}
       </main>
 
-      <footer className="wrap">
-        <div className="row">
-          <span>응답은 이 브라우저 밖으로 나가지 않아요.</span>
-          <span>성향 색은 정당 색을 피했어요: 보라 = 진보, 황토 = 보수, 회색 = 중도.</span>
-          <span>디지털 리터러시 포트폴리오 · 03</span>
-        </div>
+      <footer className="end">
+        <span>응답은 이 브라우저 밖으로 나가지 않아요.</span>
+        <span>성향 색은 정당 색을 피했어요. 보라는 진보, 회색은 중도, 황토는 보수예요.</span>
+        <span>디지털 리터러시 포트폴리오 3번</span>
       </footer>
-    </>
+    </div>
   );
 }
 
 function Intro({ hasAnswers, onStart, onResume, onSample, onClear }: { hasAnswers: boolean; onStart: () => void; onResume: () => void; onSample: () => void; onClear: () => void }) {
   return (
-    <section className="hero" aria-labelledby="h-intro">
-      <span className="label">News diet check</span>
-      <h2 id="h-intro">나는 어떤 뉴스를 먹고 있을까?</h2>
-      <p>
-        포털, 신문, 방송, 인터넷 언론, 유튜브, 커뮤니티 가운데 평소 보는 것과 빈도를 고르면, 내 정보 식단의 <b>성향 분포</b>, <b>매체 다양성</b>, <b>출처 불명 비율</b>, 그리고 <b>스스로 생각하는 위치와 실제 위치의 차이</b>를 보여 드려요. 7단계, 2~3분이면 끝나요.
-      </p>
-      <ul className="facts">
-        <li>
-          <b>브라우저 안에서만 계산</b>
-          <span className="muted">응답은 서버로 보내지 않아요. 분석 도구도 없어요.</span>
-        </li>
-        <li>
-          <b>근거 있는 성향 값만</b>
-          <span className="muted">언론사 성향은 연구·조사 출처를 달았고, 근거가 없으면 매기지 않았어요.</span>
-        </li>
-        <li>
-          <b>계산식 공개</b>
-          <span className="muted">점수 계산 방법과 진단 규칙을 결과 화면에 그대로 보여 줘요.</span>
-        </li>
-      </ul>
-      <p className="muted small">설문 중에는 언론사 성향을 보여 주지 않아요. 답을 고를 때 ‘균형 있어 보이는 쪽’으로 끌리지 않게 하려는 거예요.</p>
-      <div className="row">
-        <button className="btn" onClick={onStart}>
-          {hasAnswers ? "이어서 진단하기" : "진단 시작"}
-        </button>
-        {hasAnswers && (
-          <button className="btn ghost" onClick={onResume}>
-            지난 결과 보기
-          </button>
-        )}
-        <button className="btn ghost" onClick={onSample}>
-          예시 결과 보기 (가상의 대학생 A)
-        </button>
-      </div>
-      {hasAnswers && (
-        <p>
-          <button className="linkish" onClick={onClear}>
-            이 브라우저에 저장된 내 응답 지우기
-          </button>
+    <>
+      <section className="row first" aria-labelledby="h-intro">
+        <p className="name">뉴스 식단</p>
+        <div className="body">
+          <div className="block" style={{ gap: 32 }}>
+            <h1 id="h-intro" className="display">
+              나는 어떤 뉴스를 보고 있을까?
+            </h1>
+            <p className="lead">
+              포털, 신문, 방송, 인터넷 언론, 유튜브, 커뮤니티 가운데 평소 보는 것과 빈도를 고르면, 내 정보 식단의 성향 분포, 매체 다양성, 출처 불명 비율, 그리고 스스로 생각하는 위치와 실제 위치의 차이를 보여 드려요. 7단계, 2~3분이면 끝나요.
+            </p>
+          </div>
+          <div className="block" style={{ gap: 16 }}>
+            <div className="actions">
+              <button className="btn primary" onClick={onStart}>
+                {hasAnswers ? "이어서 진단하기" : "진단 시작"}
+              </button>
+              {hasAnswers && (
+                <button className="btn quiet" onClick={onResume}>
+                  지난 결과 보기
+                </button>
+              )}
+              <button className="btn quiet" onClick={onSample}>
+                예시 결과 보기
+              </button>
+            </div>
+            <p className="small quiet">예시는 가상의 대학생 A의 응답이에요.</p>
+            {hasAnswers && (
+              <p>
+                <button className="linkish" onClick={onClear}>
+                  이 브라우저에 저장된 내 응답 지우기
+                </button>
+              </p>
+            )}
+          </div>
+        </div>
+      </section>
+
+      <section className="row" aria-labelledby="h-promise">
+        <p className="name" id="h-promise">
+          약속
         </p>
-      )}
-    </section>
+        <div className="body">
+          <ul className="list pairs">
+            <li>
+              <b>브라우저 안에서만 계산</b>
+              <span>응답은 서버로 보내지 않아요. 분석 도구도 없어요.</span>
+            </li>
+            <li>
+              <b>근거 있는 성향 값만</b>
+              <span>언론사 성향은 연구와 조사 출처를 달았고, 근거가 없으면 매기지 않았어요.</span>
+            </li>
+            <li>
+              <b>계산식 공개</b>
+              <span>점수 계산 방법과 진단 규칙을 결과 화면에 그대로 보여 줘요.</span>
+            </li>
+            <li>
+              <b>설문 중엔 성향을 숨김</b>
+              <span>답을 고를 때 ‘균형 있어 보이는 쪽’으로 끌리지 않게, 결과에서만 언론사 성향을 보여 줘요.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </>
   );
 }

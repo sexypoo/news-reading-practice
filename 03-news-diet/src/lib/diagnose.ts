@@ -64,7 +64,7 @@ export function diagnose(r: DietResult): Tip[] {
     }
   }
 
-  const yt = r.groupWeight["유튜브·팟캐스트"] / r.total;
+  const yt = r.groupWeight["유튜브와 팟캐스트"] / r.total;
   if (yt >= T.youtube) {
     tips.push({
       id: "youtube",
@@ -75,8 +75,8 @@ export function diagnose(r: DietResult): Tip[] {
   if (r.unclearShare >= T.unclear) {
     tips.push({
       id: "unclear",
-      rule: `커뮤니티·SNS·메신저 비중 ≥ ${pct(T.unclear)}`,
-      text: `원 출처를 확인하기 어려운 경로(커뮤니티·SNS·메신저)가 ${pct(r.unclearShare)}예요. 캡처나 요약으로 받은 소식은 원문 기사와 언론사, 날짜부터 확인하세요.`,
+      rule: `커뮤니티, SNS, 메신저 비중 ≥ ${pct(T.unclear)}`,
+      text: `원 출처를 확인하기 어려운 경로(커뮤니티, SNS, 메신저)가 ${pct(r.unclearShare)}예요. 캡처나 요약으로 받은 소식은 원문 기사와 언론사, 날짜부터 확인하세요.`,
     });
   }
   if (r.aggregatorShare >= T.portal) {
@@ -119,7 +119,7 @@ export const RULES: string[] = [
   `진보 또는 보수 비중 ≥ ${pct(THRESHOLDS.dominantSide)}이면 반대쪽 비교 권유 (양쪽 같은 기준)`,
   `중도 비중 < ${pct(THRESHOLDS.lowCenter)}이면 기준점 매체 권유`,
   `유튜브 비중 ≥ ${pct(THRESHOLDS.youtube)}이면 추천 알고리즘 안내`,
-  `커뮤니티·SNS·메신저 비중 ≥ ${pct(THRESHOLDS.unclear)}이면 원문 확인 안내`,
+  `커뮤니티, SNS, 메신저 비중 ≥ ${pct(THRESHOLDS.unclear)}이면 원문 확인 안내`,
   `포털 비중 ≥ ${pct(THRESHOLDS.portal)}이면 언론사 이름 확인 안내`,
   `매체 다양성 < ${THRESHOLDS.lowVariety}이면 경로 추가 권유`,
   `스스로 생각하는 위치(÷2)와 식단 위치 차이 ≥ ${THRESHOLDS.gap}(자기 위치 한 칸)이면 차이 안내`,

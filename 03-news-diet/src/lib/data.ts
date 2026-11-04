@@ -10,7 +10,7 @@ export const PLATFORMS = platformsJson as Platform[];
 export const LEAN_SOURCES = OUTLETS_FILE.sources;
 export const LEAN_SOURCE_BY_ID = Object.fromEntries(LEAN_SOURCES.map((s) => [s.id, s]));
 
-const TYPE_GROUP: Record<OutletType, Group> = { 신문: "신문·통신", 통신: "신문·통신", 방송: "방송", 인터넷: "인터넷 언론" };
+const TYPE_GROUP: Record<OutletType, Group> = { 신문: "신문과 통신", 통신: "신문과 통신", 방송: "방송", 인터넷: "인터넷 언론" };
 
 export const SOURCES: DietSource[] = [
   ...OUTLETS.map((o): DietSource => ({

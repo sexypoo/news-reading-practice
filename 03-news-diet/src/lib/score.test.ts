@@ -6,16 +6,16 @@ import type { Answers, DietSource } from "./types";
 
 // 테스트용 가상 출처. 실제 매체 데이터와 무관하다.
 const S: DietSource[] = [
-  { id: "l2", name: "가상 진보 신문", group: "신문·통신", lean: -1, origin: "rated" },
+  { id: "l2", name: "가상 진보 신문", group: "신문과 통신", lean: -1, origin: "rated" },
   { id: "l1", name: "가상 진보 방송", group: "방송", lean: -1, origin: "rated" },
-  { id: "c0", name: "가상 통신사", group: "신문·통신", lean: 0, origin: "rated" },
+  { id: "c0", name: "가상 통신사", group: "신문과 통신", lean: 0, origin: "rated" },
   { id: "r1", name: "가상 보수 방송", group: "방송", lean: 1, origin: "rated" },
-  { id: "r2", name: "가상 보수 신문", group: "신문·통신", lean: 1, origin: "rated" },
+  { id: "r2", name: "가상 보수 신문", group: "신문과 통신", lean: 1, origin: "rated" },
   { id: "r2web", name: "가상 보수 인터넷", group: "인터넷 언론", lean: 1, origin: "rated" },
-  { id: "nolean", name: "가상 미분류 신문", group: "신문·통신", lean: null, origin: "unrated-outlet" },
+  { id: "nolean", name: "가상 미분류 신문", group: "신문과 통신", lean: null, origin: "unrated-outlet" },
   { id: "portal", name: "가상 포털", group: "포털", lean: null, origin: "aggregator" },
-  { id: "yt", name: "가상 정치 유튜브", group: "유튜브·팟캐스트", lean: null, origin: "unrated", selfRatable: true },
-  { id: "comm", name: "가상 커뮤니티", group: "커뮤니티·SNS", lean: null, origin: "unclear" },
+  { id: "yt", name: "가상 정치 유튜브", group: "유튜브와 팟캐스트", lean: null, origin: "unrated", selfRatable: true },
+  { id: "comm", name: "가상 커뮤니티", group: "커뮤니티와 SNS", lean: null, origin: "unclear" },
 ];
 const A = (freq: Answers["freq"], extra: Partial<Answers> = {}): Answers => ({ freq, selfRated: {}, selfPosition: null, ...extra });
 
@@ -153,7 +153,7 @@ describe("recommend", () => {
   it("매체 종류가 겹치지 않는 것을 먼저 고른다", () => {
     const a = A({ l2: 3, c0: 2 });
     const rec = recommend(S, a, computeDiet(S, a), 2);
-    expect(rec?.picks.map((p) => p.group)).toEqual(["방송", "신문·통신"]);
+    expect(rec?.picks.map((p) => p.group)).toEqual(["방송", "신문과 통신"]);
   });
 });
 

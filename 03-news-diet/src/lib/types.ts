@@ -44,7 +44,7 @@ export interface OutletsFile {
 export interface Platform {
   id: string;
   name: string;
-  kind: "포털" | "유튜브·팟캐스트" | "커뮤니티·SNS";
+  kind: "포털" | "유튜브와 팟캐스트" | "커뮤니티와 SNS";
   /**
    * aggregator: 여러 언론사 기사를 모아 보여 줌(성향 계산에서 제외, 혼합으로 표시)
    * unrated: 출처는 알 수 있지만 성향 근거 자료가 부족함(분류 불가)
@@ -57,7 +57,7 @@ export interface Platform {
 }
 
 /** 다양성 계산에 쓰는 매체 종류. */
-export const GROUPS = ["신문·통신", "방송", "인터넷 언론", "포털", "유튜브·팟캐스트", "커뮤니티·SNS"] as const;
+export const GROUPS = ["신문과 통신", "방송", "인터넷 언론", "포털", "유튜브와 팟캐스트", "커뮤니티와 SNS"] as const;
 export type Group = (typeof GROUPS)[number];
 
 /** 계산에 들어가는 하나의 정보원. 언론사와 플랫폼을 같은 모양으로 맞춘 것. */

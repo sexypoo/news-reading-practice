@@ -43,26 +43,30 @@ export function ShareBar({ answers, r }: { answers: Answers; r: DietResult }) {
   };
 
   return (
-    <section className="panel section share" aria-labelledby="h-share">
-      <h3 id="h-share">결과 공유</h3>
-      <div className="row">
-        <button className="btn" onClick={makeImage}>
-          이미지로 저장·공유
-        </button>
-        <button className="btn ghost" onClick={copyLink}>
-          링크 복사
-        </button>
+    <section className="row" aria-labelledby="h-share">
+      <h2 className="name" id="h-share">
+        결과 공유
+      </h2>
+      <div className="body">
+        <div className="block" style={{ gap: 12 }}>
+          <div className="actions">
+            <button className="btn primary" onClick={makeImage}>
+              이미지로 저장하기
+            </button>
+            <button className="btn quiet" onClick={copyLink}>
+              링크 복사
+            </button>
+          </div>
+          <p className="toast" role="status" aria-live="polite">
+            {msg}
+          </p>
+        </div>
+        <ul className="list" style={{ maxWidth: "40em" }}>
+          <li className="small quiet">이미지에는 점수와 비율만 들어가고, 고른 매체 이름은 들어가지 않아요. 휴대폰에서는 공유 창이 열려요.</li>
+          <li className="small quiet">링크에는 고른 매체와 빈도가 주소의 # 뒤에 담겨요. # 뒤는 서버로 전송되지 않고 링크를 연 사람의 브라우저에서 다시 계산되지만, 링크를 받은 사람은 내용을 볼 수 있어요.</li>
+        </ul>
+        {preview && <img className="share-preview" src={preview} alt="공유용 결과 이미지 미리보기. 식단 위치, 점수 네 개, 성향과 매체 종류 막대" width={360} height={450} />}
       </div>
-      <p className="toast" role="status" aria-live="polite">
-        {msg}
-      </p>
-      <ul className="muted small" style={{ margin: 0, paddingLeft: 18 }}>
-        <li>이미지에는 점수와 비율만 들어가고, 고른 매체 이름은 들어가지 않아요.</li>
-        <li>
-          링크에는 <b>고른 매체와 빈도</b>가 주소의 # 뒤에 담겨요. # 뒤는 서버로 전송되지 않고 링크를 연 사람의 브라우저에서 다시 계산되지만, 링크를 받은 사람은 내용을 볼 수 있어요.
-        </li>
-      </ul>
-      {preview && <img src={preview} alt="공유용 결과 이미지 미리보기: 성향 위치, 점수 네 개, 성향·매체 종류 막대" width={540} height={675} />}
     </section>
   );
 }

@@ -25,7 +25,7 @@ describe("data/outlets.json", () => {
       expect(o.leanDetail.length, o.name).toBeGreaterThan(0);
     }
   });
-  it("방송은 갤럽, 신문·통신·인터넷은 빅카인즈만 쓴다(매체 유형마다 대표 출처 하나)", () => {
+  it("방송은 갤럽, 신문과 통신·인터넷은 빅카인즈만 쓴다(매체 유형마다 대표 출처 하나)", () => {
     for (const o of OUTLETS) {
       if (!o.leanSource) continue;
       if (o.type === "방송") expect(o.leanSource, o.name).toMatch(/^gallup-\d{4}q\d$/);
