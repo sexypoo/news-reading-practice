@@ -30,9 +30,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* 맨 위 한 줄 내비게이션 */
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding-block: 28px; font-size: var(--fs-s); }
 .top strong { font-weight: 700; margin-right: auto; }
-.top a { text-decoration: none; color: var(--ink-2); }
-.top a:hover { color: var(--ink); }
-.top a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+/* 주소가 있는 앱은 링크, 아직 없는 앱은 같은 회색 글자. 현재 앱은 진하게 */
+.top a, .top span { text-decoration: none; color: var(--ink-2); }
+.top a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
+.top .current { color: var(--ink); font-weight: 600; }
 .top .theme { background: none; border: 0; padding: 0; color: var(--ink-2); font-size: var(--fs-s); }
 .top .theme:hover { color: var(--ink); }
 

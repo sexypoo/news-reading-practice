@@ -1,27 +1,26 @@
-import { useMemo, useState } from "react";
-import { averageOneSide, partisanHotPicker, pickRandom } from "../model/policies";
-import { PRESETS } from "../model/presets";
+import { useState } from "react";
+import data from "../model/compare-data.json";
+import type { CompareId } from "../model/compare";
 import { pct } from "../labels";
 
-const CLICKS = 30;
-const USERS = 300;
+// 첫 화면에서 다시 계산하지 않도록 미리 계산한 값을 쓴다(scripts/precompute-compare.ts)
+const CLICKS = data.clicks;
+const USERS = data.users;
 const W = 640, H = 260, PAD = { l: 44, r: 120, t: 12, b: 34 };
 const Y0 = 0.4, Y1 = 1;
 
-interface Series { id: string; name: string; short: string; tone: "strong" | "weak"; dashed: boolean; values: number[] }
+interface Series { id: CompareId; name: string; short: string; tone: "strong" | "weak"; dashed: boolean; values: number[] }
+
+const SERIES: Series[] = [
+  { id: "rp", name: "강한 가정, 한쪽만 클릭", short: "강한, 한쪽만", tone: "strong", dashed: false, values: data.series.rp },
+  { id: "rr", name: "강한 가정, 아무거나 클릭", short: "강한, 무작위", tone: "strong", dashed: true, values: data.series.rr },
+  { id: "ap", name: "약한 가정, 한쪽만 클릭", short: "약한, 한쪽만", tone: "weak", dashed: false, values: data.series.ap },
+  { id: "ar", name: "약한 가정, 아무거나 클릭", short: "약한, 무작위", tone: "weak", dashed: true, values: data.series.ar },
+];
 
 /** 가정과 사용자 행동을 바꿔 가며 가상 사용자 300명씩 돌린 결과. 같은 시드라 매번 같다. */
 export function Compare() {
-  const series = useMemo<Series[]>(() => {
-    const partisan = (u: number) => partisanHotPicker(u % 2 ? 1 : -1);
-    const random = () => pickRandom;
-    return [
-      { id: "rp", name: "강한 가정, 한쪽만 클릭", short: "강한, 한쪽만", tone: "strong", dashed: false, values: averageOneSide(PRESETS.rabbit.params, partisan, CLICKS, USERS) },
-      { id: "rr", name: "강한 가정, 아무거나 클릭", short: "강한, 무작위", tone: "strong", dashed: true, values: averageOneSide(PRESETS.rabbit.params, random, CLICKS, USERS) },
-      { id: "ap", name: "약한 가정, 한쪽만 클릭", short: "약한, 한쪽만", tone: "weak", dashed: false, values: averageOneSide(PRESETS.audit.params, partisan, CLICKS, USERS) },
-      { id: "ar", name: "약한 가정, 아무거나 클릭", short: "약한, 무작위", tone: "weak", dashed: true, values: averageOneSide(PRESETS.audit.params, random, CLICKS, USERS) },
-    ];
-  }, []);
+  const series = SERIES;
   const [hover, setHover] = useState<number | null>(null);
   const x = (k: number) => PAD.l + (k / CLICKS) * (W - PAD.l - PAD.r);
   const y = (v: number) => PAD.t + (1 - (v - Y0) / (Y1 - Y0)) * (H - PAD.t - PAD.b);

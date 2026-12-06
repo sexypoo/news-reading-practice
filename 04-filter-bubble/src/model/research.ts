@@ -1,7 +1,7 @@
 import type { ModelParams } from "./types";
 
 /*
- * 모델 가정과 화면 문구가 기대는 연구 목록. 서지 정보와 수치는 2026-10-25에 Crossref·초록으로 확인했다.
+ * 모델 가정과 화면 문구가 기대는 연구 목록. 서지 정보와 수치는 2026-10-25에 Crossref와 초록으로 확인했고, 2026-12-06에 신유진, 이상우(2021)의 쪽수, Liu 외(2025)의 부제, 로이터 2025 수치를 원문과 다시 대조했다.
  * 수치는 초록(또는 본문이라고 밝힌 곳)에 적힌 그대로 옮긴다.
  */
 export interface Source {
@@ -29,8 +29,8 @@ export const SOURCES: Source[] = [
   },
   {
     id: "shin2021",
-    short: "신유진·이상우 2021",
-    cite: "신유진, 이상우 (2021). 텍스트 마이닝 기법을 이용한 유튜브 추천 알고리즘의 필터버블 현상 분석. 한국콘텐츠학회논문지, 21(5).",
+    short: "신유진, 이상우 2021",
+    cite: "신유진, 이상우 (2021). 텍스트 마이닝 기법을 이용한 유튜브 추천 알고리즘의 필터버블 현상 분석. 한국콘텐츠학회논문지, 21(5), 1–10.",
     url: "https://doi.org/10.5392/JKCA.2021.21.05.001",
     finding: "보수·진보 성향으로 학습시킨 새 계정 두 개를 일주일 운영한 결과, 추천이 점점 계정 성향에 맞는 쪽으로 바뀌었다. 설문 응답자 약 77%에서 선택적 노출이 나타났다.",
   },
@@ -71,7 +71,7 @@ export const SOURCES: Source[] = [
   },
   {
     id: "ledwich2020",
-    short: "Ledwich·Zaitsev 2020",
+    short: "Ledwich, Zaitsev 2020",
     cite: "Ledwich, M., & Zaitsev, A. (2020). Algorithmic extremism: Examining YouTube's rabbit hole of radicalization. First Monday, 25(3).",
     url: "https://doi.org/10.5210/fm.v25i3.10419",
     finding: "채널 약 800개 분석. 추천은 주류 언론 쪽을 밀어 주고 극단 채널에서 멀어지게 했다고 보고했다. 로그아웃 상태(개인화 없음)로 수집해 방법론 비판을 많이 받았다.",
@@ -114,7 +114,7 @@ export const SOURCES: Source[] = [
   {
     id: "liu2025",
     short: "Liu 외 2025",
-    cite: "Liu, N., Hu, X. E., Savas, Y., Baum, M. A., Berinsky, A. J., Chaney, A. J. B., et al. (2025). Short-term exposure to filter-bubble recommendation systems has limited polarization effects. PNAS, 122(8), e2318127122.",
+    cite: "Liu, N., Hu, X. E., Savas, Y., Baum, M. A., Berinsky, A. J., Chaney, A. J. B., et al. (2025). Short-term exposure to filter-bubble recommendation systems has limited polarization effects: Naturalistic experiments on YouTube. PNAS, 122(8), e2318127122.",
     url: "https://doi.org/10.1073/pnas.2318127122",
     finding: "유튜브와 비슷한 플랫폼을 만들어 약 9,000명에게 필터버블형 추천을 실험한 결과, 단기적으로는 정치적 양극화 효과가 감지되지 않았다.",
   },
@@ -183,7 +183,7 @@ export const ASSUMPTIONS: Assumption[] = [
     name: "극단 쪽 당김",
     what: "중도진보·중도보수 영상을 누르면, 같은 방향의 더 극단적인 칸에도 관심이 이 비율만큼 번진다.",
     evidence: "contested",
-    why: "온건→극단 이동과 극단 콘텐츠 증폭을 보고한 연구가 있지만, 실제 사용자 기록과 반사실 실험에서는 추천이 만드는 '토끼굴'이 드물었다. 감사 연구에서도 동조성은 컸지만 극단성 증가는 작았다.",
+    why: "온건한 채널에서 극단적인 채널로 옮겨 가는 흐름과 극단 콘텐츠 증폭을 보고한 연구가 있지만, 실제 사용자 기록과 반사실 실험에서는 추천이 만드는 '토끼굴'이 드물었다. 감사 연구에서도 동조성은 컸지만 극단성 증가는 작았다.",
     sources: ["ribeiro2020", "whittaker2021", "haroon2023", "hosseinmardi2021", "chen2023", "hosseinmardi2024", "ledwich2020"],
   },
   {
@@ -212,10 +212,10 @@ export const ASSUMPTIONS: Assumption[] = [
   },
   {
     key: "symmetry",
-    name: "진보·보수 대칭",
+    name: "진보와 보수의 대칭",
     what: "진보 쪽과 보수 쪽에 같은 수, 같은 자극성의 영상을 두고, 알고리즘도 양쪽에 똑같이 작동한다.",
     evidence: "design",
-    why: "실제 연구는 비대칭을 보고하지만 방향이 엇갈린다(우파 쪽 증폭 vs 좌파 쪽 기울기). 또 대부분 미국 자료다. 특정 진영을 겨냥한 교재가 되지 않도록 일부러 대칭으로 만들었다.",
+    why: "실제 연구는 비대칭을 보고하지만 방향이 엇갈린다(우파 쪽 증폭을 보고한 연구와 좌파 쪽 기울기를 보고한 연구가 함께 있다). 또 대부분 미국 자료다. 특정 진영을 겨냥한 교재가 되지 않도록 일부러 대칭으로 만들었다.",
     sources: ["haroon2023", "huszar2022", "ibrahim2023"],
   },
 ];

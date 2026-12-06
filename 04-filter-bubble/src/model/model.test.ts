@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { POOL } from "./pool";
+import { PAIRS, POOL } from "./pool";
 import { averageOneSide, partisanHotPicker, pickCrossCutting, pickRandom, step } from "./policies";
 import { PRESETS } from "./presets";
 import { click, composition, diversity, dominantSide, initialState, nextFeed, normalize, sides, updateProfile, FEED_SIZE } from "./recommender";
@@ -23,6 +23,20 @@ describe("영상 풀의 공정성", () => {
     const hots = (lean: number) => POOL.filter((v) => v.lean === lean).map((v) => v.hot).sort();
     expect(hots(-2)).toEqual(hots(2));
     expect(hots(-1)).toEqual(hots(1));
+  });
+
+  it("상대 진영을 부르는 말이 양쪽에서 같은 강도다", () => {
+    const swap = (t: string) => t.replace(/진보|보수/g, (w) => (w === "진보" ? "보수" : "진보"));
+    for (const [left, right] of PAIRS) {
+      // 진영 이름이 들어간 짝은 진보와 보수만 맞바꾼 같은 문장이어야 한다
+      if (/진보|보수/.test(left + right)) expect(right, left).toBe(swap(left));
+    }
+    // 멸칭이나 돌려 말하기는 쓰더라도 양쪽에 같은 수만큼
+    const LOADED = ["좌파", "우파", "수구", "종북", "빨갱이", "기득권", "꼴통", "토착왜구", "카르텔", "세력"];
+    for (const w of LOADED) {
+      const count = (side: 0 | 1) => PAIRS.filter((p) => p[side].includes(w)).length;
+      expect(count(0), w).toBe(count(1));
+    }
   });
 
   it("id가 겹치지 않는다", () => {
@@ -150,6 +164,16 @@ describe("다양성 지표", () => {
   it("한 성향뿐이면 0, 다섯 성향이 고르면 1에 가깝다", () => {
     expect(diversity(feedOf([2, 2, 2, 2, 2, 2]))).toBe(0);
     expect(diversity(feedOf([-2, -1, 0, 1, 2, 0]))).toBeGreaterThan(0.95);
+  });
+});
+
+describe("가정 비교 차트 데이터", async () => {
+  const { computeCompare, COMPARE_CLICKS, COMPARE_USERS } = await import("./compare");
+  const saved = (await import("./compare-data.json")).default;
+  it("미리 계산한 compare-data.json이 지금 모델로 다시 계산한 값과 같다(다르면 npm run precompute)", () => {
+    expect(saved.clicks).toBe(COMPARE_CLICKS);
+    expect(saved.users).toBe(COMPARE_USERS);
+    expect(saved.series).toEqual(computeCompare());
   });
 });
 

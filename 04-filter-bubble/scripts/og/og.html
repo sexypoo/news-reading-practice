@@ -1,0 +1,37 @@
+<!doctype html>
+<!--
+  public/og.png(1200×630) 원본. scripts/og/make-og.sh가 헤드리스 Chrome으로 600×315 화면을 2배 해상도로 찍는다.
+  디자인 기준 v2: 흰 바탕, Pretendard, 큰 제목, 색은 쓰지 않음(성향 색은 한쪽으로 치우쳐 보이지 않게 뺐다).
+-->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Pretendard Variable"; font-weight: 45 920; src: url("../../node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2") format("woff2-variations"); }
+* { box-sizing: border-box; margin: 0; }
+html, body { width: 600px; height: 315px; overflow: hidden; }
+body { background: #fff; color: #000; font-family: "Pretendard Variable", sans-serif; letter-spacing: -.005em; -webkit-font-smoothing: antialiased;
+  display: grid; grid-template-columns: 1fr 200px; gap: 36px; align-items: center; padding: 0 44px; }
+.series { font-size: 15px; font-weight: 700; }
+h1 { font-size: 44px; font-weight: 700; letter-spacing: -.03em; line-height: 1.15; margin-top: 18px; }
+p { font-size: 15px; color: #6b6b6b; line-height: 1.65; margin-top: 16px; }
+.feed { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 12px; }
+.t { aspect-ratio: 16 / 9; border-radius: 6px; background: #f2f2f2; box-shadow: inset 0 0 0 1px #ebebeb; position: relative; }
+.t.hot { background: #000; box-shadow: none; }
+.t::after { content: ""; position: absolute; left: 8px; right: 30%; top: 38%; height: 6px; border-radius: 2px; background: #d4d4d4; }
+.t.hot::after { background: #fff; height: 8px; right: 20%; }
+</style>
+</head>
+<body>
+  <div>
+    <div class="series">뉴스 읽기 연습</div>
+    <h1>필터버블<br>시뮬레이터</h1>
+    <p>영상을 누를 때마다 추천 피드가<br>어떻게 기우는지 직접 겪어 봅니다.</p>
+  </div>
+  <div class="feed" aria-hidden="true">
+    <div class="t hot"></div><div class="t"></div>
+    <div class="t"></div><div class="t hot"></div>
+    <div class="t hot"></div><div class="t"></div>
+  </div>
+</body>
+</html>

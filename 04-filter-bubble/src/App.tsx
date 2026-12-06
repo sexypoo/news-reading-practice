@@ -12,6 +12,7 @@ import { DEFAULT_PRESET, PRESETS } from "./model/presets";
 import type { PresetId } from "./model/presets";
 import { click, composition, initialState, sides } from "./model/recommender";
 import type { ModelParams, SimState, Video } from "./model/types";
+import { CURRENT_APP, SERIES_APPS, SERIES_NAME } from "./series";
 
 const AUTO_CLICKS = 10;
 const AUTO_INTERVAL = 650;
@@ -82,13 +83,17 @@ export default function App() {
   return (
     <div className="page">
       <a className="skip" href="#feed">피드로 건너뛰기</a>
-      <nav className="top" aria-label="뉴스 읽기 연습">
-        <strong>뉴스 읽기 연습</strong>
-        {/* 다른 앱 주소는 배포 뒤에 채운다(README 참고) */}
-        <a href="#">프레이밍 게임</a>
-        <a href="#">보도 비교</a>
-        <a href="#">뉴스 식단</a>
-        <a href="#" aria-current="page">필터버블</a>
+      <nav className="top" aria-label={SERIES_NAME}>
+        <strong>{SERIES_NAME}</strong>
+        {SERIES_APPS.map((app) =>
+          app.id === CURRENT_APP ? (
+            <span key={app.id} className="current" aria-current="page">{app.name}</span>
+          ) : app.url ? (
+            <a key={app.id} href={app.url}>{app.name}</a>
+          ) : (
+            <span key={app.id}>{app.name}</span>
+          ),
+        )}
         <button className="theme" type="button" onClick={() => setTheme(THEME_NEXT[theme])} aria-label={`지금 ${THEME_LABEL[theme]}. 눌러서 바꾸기`}>{THEME_LABEL[theme]}</button>
       </nav>
 
