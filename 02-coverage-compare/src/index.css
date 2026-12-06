@@ -142,3 +142,16 @@ td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 .more-btn { margin-top: 12px; padding: 6px 0; font-weight: 600; }
+
+/* 수집 시점, 같은 주제 묶음, 필터 안내 */
+.as-of { margin-top: 20px; font-size: var(--fs-s); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.top .here { color: var(--ink); font-weight: 600; }
+.top span:not(.here) { color: var(--ink-2); }
+.filter-note { margin-bottom: 32px; }
+.same-topic { margin: -8px 0 24px; padding-left: 20px; border-left: 2px solid var(--rule); }
+.same-topic ul { list-style: none; margin: 0; padding: 0; }
+.same-topic .note { margin-bottom: 4px; }
+.story.small { padding: 14px 0; gap: 8px; }
+.story.small .story-title { font-size: var(--fs-m); font-weight: 600; }
+.siblings .story { padding: 18px 0; }
+.actions-note { margin-top: 16px; }

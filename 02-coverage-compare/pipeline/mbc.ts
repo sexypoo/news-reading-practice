@@ -1,5 +1,5 @@
-import type { Article } from "./types.ts";
-import { cleanText, hashId } from "./rss.ts";
+import type { Article } from "./types.js";
+import { cleanText, hashId } from "./rss.js";
 
 // MBC는 정치 RSS가 없다. 대신 정치 섹션 페이지가 쓰는 공개 JSON을 읽는다(robots.txt 허용 경로).
 // 1) /news/{연도}/politics/cal_data.js 에서 날짜별 목록 id를 찾고

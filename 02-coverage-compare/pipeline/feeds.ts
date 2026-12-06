@@ -24,5 +24,5 @@ export const FEEDS: Feed[] = [
   { outletId: "tvchosun", url: "https://news.tvchosun.com/site/data/rss/politics.xml" },
   { outletId: "ohmynews", url: "http://rss.ohmynews.com/rss/politics.xml" },
   { outletId: "pressian", url: "https://www.pressian.com/api/v3/site/rss/section/65" },
-  { outletId: "mediatoday", url: "https://www.mediatoday.co.kr/rss/allArticle.xml" },
+  { outletId: "mediatoday", url: "https://www.mediatoday.co.kr/rss/S1N2.xml" },
 ];

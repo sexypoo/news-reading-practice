@@ -83,3 +83,6 @@ export function tally(ev: StoryEvent, outlets: Outlet[], data: EventsFile): Tall
 
 export const describe = (t: Tally) =>
   (["L", "C", "R", "U"] as Side[]).filter(s => t.counts[s]).map(s => `${SIDE_NAME[s]} ${t.counts[s]}곳`).join(", ");
+
+// 그 성향 매체가 n곳일 때, 블라인드스팟이 되려면 최대 몇 곳까지만 보도해야 하는지(보도율 lowRate 미만).
+export const maxCoveringForBlind = (n: number) => Math.max(0, Math.ceil(BLIND.lowRate * n) - 1);

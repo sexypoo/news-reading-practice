@@ -8,8 +8,10 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "collect": "node --env-file-if-exists=.env.local scripts/collect.ts",
-    "sync:outlets": "cp ../shared/outlets.json data/outlets.json"
+    "collect": "tsx scripts/collect.ts",
+    "sync:outlets": "cp ../shared/outlets.json data/outlets.json",
+    "test": "vitest run",
+    "og": "\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 --window-size=1200,630 --screenshot=public/og.png scripts/og/og.html"
   },
   "dependencies": {
     "fast-xml-parser": "^5.11.2",
@@ -23,7 +25,12 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "oxlint": "^1.88.0",
+    "tsx": "^4.23.15",
     "typescript": "~6.0.3",
-    "vite": "^8.3.4"
+    "vite": "^8.3.4",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=20.19"
   }
 }

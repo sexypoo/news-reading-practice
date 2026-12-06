@@ -1,5 +1,5 @@
-import type { Article } from "./types.ts";
-import { hashId } from "./rss.ts";
+import type { Article } from "./types.js";
+import { hashId } from "./rss.js";
 
 // 빅카인즈 Open API 어댑터 (선택). BIGKINDS_API_KEY가 있을 때만 쓴다.
 // 근거: 빅카인즈 OpenAPI 사용자 지침서 V1.49(2024-12-10). 키가 없어 실제 응답으로는 검증하지 못했다.

@@ -1,7 +1,7 @@
 import { XMLParser } from "fast-xml-parser";
-import type { Article } from "./types.ts";
-import type { Feed } from "./feeds.ts";
-import { fetchMbc } from "./mbc.ts";
+import type { Article } from "./types.js";
+import type { Feed } from "./feeds.js";
+import { fetchMbc } from "./mbc.js";
 
 const parser = new XMLParser({ ignoreAttributes: true, processEntities: true, htmlEntities: true, trimValues: true });
 

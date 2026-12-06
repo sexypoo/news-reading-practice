@@ -14,6 +14,7 @@ export type Article = {
 
 export type StoryEvent = {
   id: string;
+  topicId: string; // 같은 큰 주제(예: 한 사건의 여러 국면)에 속한 사건들이 같은 값을 가진다
   title: string; // 대표 헤드라인(묶음 안에서 다른 제목과 가장 비슷한 제목)
   keywords: string[];
   firstAt: string;
@@ -27,7 +28,7 @@ export type StoryEvent = {
 export type EventsFile = {
   generatedAt: string;
   window: { from: string; to: string };
-  method: { similarity: string; threshold: number; topicThreshold: number; minOutlets: number; maxGapHours: number };
+  method: { similarity: string; threshold: number; topicThreshold: number; relatedThreshold: number; minOutlets: number; maxGapHours: number };
   feeds: { outletId: string; url: string; ok: boolean; items: number; error?: string }[];
   articleCount: number;
   // 매체별로 수집된 기사의 시간 범위. 사건이 시작되기 전부터 기사가 모여 있어야 "보도하지 않음"이라고 말할 수 있다.

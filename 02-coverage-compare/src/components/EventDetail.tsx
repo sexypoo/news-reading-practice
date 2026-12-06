@@ -8,13 +8,14 @@ import { Row } from "./Row.tsx";
 const COLS: Side[] = ["L", "C", "R", "U"];
 
 // 첫 화면: 사건 제목을 가장 크게, 그 아래 성향 막대와 글자 범례. 블라인드스팟은 상자 대신 글자로 알린다.
-export function EventHero({ ev, t, rowName, headingId, intro }: {
-  ev: StoryEvent; t: Tally; rowName: string; headingId: string; intro: React.ReactNode;
+export function EventHero({ ev, t, rowName, headingId, intro, asOf }: {
+  ev: StoryEvent; t: Tally; rowName: string; headingId: string; intro: React.ReactNode; asOf: string;
 }) {
   const blindName = t.blind ? SIDE_NAME[t.blind] : "";
   return (
     <Row name={rowName} id="event">
       <p className="intro">{intro}</p>
+      <p className="as-of">{asOf}</p>
       <h3 id={headingId} className="hero-title" tabIndex={-1}>{ev.title}</h3>
       <p className="meta">
         <span>{fmtRange(ev.firstAt, ev.lastAt)}</span>
