@@ -2,7 +2,7 @@
 
 ## 스택
 - React + Vite + TypeScript. 스타일은 `shared/tokens.css`를 프로젝트 안에 복사해서 쓰는 순수 CSS.
-- 프로젝트마다 독립 git 저장소. 배포 대상은 Vercel(서버 기능이 필요하면 Vercel Functions), 정적이면 GitHub Pages도 가능.
+- 네 앱은 한 저장소(이 폴더)의 하위 폴더다. 배포 대상은 Vercel이고 앱마다 Vercel 프로젝트를 하나씩 두어 Root Directory를 앱 폴더로 지정한다(서버 기능이 필요하면 Vercel Functions).
 - GitHub에 올리기와 배포는 사용자 계정이 필요하므로, 준비(설정 파일, README의 배포 방법)까지만 하고 실제 push/배포는 사용자 확인 후에 한다.
 
 ## 데이터
