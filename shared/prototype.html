@@ -1,0 +1,721 @@
+<title>프레임 랩</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a spectrum bar is the page's signature; each tool is a "lab bench" under one masthead with tabs.
+   Lean colors avoid Korean party colors on purpose: violet = 진보, ochre = 보수, grey = 중도. */
+:root {
+  --paper: #f2f3f7;
+  --surface: #ffffff;
+  --ink: #181a28;
+  --muted: #5b5f76;
+  --line: #d8dae5;
+  --soft: #e8e9f1;
+  --l2: #5b3fc4; --l1: #9d8be3;
+  --c0: #8a8d9e;
+  --r1: #e2b46a; --r2: #b46e10;
+  --marker: #ffe066;
+  --marker-ink: #181a28;
+  --good: #1f7a4d; --bad: #b3342b;
+  --display: "Gowun Batang", "Nanum Myeongjo", "AppleMyungjo", serif;
+  --body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #11121b; --surface: #1a1c29; --ink: #e8e9f2; --muted: #9b9eb5; --line: #2d3042; --soft: #232535;
+  --l2: #9b84f2; --l1: #6b5aa8; --c0: #7d8094; --r1: #8f6a2e; --r2: #e3a447;
+  --marker: rgba(255, 210, 60, .38); --marker-ink: #fff6d6; --good: #4cc68a; --bad: #f07a70;
+  color-scheme: dark;
+} }
+:root[data-theme="dark"] {
+  --paper: #11121b; --surface: #1a1c29; --ink: #e8e9f2; --muted: #9b9eb5; --line: #2d3042; --soft: #232535;
+  --l2: #9b84f2; --l1: #6b5aa8; --c0: #7d8094; --r1: #8f6a2e; --r2: #e3a447;
+  --marker: rgba(255, 210, 60, .38); --marker-ink: #fff6d6; --good: #4cc68a; --bad: #f07a70;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--paper); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.3; }
+p { margin: 0; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--l2); outline-offset: 2px; }
+.label { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+mark { background: var(--marker); color: var(--marker-ink); padding: 0 .12em; border-radius: 2px; }
+
+/* masthead */
+.masthead { padding-block: 28px 0; }
+.brand { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px 24px; }
+.brand h1 { font-size: clamp(32px, 6vw, 48px); font-weight: 700; letter-spacing: -.01em; }
+.brand p { color: var(--muted); max-width: 46ch; }
+.spectrum { height: 6px; margin-top: 18px; border-radius: 3px; background: linear-gradient(90deg, var(--l2), var(--l1) 30%, var(--c0) 50%, var(--r1) 70%, var(--r2)); }
+.spectrum-legend { display: flex; justify-content: space-between; margin-top: 6px; }
+nav.tabs { display: flex; gap: 4px; margin-top: 22px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none; }
+nav.tabs button { background: none; border: 0; padding: 10px 14px 12px; white-space: nowrap; color: var(--muted); font-weight: 500; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+nav.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
+nav.tabs button small { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; color: var(--muted); font-weight: 400; }
+
+main { padding-block: 28px 48px; }
+.intro { display: grid; gap: 6px; margin-bottom: 22px; max-width: 70ch; }
+.intro h2 { font-size: 26px; }
+.intro p { color: var(--muted); }
+
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; }
+.btn { border: 1px solid var(--ink); background: var(--ink); color: var(--paper); border-radius: 6px; padding: 9px 16px; font-weight: 600; }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line); font-weight: 500; }
+.btn.ghost:hover { border-color: var(--ink); }
+.btn:disabled { opacity: .4; cursor: default; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+.chip::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.chip.L { color: var(--l2); } .chip.C { color: var(--c0); } .chip.R { color: var(--r2); }
+.bar { display: flex; height: 10px; border-radius: 5px; overflow: hidden; background: var(--soft); }
+.bar span { display: block; height: 100%; }
+.bg-L { background: var(--l2); } .bg-C { background: var(--c0); } .bg-R { background: var(--r2); }
+.bg-m2 { background: var(--l2); } .bg-m1 { background: var(--l1); } .bg-0 { background: var(--c0); } .bg-p1 { background: var(--r1); } .bg-p2 { background: var(--r2); }
+
+/* frame game */
+.game { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 20px; align-items: start; }
+.fact { border-left: 3px solid var(--line); padding-left: 12px; color: var(--muted); }
+.headline { font-family: var(--display); font-size: clamp(22px, 3.4vw, 30px); font-weight: 700; line-height: 1.4; margin-block: 18px 6px; }
+.masked { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+.answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 18px; }
+.answers button { border: 1px solid var(--line); background: var(--paper); border-radius: 8px; padding: 12px 8px; font-weight: 600; }
+.answers button:hover:not(:disabled) { border-color: var(--ink); }
+.answers button.correct { border-color: var(--good); color: var(--good); }
+.answers button.wrong { border-color: var(--bad); color: var(--bad); }
+.verdict { margin-top: 16px; font-weight: 600; }
+.verdict.ok { color: var(--good); } .verdict.no { color: var(--bad); }
+.notes { display: grid; gap: 8px; margin-top: 10px; }
+.note { background: var(--paper); border-radius: 8px; padding: 10px 12px; font-size: 14px; }
+.note b { font-family: var(--mono); font-size: 11px; letter-spacing: .06em; color: var(--muted); display: block; font-weight: 500; }
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 18px; }
+.trio > div { border-top: 3px solid var(--line); padding-top: 8px; display: grid; gap: 4px; align-content: start; }
+.trio .t { font-family: var(--display); font-weight: 700; line-height: 1.45; }
+.trio .o { font-size: 12px; color: var(--muted); }
+.trio .L { border-top-color: var(--l2); } .trio .C { border-top-color: var(--c0); } .trio .R { border-top-color: var(--r2); }
+.score-card { display: grid; gap: 14px; }
+.big { font-family: var(--mono); font-size: 40px; font-weight: 500; line-height: 1; font-variant-numeric: tabular-nums; }
+.dots { display: flex; gap: 5px; flex-wrap: wrap; }
+.dots i { width: 14px; height: 14px; border-radius: 50%; background: var(--soft); border: 1px solid var(--line); }
+.dots i.ok { background: var(--good); border-color: var(--good); } .dots i.no { background: var(--bad); border-color: var(--bad); }
+.dots i.now { border: 2px solid var(--ink); }
+.techlist { display: grid; gap: 6px; font-size: 13px; }
+
+/* compare */
+.compare { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 20px; align-items: start; }
+.stories { display: grid; gap: 8px; }
+.story { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 8px; }
+.story:hover { border-color: var(--muted); }
+.story[aria-current="true"] { border-color: var(--ink); box-shadow: inset 3px 0 0 var(--ink); }
+.story .meta { display: flex; justify-content: space-between; gap: 8px; font-size: 12px; color: var(--muted); }
+.story h3 { font-size: 17px; }
+.blind { font-family: var(--mono); font-size: 10.5px; letter-spacing: .05em; padding: 2px 6px; border-radius: 4px; background: var(--ink); color: var(--paper); }
+.filters { display: flex; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+.filters button { border: 1px solid var(--line); background: var(--surface); border-radius: 999px; padding: 5px 12px; font-size: 13px; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.detail { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); display: grid; gap: 16px; }
+.detail h3 { font-size: 22px; }
+.dist { display: grid; gap: 6px; }
+.dist .nums { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 12px; font-variant-numeric: tabular-nums; }
+.dist .bar { height: 16px; border-radius: 4px; }
+.outlets { display: flex; flex-wrap: wrap; gap: 6px; }
+.callout { background: var(--paper); border-radius: 8px; padding: 12px 14px; font-size: 14px; }
+details.method { margin-top: 24px; }
+details.method summary { cursor: pointer; font-weight: 600; }
+details.method ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); display: grid; gap: 4px; }
+
+/* diet */
+.diet { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+.srcgroup { display: grid; gap: 2px; margin-bottom: 14px; }
+.srcgroup > .label { margin-bottom: 4px; }
+.src { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--soft); }
+.src .name { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.src .name span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.freq { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.freq button { border: 0; background: transparent; font-size: 12px; padding: 4px 8px; color: var(--muted); }
+.freq button + button { border-left: 1px solid var(--line); }
+.freq button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.result { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); display: grid; gap: 18px; }
+.track { position: relative; height: 34px; margin-top: 6px; }
+.track .line { position: absolute; left: 0; right: 0; top: 14px; height: 6px; border-radius: 3px; background: linear-gradient(90deg, var(--l2), var(--l1) 30%, var(--c0) 50%, var(--r1) 70%, var(--r2)); }
+.track .pin { position: absolute; top: 4px; width: 0; height: 0; }
+.track .pin::after { content: ""; position: absolute; left: -8px; top: 0; width: 16px; height: 26px; border-radius: 8px; border: 3px solid var(--ink); background: var(--surface); }
+.track .pin.self::after { border-style: dashed; border-color: var(--muted); background: transparent; }
+.pin-legend { display: flex; gap: 14px; font-size: 12px; color: var(--muted); }
+.pin-legend i { display: inline-block; width: 10px; height: 14px; border-radius: 5px; border: 2px solid var(--ink); vertical-align: -2px; margin-right: 4px; }
+.pin-legend i.self { border-style: dashed; border-color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.stat { background: var(--paper); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; }
+.stat .v { font-family: var(--mono); font-size: 22px; font-variant-numeric: tabular-nums; }
+.insights { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.insights li { padding-left: 14px; position: relative; font-size: 14px; }
+.insights li::before { content: ""; position: absolute; left: 0; top: .6em; width: 6px; height: 6px; border-radius: 50%; background: var(--ink); }
+input[type="range"] { width: 100%; accent-color: var(--ink); }
+
+/* bubble */
+.bubble { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 20px; align-items: start; }
+.feed { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.video { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 0; overflow: hidden; display: grid; }
+.video:hover { border-color: var(--ink); }
+.thumb { aspect-ratio: 16 / 9; max-width: 100%; position: relative; display: grid; place-items: center; padding: 10px; color: #fff; font-weight: 700; font-size: 13px; text-align: center; line-height: 1.35; }
+.thumb.hot { font-size: 15px; }
+.thumb .views { position: absolute; right: 6px; bottom: 6px; font-family: var(--mono); font-size: 10px; background: rgba(0,0,0,.55); padding: 1px 5px; border-radius: 3px; font-weight: 400; }
+.th-m2 { background: linear-gradient(135deg, #4a2fb0, #2a1a6e); } .th-m1 { background: linear-gradient(135deg, #7a68c8, #4e3f95); }
+.th-0 { background: linear-gradient(135deg, #6b6e80, #45475a); }
+.th-p1 { background: linear-gradient(135deg, #c99545, #8d6220); } .th-p2 { background: linear-gradient(135deg, #b66a0a, #6e3d02); }
+.thumb.hot { box-shadow: inset 0 0 0 4px #ff3b2f; }
+.video .cap { padding: 10px 12px 12px; display: grid; gap: 6px; }
+.video .cap p { font-size: 13.5px; font-weight: 600; line-height: 1.45; }
+.video .cap .row { justify-content: space-between; font-size: 11.5px; color: var(--muted); }
+.side { display: grid; gap: 14px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); }
+.history { display: flex; gap: 3px; align-items: flex-end; height: 120px; padding-top: 4px; border-bottom: 1px solid var(--line); }
+.history .col { flex: 1; display: flex; flex-direction: column-reverse; height: 100%; min-width: 0; max-width: 22px; border-radius: 2px; overflow: hidden; }
+.history .col span { display: block; }
+.weights { display: grid; gap: 6px; }
+.weights .w { display: grid; grid-template-columns: 64px minmax(0, 1fr) 36px; gap: 8px; align-items: center; font-size: 12px; }
+.weights .w .bar { height: 8px; }
+.weights .w .n { font-family: var(--mono); text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.memo { font-size: 14px; display: grid; gap: 6px; }
+.toggle { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+
+footer { border-top: 1px solid var(--line); padding-block: 20px 32px; color: var(--muted); font-size: 13px; }
+
+@media (max-width: 860px) {
+  .game, .compare, .diet, .bubble { grid-template-columns: minmax(0, 1fr); }
+  .detail, .result, .side { position: static; }
+  .feed { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .trio { grid-template-columns: minmax(0, 1fr); }
+  .feed { grid-template-columns: minmax(0, 1fr); }
+  .stats { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bar span, .track .pin { transition: width .4s ease, left .4s ease; }
+}
+</style>
+
+<header class="masthead">
+  <div class="wrap">
+    <div class="brand">
+      <h1>프레임 랩</h1>
+      <p>같은 사건도 누가, 어떤 단어로 전하느냐에 따라 다르게 읽힙니다. 뉴스의 프레임과 내 정보 습관을 직접 실험해 보세요.</p>
+    </div>
+    <div class="spectrum" aria-hidden="true"></div>
+    <div class="spectrum-legend"><span class="label">진보</span><span class="label">중도</span><span class="label">보수</span></div>
+    <nav class="tabs" role="tablist" aria-label="도구">
+      <button role="tab" id="tab-frame" data-view="frame"><small>LAB 1</small>헤드라인 프레이밍 게임</button>
+      <button role="tab" id="tab-compare" data-view="compare"><small>LAB 2</small>보도 비교 · 블라인드스팟</button>
+      <button role="tab" id="tab-diet" data-view="diet"><small>LAB 3</small>내 뉴스 식단 진단</button>
+      <button role="tab" id="tab-bubble" data-view="bubble"><small>LAB 4</small>필터버블 시뮬레이터</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-frame" hidden>
+    <div class="intro">
+      <span class="label">Lab 1 · Framing</span>
+      <h2>이 제목은 어느 쪽 시각일까?</h2>
+      <p>언론사 이름을 가린 헤드라인을 보고 성향을 맞혀 보세요. 정답을 고르면 판단의 단서가 된 단어에 형광펜이 칠해지고, 같은 사건을 다른 쪽은 어떻게 썼는지 보여 줍니다.</p>
+    </div>
+    <div class="game">
+      <div class="panel" id="game-card"></div>
+      <aside class="panel score-card" id="game-score"></aside>
+    </div>
+  </section>
+
+  <section id="view-compare" hidden>
+    <div class="intro">
+      <span class="label">Lab 2 · Coverage</span>
+      <h2>누가 이 뉴스를 다뤘고, 누가 침묵했나</h2>
+      <p>사건마다 보도한 언론사의 성향 분포를 보여 줍니다. 한쪽 성향 매체만 주로 다룬 사건은 <b>블라인드스팟</b>으로 표시됩니다. 내가 주로 보는 쪽 매체만으로는 알기 어려운 뉴스예요.</p>
+    </div>
+    <div class="filters" id="cmp-filters">
+      <button data-f="all" aria-pressed="true">전체</button>
+      <button data-f="blindL" aria-pressed="false">진보 쪽 블라인드스팟</button>
+      <button data-f="blindR" aria-pressed="false">보수 쪽 블라인드스팟</button>
+    </div>
+    <div class="compare">
+      <div class="stories" id="cmp-list"></div>
+      <div class="panel detail" id="cmp-detail"></div>
+    </div>
+    <details class="method panel">
+      <summary>성향은 어떻게 분류했나요?</summary>
+      <ul>
+        <li>이 화면의 언론사 12곳은 모두 가상입니다. 실제 서비스로 만들 때는 분류 기준이 가장 중요한 설계 결정입니다.</li>
+        <li>권장 방식: 여러 외부 평가(학술 연구의 사설 분석, 이용자 인식 설문 등)를 평균 내고, 출처와 계산식을 공개합니다. Ground News도 외부 평가기관 세 곳의 점수를 평균 냅니다.</li>
+        <li>블라인드스팟 기준: 보도 매체가 4곳 이상이고, 한쪽 성향 매체의 비율이 20% 미만인 사건.</li>
+        <li>한계: 매체 단위 분류는 기사 하나하나의 논조를 반영하지 못하고, 한국 언론 지형은 좌우 한 축으로 다 설명되지 않습니다.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="view-diet" hidden>
+    <div class="intro">
+      <span class="label">Lab 3 · News diet</span>
+      <h2>나는 어떤 뉴스를 먹고 있을까?</h2>
+      <p>평소 보는 매체와 빈도를 고르면 정보 식단의 성향 분포, 매체 다양성, 보완할 점을 보여 줍니다. 처음 화면은 <b>가상의 대학생 A</b>의 예시예요.</p>
+    </div>
+    <div class="row" style="margin-bottom:14px">
+      <button class="btn ghost" id="diet-sample">예시(대학생 A) 불러오기</button>
+      <button class="btn ghost" id="diet-clear">모두 지우고 내 것 입력</button>
+    </div>
+    <div class="diet">
+      <div class="panel" id="diet-sources"></div>
+      <div class="panel result" id="diet-result"></div>
+    </div>
+  </section>
+
+  <section id="view-bubble" hidden>
+    <div class="intro">
+      <span class="label">Lab 4 · Filter bubble</span>
+      <h2>클릭 몇 번이면 피드가 기울어질까?</h2>
+      <p>가상의 영상 추천 피드입니다. 끌리는 영상을 눌러 보세요. 추천 알고리즘은 내가 누른 영상과 비슷한 성향, 더 자극적인 영상을 점점 더 많이 보여 줍니다. 오른쪽 그래프에서 피드 구성이 어떻게 변하는지 확인하세요.</p>
+    </div>
+    <div class="row" style="margin-bottom:14px">
+      <button class="btn" id="bb-auto">자극적인 영상만 10번 눌러 보기</button>
+      <button class="btn ghost" id="bb-cross">반대쪽 영상 일부러 보기</button>
+      <button class="btn ghost" id="bb-reset">처음부터</button>
+      <label class="toggle"><input type="checkbox" id="bb-show" checked> 성향 표시</label>
+    </div>
+    <div class="bubble">
+      <div class="feed" id="bb-feed"></div>
+      <aside class="side">
+        <div class="panel">
+          <span class="label">피드 구성 변화</span>
+          <div class="history" id="bb-history" aria-label="단계별 피드 성향 구성"></div>
+          <div class="row" style="justify-content:space-between;margin-top:6px"><span class="label">시작</span><span class="label" id="bb-step">0번 클릭</span></div>
+        </div>
+        <div class="panel memo" id="bb-memo"></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">모든 언론사, 유튜브 채널, 기사·영상 제목은 교육용으로 만든 <b>가상 예시</b>입니다. 실제 언론사나 정당에 대한 평가가 아닙니다.</div>
+</footer>
+
+<script>
+(() => {
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const side = n => n < 0 ? "L" : n > 0 ? "R" : "C";
+  const SIDE_NAME = { L: "진보", C: "중도", R: "보수" };
+  const LEAN5 = { "-2": "m2", "-1": "m1", "0": "0", "1": "p1", "2": "p2" };
+  const LEAN5_NAME = { "-2": "진보", "-1": "중도진보", "0": "중도", "1": "중도보수", "2": "보수" };
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch {} }
+  };
+
+  /* ---------- fictional outlets ---------- */
+  const OUTLETS = [
+    { id: "mulgyeol", name: "물결일보", lean: -2, type: "신문" },
+    { id: "saenal", name: "새날신문", lean: -2, type: "신문" },
+    { id: "yeollin", name: "열린방송", lean: -1, type: "방송" },
+    { id: "hanmadang", name: "한마당뉴스", lean: -1, type: "신문" },
+    { id: "nuri", name: "누리경제", lean: 0, type: "신문" },
+    { id: "oneul", name: "오늘통신", lean: 0, type: "통신" },
+    { id: "hangyeol", name: "한결공영방송", lean: 0, type: "방송" },
+    { id: "gidung", name: "기둥일보", lean: 1, type: "신문" },
+    { id: "daedeulbo", name: "대들보방송", lean: 1, type: "방송" },
+    { id: "jeongron", name: "정론타임즈", lean: 1, type: "신문" },
+    { id: "deungdae", name: "등대신문", lean: 2, type: "신문" },
+    { id: "teojeon", name: "터전일보", lean: 2, type: "신문" }
+  ];
+  const OUT = Object.fromEntries(OUTLETS.map(o => [o.id, o]));
+
+  /* ---------- Lab 1: framing game ---------- */
+  const ROUNDS = [
+    { fact: "국회가 주 4.5일 근무제 시범사업 법안을 찬성 162표, 반대 118표로 통과시켰다.", pick: "R", heads: [
+      { s: "L", o: "물결일보", t: "주 4.5일제 첫발… 노동시간 단축 새 시대 열렸다", f: ["첫발", "새 시대"], tech: "희망을 주는 은유" },
+      { s: "C", o: "오늘통신", t: "주 4.5일제 시범사업 법안 국회 통과, 찬성 162표", f: [] },
+      { s: "R", o: "등대신문", t: "여당, 주 4.5일제 법안 강행 처리… 중소기업 '인건비 폭탄' 우려", f: ["강행 처리", "폭탄"], tech: "부정적 동사 + 공포 은유" } ] },
+    { fact: "정부가 운영 기간이 끝나 가는 원전 2기의 계속운전(수명 연장)을 승인했다.", pick: "L", heads: [
+      { s: "R", o: "기둥일보", t: "원전 계속운전 승인… 전기요금 안정에 숨통", f: ["숨통"], tech: "안도감을 주는 은유" },
+      { s: "C", o: "한결공영방송", t: "정부, 노후 원전 2기 계속운전 승인", f: [] },
+      { s: "L", o: "새날신문", t: "안전 우려 속 노후 원전 수명 연장 강행", f: ["안전 우려 속", "강행"], tech: "배경 설정 + 부정적 동사" } ] },
+    { fact: "도심 집회에 경찰 추산 3만 명, 주최 측 추산 15만 명이 참가했다.", pick: "C", heads: [
+      { s: "L", o: "한마당뉴스", t: "15만 시민 광장에… '정부 심판' 함성", f: ["15만", "시민", "함성"], tech: "유리한 수치만 선택" },
+      { s: "C", o: "오늘통신", t: "도심 대규모 집회… 경찰 3만·주최 측 15만 추산", f: [] },
+      { s: "R", o: "터전일보", t: "도심 점거 집회에 시민 불편 가중… 경찰 추산 3만", f: ["점거", "불편 가중", "3만"], tech: "유리한 수치만 선택 + 피해 강조" } ] },
+    { fact: "청년 월세 지원금을 월 20만 원에서 30만 원으로 늘리는 예산안이 확정됐다.", pick: "R", heads: [
+      { s: "L", o: "열린방송", t: "청년 월세 지원 30만 원으로 확대… 주거 사다리 놓는다", f: ["사다리"], tech: "희망을 주는 은유" },
+      { s: "C", o: "누리경제", t: "청년 월세 지원금 월 30만 원으로 인상 확정", f: [] },
+      { s: "R", o: "정론타임즈", t: "선거 앞 '현금 살포' 논란… 청년 월세 지원 또 늘려", f: ["선거 앞", "현금 살포", "또"], tech: "의도 의심 + 반복 강조" } ] },
+    { fact: "대기업 법인세 최고세율을 25%에서 22%로 낮추는 개정안이 발표됐다.", pick: "L", heads: [
+      { s: "R", o: "대들보방송", t: "법인세 22%로 인하… 기업 투자에 날개 단다", f: ["날개"], tech: "희망을 주는 은유" },
+      { s: "C", o: "누리경제", t: "법인세 최고세율 25%→22% 인하안 발표", f: [] },
+      { s: "L", o: "물결일보", t: "'부자 감세' 또 꺼냈다… 세수 펑크 우려 커져", f: ["부자 감세", "또", "펑크"], tech: "딱지 붙이기 + 공포 은유" } ] },
+    { fact: "공공의대 신설 여론조사 결과 찬성 48%, 반대 45%였다(오차범위 ±3.1%p).", pick: "C", heads: [
+      { s: "L", o: "새날신문", t: "국민 절반 '찬성'… 공공의대 추진 탄력", f: ["국민 절반", "탄력"], tech: "오차범위 무시" },
+      { s: "C", o: "한결공영방송", t: "공공의대 찬반 48% 대 45%… 오차범위 내 팽팽", f: [] },
+      { s: "R", o: "기둥일보", t: "반대 45%… 국민 절반 가까이 '납득 못해'", f: ["납득 못해"], tech: "불리한 쪽 수치만 강조" } ] },
+    { fact: "시의회에서 학생인권조례 폐지안이 가결됐다.", pick: "R", heads: [
+      { s: "R", o: "터전일보", t: "학생인권조례 폐지… 무너진 교권 회복 계기", f: ["무너진", "회복"], tech: "문제 정의 선점" },
+      { s: "C", o: "오늘통신", t: "시의회, 학생인권조례 폐지안 가결", f: [] },
+      { s: "L", o: "한마당뉴스", t: "학생 인권 '후퇴'… 조례 폐지 일방 처리", f: ["후퇴", "일방 처리"], tech: "부정적 동사 + 절차 문제 제기" } ] },
+    { fact: "대형마트 의무휴업일을 일요일에서 평일로 바꿀 수 있게 하는 규제 완화안이 시행된다.", pick: "L", heads: [
+      { s: "R", o: "정론타임즈", t: "마트 일요일 영업 허용… 소비자 편의 활짝", f: ["편의", "활짝"], tech: "수혜자 강조" },
+      { s: "C", o: "누리경제", t: "대형마트 의무휴업 평일 전환 시행", f: [] },
+      { s: "L", o: "열린방송", t: "골목상권 고사 위기… 마트 규제 빗장 풀었다", f: ["고사 위기", "빗장 풀었다"], tech: "피해자 강조 + 위기 은유" } ] }
+  ];
+  const game = { i: 0, results: [], answered: null };
+  const mark = (t, words) => words.reduce((s, w) => s.split(esc(w)).join(`<mark>${esc(w)}</mark>`), esc(t));
+
+  function renderGame() {
+    const card = $("#game-card");
+    if (game.i >= ROUNDS.length) return renderGameEnd();
+    const r = ROUNDS[game.i];
+    const h = r.heads.find(x => x.s === r.pick);
+    const done = game.answered !== null;
+    const ok = done && game.answered === r.pick;
+    card.innerHTML = `
+      <span class="label">사건 ${game.i + 1} / ${ROUNDS.length}</span>
+      <p class="fact" style="margin-top:8px">${esc(r.fact)}</p>
+      <p class="headline">${done ? mark(h.t, h.f) : esc(h.t)}</p>
+      <p class="masked">${done ? esc(h.o) : "○○○○ · 언론사 이름 가림"}</p>
+      <div class="answers">
+        ${["L", "C", "R"].map(s => `<button data-a="${s}" ${done ? "disabled" : ""} class="${done ? (s === r.pick ? "correct" : s === game.answered ? "wrong" : "") : ""}">${SIDE_NAME[s]}</button>`).join("")}
+      </div>
+      ${done ? `
+        <p class="verdict ${ok ? "ok" : "no"}">${ok ? "정답입니다." : `아쉬워요. ${SIDE_NAME[r.pick]} 쪽 시각의 제목입니다.`}</p>
+        <div class="notes">
+          ${h.f.length ? `<div class="note"><b>단서</b>${h.f.map(w => `<mark>${esc(w)}</mark>`).join(" · ")} — ${esc(h.tech)}</div>`
+            : `<div class="note"><b>단서</b>평가가 담긴 단어 없이 사실(무엇이, 몇 표로, 어떻게)만 전합니다. 숫자를 양쪽 다 쓰거나 동사가 중립적이면 중도에 가깝습니다.</div>`}
+        </div>
+        <span class="label" style="display:block;margin-top:20px">같은 사건, 세 가지 제목</span>
+        <div class="trio">
+          ${r.heads.map(x => `<div class="${x.s}"><span class="chip ${x.s}">${SIDE_NAME[x.s]}</span><p class="t">${mark(x.t, x.f)}</p><p class="o">${esc(x.o)}${x.tech ? " · " + esc(x.tech) : ""}</p></div>`).join("")}
+        </div>
+        <div class="row" style="margin-top:20px"><button class="btn" id="game-next">${game.i + 1 < ROUNDS.length ? "다음 사건" : "결과 보기"}</button></div>
+      ` : ""}`;
+    card.querySelectorAll("[data-a]").forEach(b => b.onclick = () => {
+      game.answered = b.dataset.a;
+      game.results[game.i] = game.answered === r.pick;
+      renderGame();
+    });
+    const nx = $("#game-next");
+    if (nx) nx.onclick = () => { game.i++; game.answered = null; renderGame(); };
+    renderScore();
+  }
+  function renderScore() {
+    const n = game.results.filter(Boolean).length;
+    $("#game-score").innerHTML = `
+      <span class="label">점수</span>
+      <div class="big">${n}<span style="font-size:18px;color:var(--muted)"> / ${ROUNDS.length}</span></div>
+      <div class="dots">${ROUNDS.map((_, k) => `<i class="${game.results[k] === true ? "ok" : game.results[k] === false ? "no" : ""} ${k === game.i ? "now" : ""}"></i>`).join("")}</div>
+      <span class="label">이런 단어를 살펴보세요</span>
+      <div class="techlist">
+        <span><b>동사</b> 강행·일방 처리 ↔ 통과·가결</span>
+        <span><b>수치</b> 한쪽 숫자만 쓰는지</span>
+        <span><b>은유</b> 폭탄·펑크·날개·사다리</span>
+        <span><b>딱지</b> 부자 감세·현금 살포</span>
+      </div>`;
+  }
+  function renderGameEnd() {
+    const n = game.results.filter(Boolean).length;
+    const techs = [...new Set(ROUNDS.flatMap(r => r.heads.map(h => h.tech).filter(Boolean)))];
+    $("#game-card").innerHTML = `
+      <span class="label">결과</span>
+      <h3 style="font-size:26px;margin-top:8px">${ROUNDS.length}개 중 ${n}개를 맞혔어요.</h3>
+      <p style="color:var(--muted);margin-top:8px">${n >= 7 ? "프레임 단어를 잘 잡아내고 있어요. 다음엔 보도 비교 탭에서 '무엇을 다루지 않았는지'도 살펴보세요." : n >= 4 ? "꽤 잘 읽어냈어요. 틀린 문제의 형광펜 단어를 다시 보면 패턴이 보일 거예요." : "프레임은 생각보다 알아채기 어려워요. 동사와 숫자 선택에 집중해서 한 번 더 해 보세요."}</p>
+      <span class="label" style="display:block;margin-top:20px">이번 게임에 나온 프레이밍 기법</span>
+      <div class="outlets" style="margin-top:8px">${techs.map(t => `<span class="chip C">${esc(t)}</span>`).join("")}</div>
+      <div class="row" style="margin-top:22px"><button class="btn" id="game-again">다시 하기</button><button class="btn ghost" data-go="compare">보도 비교로 가기</button></div>`;
+    $("#game-again").onclick = () => { game.i = 0; game.results = []; game.answered = null; renderGame(); };
+    renderScore();
+  }
+
+  /* ---------- Lab 2: coverage compare ---------- */
+  const STORIES = [
+    { id: "s1", cat: "노동", title: "주 4.5일제 시범사업 법안 국회 통과", summary: "찬성 162표, 반대 118표. 내년 하반기부터 희망 기업 300곳에서 시범 운영한다.",
+      outlets: ["mulgyeol", "saenal", "yeollin", "hanmadang", "nuri", "oneul", "hangyeol", "gidung", "daedeulbo", "jeongron", "deungdae", "teojeon"],
+      heads: [["mulgyeol", "주 4.5일제 첫발… 노동시간 단축 새 시대 열렸다"], ["oneul", "주 4.5일제 시범사업 법안 국회 통과, 찬성 162표"], ["deungdae", "여당, 주 4.5일제 법안 강행 처리… 중소기업 '인건비 폭탄' 우려"]] },
+    { id: "s2", cat: "경제", title: "법인세 최고세율 25%→22% 인하안 발표", summary: "정부 세법 개정안. 연간 세수 약 4조 원 감소가 예상된다.",
+      outlets: ["mulgyeol", "saenal", "hanmadang", "nuri", "oneul", "hangyeol", "gidung", "daedeulbo", "jeongron", "deungdae", "teojeon"],
+      heads: [["daedeulbo", "법인세 22%로 인하… 기업 투자에 날개 단다"], ["nuri", "법인세 최고세율 25%→22% 인하안 발표"], ["mulgyeol", "'부자 감세' 또 꺼냈다… 세수 펑크 우려 커져"]] },
+    { id: "s3", cat: "사회", title: "건설 현장 추락 사고로 노동자 3명 사망", summary: "올해 같은 대형 건설사 현장에서 일어난 세 번째 사망 사고. 고용노동부가 특별감독에 착수했다.",
+      outlets: ["mulgyeol", "saenal", "yeollin", "hanmadang", "oneul", "hangyeol", "nuri"],
+      heads: [["saenal", "또 떨어졌다… 올해만 세 번째, 이윤이 생명보다 먼저인가"], ["hangyeol", "건설 현장 추락 사고로 3명 숨져… 노동부 특별감독"], ["yeollin", "중대재해법 있어도 반복되는 죽음"]] },
+    { id: "s4", cat: "사회", title: "노조 간부 채용 비리 의혹 1심 유죄", summary: "조합원 자녀 등 12명을 부정 채용하도록 압력을 넣은 혐의. 징역 1년 6개월이 선고됐다.",
+      outlets: ["gidung", "daedeulbo", "jeongron", "deungdae", "teojeon", "oneul", "nuri"],
+      heads: [["teojeon", "'고용 세습' 노조 간부 실형… 귀족 노조 민낯"], ["oneul", "노조 간부 채용 압력 혐의 1심 징역 1년 6개월"], ["gidung", "청년 일자리 빼앗은 채용 비리, 이번이 끝일까"]] },
+    { id: "s5", cat: "재난", title: "남부 지방 집중호우로 이재민 2천여 명", summary: "사흘간 400mm 넘는 비. 정부는 특별재난지역 선포를 검토 중이다.",
+      outlets: ["mulgyeol", "yeollin", "hanmadang", "nuri", "oneul", "hangyeol", "gidung", "daedeulbo", "deungdae", "teojeon"],
+      heads: [["hangyeol", "남부 400mm 폭우, 이재민 2천여 명… 특별재난지역 검토"], ["hanmadang", "또 반복된 하천 범람, 예방 예산은 깎였다"], ["deungdae", "물난리 현장에 늑장 대응… 지자체 책임론"]] },
+    { id: "s6", cat: "경제", title: "재벌 총수 일가 편법 증여 의혹 국세청 조사", summary: "비상장 계열사 지분을 이용한 수천억 원대 증여 의혹. 국세청이 특별 세무조사에 들어갔다.",
+      outlets: ["mulgyeol", "saenal", "yeollin", "hanmadang", "hangyeol"],
+      heads: [["mulgyeol", "세금 없는 대물림… 총수 일가 편법 증여 정조준"], ["hangyeol", "국세청, ○○그룹 총수 일가 특별 세무조사"], ["hanmadang", "되풀이되는 편법 승계, 법은 왜 못 막나"]] },
+    { id: "s7", cat: "에너지", title: "노후 원전 2기 계속운전 승인", summary: "원자력안전위원회 심의를 거쳐 10년 연장 운전이 결정됐다.",
+      outlets: ["saenal", "yeollin", "nuri", "oneul", "hangyeol", "gidung", "daedeulbo", "jeongron", "teojeon"],
+      heads: [["gidung", "원전 계속운전 승인… 전기요금 안정에 숨통"], ["hangyeol", "정부, 노후 원전 2기 계속운전 승인"], ["saenal", "안전 우려 속 노후 원전 수명 연장 강행"]] },
+    { id: "s8", cat: "정책", title: "공공기관 적자 누적 감사 결과 발표", summary: "감사원이 에너지 공기업 3곳의 5년간 누적 적자 원인을 분석한 보고서를 냈다.",
+      outlets: ["gidung", "daedeulbo", "jeongron", "deungdae", "teojeon", "nuri"],
+      heads: [["jeongron", "방만 경영이 부른 적자… 감사원 '총체적 부실'"], ["nuri", "감사원, 에너지 공기업 3곳 적자 원인 분석 보고서 공개"], ["deungdae", "국민 세금으로 메운 적자, 책임자는 누구인가"]] }
+  ];
+  const tally = st => {
+    const c = { L: 0, C: 0, R: 0 };
+    st.outlets.forEach(id => c[side(OUT[id].lean)]++);
+    const n = st.outlets.length;
+    return { ...c, n, blindL: n >= 4 && c.L / n < .2, blindR: n >= 4 && c.R / n < .2 };
+  };
+  const cmp = { sel: "s1", f: "all" };
+  const barHTML = t => ["L", "C", "R"].map(s => `<span class="bg-${s}" style="width:${t[s] / t.n * 100}%"></span>`).join("");
+
+  function renderCompare() {
+    const list = STORIES.filter(st => { const t = tally(st); return cmp.f === "all" || t[cmp.f]; });
+    if (!list.some(s => s.id === cmp.sel) && list.length) cmp.sel = list[0].id;
+    $("#cmp-filters").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === cmp.f));
+    $("#cmp-list").innerHTML = list.map(st => {
+      const t = tally(st);
+      return `<button class="story" data-id="${st.id}" aria-current="${st.id === cmp.sel}">
+        <div class="meta"><span>${esc(st.cat)} · ${t.n}개 매체</span>${t.blindL ? `<span class="blind">진보 쪽 블라인드스팟</span>` : t.blindR ? `<span class="blind">보수 쪽 블라인드스팟</span>` : ""}</div>
+        <h3>${esc(st.title)}</h3>
+        <div class="bar">${barHTML(t)}</div>
+      </button>`;
+    }).join("");
+    $("#cmp-list").querySelectorAll(".story").forEach(b => b.onclick = () => { cmp.sel = b.dataset.id; renderCompare(); });
+
+    const st = STORIES.find(s => s.id === cmp.sel), t = tally(st);
+    const pct = s => Math.round(t[s] / t.n * 100);
+    const missing = OUTLETS.filter(o => !st.outlets.includes(o.id));
+    $("#cmp-detail").innerHTML = `
+      <div><span class="label">${esc(st.cat)}</span><h3 style="margin-top:4px">${esc(st.title)}</h3><p style="color:var(--muted);margin-top:6px">${esc(st.summary)}</p></div>
+      <div class="dist">
+        <span class="label">보도한 매체의 성향 분포</span>
+        <div class="bar">${barHTML(t)}</div>
+        <div class="nums"><span style="color:var(--l2)">진보 ${t.L}곳 · ${pct("L")}%</span><span>중도 ${t.C}곳 · ${pct("C")}%</span><span style="color:var(--r2)">보수 ${t.R}곳 · ${pct("R")}%</span></div>
+      </div>
+      ${t.blindL || t.blindR ? `<div class="callout"><b>블라인드스팟</b> · ${t.blindL ? "진보" : "보수"} 성향 매체는 이 사건을 거의 다루지 않았어요. ${t.blindL ? "진보" : "보수"} 쪽 매체만 본다면 이 뉴스를 모르고 지나쳤을 가능성이 큽니다.</div>` : ""}
+      <div style="display:grid;gap:10px">
+        <span class="label">헤드라인 비교</span>
+        ${st.heads.map(([id, h]) => { const o = OUT[id], s = side(o.lean); return `<div style="display:grid;gap:3px;padding-bottom:10px;border-bottom:1px solid var(--soft)"><div class="row"><span class="chip ${s}">${SIDE_NAME[s]}</span><span style="font-size:12px;color:var(--muted)">${esc(o.name)}</span></div><p style="font-family:var(--display);font-weight:700;font-size:16px;line-height:1.45">${esc(h)}</p></div>`; }).join("")}
+      </div>
+      <div style="display:grid;gap:6px">
+        <span class="label">보도하지 않은 매체 (${missing.length})</span>
+        <div class="outlets">${missing.length ? missing.map(o => `<span class="chip ${side(o.lean)}">${esc(o.name)}</span>`).join("") : `<span style="font-size:13px;color:var(--muted)">12곳 모두 보도했어요.</span>`}</div>
+      </div>`;
+  }
+  $("#cmp-filters").querySelectorAll("button").forEach(b => b.onclick = () => { cmp.f = b.dataset.f; renderCompare(); });
+
+  /* ---------- Lab 3: news diet ---------- */
+  const SOURCES = [
+    ...OUTLETS.map(o => ({ id: o.id, name: o.name, lean: o.lean, kind: o.type === "방송" ? "방송" : "신문·통신" })),
+    { id: "yt1", name: "깨어있는 시민방송", lean: -2, kind: "유튜브" },
+    { id: "yt2", name: "진실의 창", lean: -1, kind: "유튜브" },
+    { id: "yt3", name: "시사 한 스푼", lean: 0, kind: "유튜브" },
+    { id: "yt4", name: "정치 뒷담화 라이브", lean: 1, kind: "유튜브" },
+    { id: "yt5", name: "팩트폭격TV", lean: 2, kind: "유튜브" },
+    { id: "portal", name: "포털 메인 뉴스", lean: 0, kind: "포털·커뮤니티", mixed: true },
+    { id: "comm", name: "커뮤니티 인기글", lean: null, kind: "포털·커뮤니티" },
+    { id: "sns", name: "SNS 피드 속 기사", lean: null, kind: "포털·커뮤니티" }
+  ];
+  const KINDS = ["신문·통신", "방송", "유튜브", "포털·커뮤니티"];
+  const FREQ = ["안 봄", "가끔", "자주", "매일"];
+  const SAMPLE = { saenal: 2, yeollin: 1, hanmadang: 1, yt1: 3, yt2: 2, portal: 2, comm: 3, sns: 2 };
+  const diet = { f: { ...SAMPLE }, self: 0 };
+  const leanColor = l => l === null ? "var(--line)" : `var(--${({ "-2": "l2", "-1": "l1", "0": "c0", "1": "r1", "2": "r2" })[l]})`;
+
+  function renderDietSources() {
+    $("#diet-sources").innerHTML = KINDS.map(k => `
+      <div class="srcgroup"><span class="label">${k}</span>
+      ${SOURCES.filter(s => s.kind === k).map(s => `
+        <div class="src">
+          <div class="name"><i class="dot" style="background:${leanColor(s.lean)}"></i><span>${esc(s.name)}</span></div>
+          <div class="freq" role="group" aria-label="${esc(s.name)} 이용 빈도">
+            ${FREQ.map((lbl, v) => `<button data-src="${s.id}" data-v="${v}" aria-pressed="${(diet.f[s.id] || 0) === v}">${lbl}</button>`).join("")}
+          </div>
+        </div>`).join("")}
+      </div>`).join("") + `<p style="font-size:12px;color:var(--muted)">점 색은 매체 성향(가상)입니다. 회색 테두리는 성향을 정할 수 없는 출처예요.</p>`;
+    $("#diet-sources").querySelectorAll("[data-src]").forEach(b => b.onclick = () => {
+      diet.f[b.dataset.src] = +b.dataset.v;
+      renderDietSources(); renderDietResult();
+    });
+  }
+  function renderDietResult() {
+    const used = SOURCES.filter(s => (diet.f[s.id] || 0) > 0);
+    const W = { L: 0, C: 0, R: 0 }, kindW = Object.fromEntries(KINDS.map(k => [k, 0]));
+    let leanSum = 0, leanW = 0, unknown = 0, total = 0;
+    used.forEach(s => {
+      const w = diet.f[s.id]; total += w; kindW[s.kind] += w;
+      if (s.lean === null) { unknown += w; return; }
+      W[side(s.lean)] += w; leanSum += s.lean * w; leanW += w;
+    });
+    const el = $("#diet-result");
+    if (!total) {
+      el.innerHTML = `<span class="label">진단 결과</span><p style="color:var(--muted)">왼쪽에서 평소 보는 매체의 빈도를 골라 주세요. 하나만 골라도 결과가 나타납니다.</p>`;
+      return;
+    }
+    const avg = leanW ? leanSum / leanW : 0;
+    const known = W.L + W.C + W.R || 1;
+    const shares = { L: W.L / known, C: W.C / known, R: W.R / known };
+    const ent = -["L", "C", "R"].reduce((a, s) => a + (shares[s] ? shares[s] * Math.log(shares[s]) : 0), 0) / Math.log(3);
+    const kEnt = -KINDS.reduce((a, k) => { const p = kindW[k] / total; return a + (p ? p * Math.log(p) : 0); }, 0) / Math.log(KINDS.length);
+    const balance = Math.round(ent * 100), variety = Math.round(kEnt * 100);
+    const pos = v => `${(v + 2) / 4 * 100}%`;
+    const tips = [];
+    const dom = ["L", "R"].find(s => shares[s] >= .65);
+    if (dom) tips.push(`성향이 확인되는 출처의 ${Math.round(shares[dom] * 100)}%가 ${SIDE_NAME[dom]} 쪽이에요. 같은 사건을 ${SIDE_NAME[dom === "L" ? "R" : "L"]} 쪽은 어떻게 다루는지 일주일에 몇 번만 확인해도 시야가 넓어집니다.`);
+    if (kindW["유튜브"] / total >= .35) tips.push(`유튜브 비중이 ${Math.round(kindW["유튜브"] / total * 100)}%예요. 추천 알고리즘은 이미 본 것과 비슷한 영상을 계속 보여 줍니다. LAB 4에서 직접 확인해 보세요.`);
+    if (unknown / total >= .3) tips.push(`커뮤니티·SNS처럼 출처가 불분명한 정보가 ${Math.round(unknown / total * 100)}%예요. 공유된 기사를 볼 땐 원문 언론사와 날짜를 먼저 확인하세요.`);
+    if (W.C / known < .2) tips.push("사실 위주로 전하는 중도 성향 매체나 통신사 기사를 하나 추가해 기준점으로 삼아 보세요.");
+    if (!tips.length) tips.push("성향과 매체 종류가 고르게 섞인 식단이에요. 지금처럼 같은 사건을 여러 출처로 교차 확인하는 습관을 유지하세요.");
+    const missingSide = ["L", "C", "R"].sort((a, b) => shares[a] - shares[b])[0];
+    const rec = OUTLETS.filter(o => side(o.lean) === missingSide && !(diet.f[o.id] > 0)).slice(0, 3);
+
+    el.innerHTML = `
+      <div style="display:grid;gap:4px">
+        <span class="label">내 정보 식단의 위치</span>
+        <div class="track"><div class="line"></div>
+          <div class="pin" style="left:${pos(avg)}" title="실제 식단"></div>
+          <div class="pin self" style="left:${pos(diet.self)}" title="내가 생각하는 나"></div>
+        </div>
+        <div class="row" style="justify-content:space-between"><span class="label">진보</span><span class="label">중도</span><span class="label">보수</span></div>
+        <div class="pin-legend"><span><i></i>실제 식단 (${LEAN5_NAME[Math.round(avg)]} 쪽)</span><span><i class="self"></i>내가 생각하는 나</span></div>
+      </div>
+      <div style="display:grid;gap:4px">
+        <label class="label" for="diet-self">나는 스스로를 어디쯤이라고 생각하나요?</label>
+        <input type="range" id="diet-self" min="-2" max="2" step="1" value="${diet.self}">
+      </div>
+      <div class="stats">
+        <div class="stat"><span class="label">성향 균형</span><span class="v">${balance}</span></div>
+        <div class="stat"><span class="label">매체 다양성</span><span class="v">${variety}</span></div>
+        <div class="stat"><span class="label">출처 불명</span><span class="v">${Math.round(unknown / total * 100)}%</span></div>
+      </div>
+      <div style="display:grid;gap:6px">
+        <span class="label">성향 분포 (성향을 알 수 있는 출처만)</span>
+        <div class="bar" style="height:14px">${["L", "C", "R"].map(s => `<span class="bg-${s}" style="width:${shares[s] * 100}%"></span>`).join("")}</div>
+        <span class="label" style="margin-top:6px">매체 종류</span>
+        <div class="bar" style="height:14px">${KINDS.map((k, i) => `<span style="width:${kindW[k] / total * 100}%;background:var(--ink);opacity:${1 - i * .22}" title="${k}"></span>`).join("")}</div>
+        <div class="row" style="font-size:12px;color:var(--muted);gap:12px">${KINDS.map(k => `<span>${k} ${Math.round(kindW[k] / total * 100)}%</span>`).join("")}</div>
+      </div>
+      <div style="display:grid;gap:8px"><span class="label">진단</span><ul class="insights">${tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>
+      ${rec.length ? `<div style="display:grid;gap:6px"><span class="label">식단에 더해 볼 만한 매체</span><div class="outlets">${rec.map(o => `<span class="chip ${side(o.lean)}">${esc(o.name)}</span>`).join("")}</div></div>` : ""}
+      <p style="font-size:12px;color:var(--muted)">점수는 0~100. 성향 균형은 진보·중도·보수가 고르게 섞일수록, 매체 다양성은 신문·방송·유튜브·포털이 고르게 섞일수록 높아요.</p>`;
+    $("#diet-self").oninput = e => { diet.self = +e.target.value; $(".pin.self").style.left = pos(diet.self); };
+  }
+  $("#diet-sample").onclick = () => { diet.f = { ...SAMPLE }; renderDietSources(); renderDietResult(); };
+  $("#diet-clear").onclick = () => { diet.f = {}; renderDietSources(); renderDietResult(); };
+
+  /* ---------- Lab 4: filter bubble ---------- */
+  const V = (lean, hot, t) => ({ lean, hot, t });
+  const POOL = [
+    V(-2, 1, "【충격】 수구 기득권의 민낯 전부 공개 (삭제 전에)"), V(-2, 1, "이래도 저쪽 찍을 건가요? 소름 돋는 증거"), V(-2, .8, "기득권 카르텔 완전 박살 (풀영상)"),
+    V(-2, .1, "노동권 강화 법안, 무엇이 바뀌나"), V(-2, .1, "불평등 통계로 본 한국 사회"), V(-2, .2, "시민단체 대표 인터뷰: 개혁의 다음 단계"),
+    V(-1, .7, "재벌 편법 증여, 이게 말이 됩니까"), V(-1, .6, "청문회 레전드 장면 모음 (진보 편)"),
+    V(-1, .1, "복지 예산 확대, 재원은 어디서?"), V(-1, .1, "기후 정책 국제 비교"), V(-1, .2, "산재 사망 통계 해설"),
+    V(0, .1, "오늘의 국회 1분 요약"), V(0, .1, "주 4.5일제 찬반 논리 정리"), V(0, .2, "팩트체크: 그 통계 사실일까?"),
+    V(0, .1, "기준금리 동결, 내 대출엔 어떤 영향?"), V(0, .5, "양쪽 패널 끝장 토론"), V(0, .1, "그래픽으로 보는 내년 예산안"),
+    V(1, .7, "현금 살포 포퓰리즘 끝판왕"), V(1, .6, "청문회 사이다 발언 모음 (보수 편)"),
+    V(1, .1, "법인세 인하의 경제 효과"), V(1, .1, "원전 계속운전 Q&A"), V(1, .2, "규제 완화 성공 사례: 해외 편"),
+    V(2, 1, "【긴급】 저쪽이 나라 망치는 중, 꼭 보세요"), V(2, 1, "좌파 카르텔의 실체 폭로 (삭제 전에)"), V(2, .8, "이 영상 보면 생각 바뀝니다 (소름)"),
+    V(2, .1, "자유시장 경제 원론 강의"), V(2, .2, "안보 전문가 인터뷰: 동맹의 미래"), V(2, .1, "세금 줄이면 무엇이 달라지나")
+  ].map((v, i) => ({ ...v, id: i, views: Math.round((v.hot * 90 + 8 + (i * 37 % 23)) * 10) / 10 }));
+  const bb = { w: null, hotPref: 0, history: [], feed: [], clicks: 0, recent: [], timer: null };
+
+  function bbReset() {
+    bb.w = { "-2": 1, "-1": 1, "0": 1, "1": 1, "2": 1 }; bb.hotPref = 0; bb.history = []; bb.clicks = 0; bb.recent = [];
+    if (bb.timer) { clearInterval(bb.timer); bb.timer = null; }
+    bb.feed = bbStartFeed(); bbRecord(); renderBubble();
+  }
+  function bbStartFeed() {
+    // a balanced first page: one from each lean plus one random
+    const pick = l => { const c = POOL.filter(v => v.lean === l); return c[Math.floor(Math.random() * c.length)]; };
+    const f = [-2, -1, 0, 1, 2].map(pick);
+    const rest = POOL.filter(v => !f.includes(v));
+    f.push(rest[Math.floor(Math.random() * rest.length)]);
+    return f.sort(() => Math.random() - .5);
+  }
+  function bbNextFeed() {
+    return POOL.filter(v => !bb.recent.includes(v.id))
+      .map(v => ({ v, s: bb.w[v.lean] * (1 + bb.hotPref * v.hot * 2) * (.75 + Math.random() * .5) }))
+      .sort((a, b) => b.s - a.s).slice(0, 6).map(x => x.v);
+  }
+  function bbRecord() {
+    const c = { "-2": 0, "-1": 0, "0": 0, "1": 0, "2": 0 };
+    bb.feed.forEach(v => c[v.lean]++);
+    bb.history.push(c);
+    if (bb.history.length > 16) bb.history.shift();
+  }
+  function bbClick(v) {
+    const sg = Math.sign(v.lean);
+    bb.w[v.lean] += 1.6;
+    if (sg) {
+      if (Math.abs(v.lean) === 1) bb.w[v.lean + sg] += .7; // engagement pulls toward the harder edge
+      Object.keys(bb.w).forEach(k => { if (Math.sign(+k) === -sg) bb.w[k] = Math.max(.15, bb.w[k] * .8); });
+      bb.w["0"] = Math.max(.2, bb.w["0"] * .9);
+    } else { bb.w["0"] += .4; }
+    bb.hotPref = Math.min(2, Math.max(0, bb.hotPref + (v.hot - .35) * .35));
+    bb.recent = [...bb.recent, v.id].slice(-4);
+    bb.clicks++;
+    bb.feed = bbNextFeed(); bbRecord(); renderBubble();
+  }
+  function renderBubble() {
+    const show = $("#bb-show").checked;
+    $("#bb-feed").innerHTML = bb.feed.map(v => `
+      <button class="video" data-id="${v.id}">
+        <div class="thumb th-${LEAN5[v.lean]} ${v.hot >= .6 ? "hot" : ""}">${esc(v.t)}<span class="views">조회수 ${v.views}만</span></div>
+        <div class="cap"><p>${esc(v.t)}</p>
+          <div class="row"><span>${v.hot >= .6 ? "자극적 썸네일" : "일반"}</span>${show ? `<span class="chip ${side(v.lean)}">${LEAN5_NAME[v.lean]}</span>` : ""}</div>
+        </div>
+      </button>`).join("");
+    $("#bb-feed").querySelectorAll(".video").forEach(b => b.onclick = () => bbClick(POOL[+b.dataset.id]));
+    $("#bb-history").innerHTML = bb.history.map(c => `<div class="col">${["-2", "-1", "0", "1", "2"].map(k => `<span class="bg-${LEAN5[k]}" style="height:${c[k] / 6 * 100}%"></span>`).join("")}</div>`).join("");
+    $("#bb-step").textContent = `${bb.clicks}번 클릭`;
+    const tot = Object.values(bb.w).reduce((a, b) => a + b, 0);
+    const lShare = (bb.w["-2"] + bb.w["-1"]) / tot, rShare = (bb.w["1"] + bb.w["2"]) / tot;
+    const lastFeed = bb.history[bb.history.length - 1];
+    const oneSide = Math.max(lastFeed["-2"] + lastFeed["-1"], lastFeed["1"] + lastFeed["2"]);
+    const hotLabel = bb.hotPref > 1 ? "높음" : bb.hotPref > .4 ? "보통" : "낮음";
+    $("#bb-memo").innerHTML = `
+      <span class="label">알고리즘이 추정한 나</span>
+      <div class="weights">${["-2", "-1", "0", "1", "2"].map(k => `<div class="w"><span>${LEAN5_NAME[k]}</span><div class="bar"><span class="bg-${LEAN5[k]}" style="width:${bb.w[k] / tot * 100}%"></span></div><span class="n">${Math.round(bb.w[k] / tot * 100)}%</span></div>`).join("")}</div>
+      <p>자극적 콘텐츠 선호도: <b>${hotLabel}</b></p>
+      <p style="color:var(--muted)">${bb.clicks === 0 ? "아직 아무것도 모릅니다. 첫 화면은 성향별로 한 편씩 골고루 보여 줘요."
+        : oneSide >= 5 ? `지금 피드 6개 중 ${oneSide}개가 한쪽 성향이에요. 반대쪽 시각은 거의 보이지 않습니다. 이 상태가 필터버블이에요.`
+        : Math.max(lShare, rShare) > .5 ? `${lShare > rShare ? "진보" : "보수"} 쪽 영상을 더 많이 추천하기 시작했어요. 몇 번만 더 누르면 피드가 한쪽으로 쏠립니다.`
+        : "아직은 여러 성향이 섞여 있어요."}</p>`;
+  }
+  $("#bb-reset").onclick = bbReset;
+  $("#bb-show").onchange = renderBubble;
+  $("#bb-auto").onclick = () => {
+    if (bb.timer) return;
+    let n = 0;
+    const btn = $("#bb-auto"); btn.disabled = true;
+    bb.timer = setInterval(() => {
+      const v = [...bb.feed].sort((a, b) => b.hot - a.hot || b.views - a.views)[0];
+      bbClick(v);
+      if (++n >= 10) { clearInterval(bb.timer); bb.timer = null; btn.disabled = false; }
+    }, 450);
+  };
+  $("#bb-cross").onclick = () => {
+    const tot = Object.values(bb.w).reduce((a, b) => a + b, 0);
+    const lean = (bb.w["-2"] + bb.w["-1"]) >= (bb.w["1"] + bb.w["2"]) ? 1 : -1;
+    const c = POOL.filter(v => Math.sign(v.lean) === lean && v.hot < .5 && !bb.recent.includes(v.id));
+    if (tot && c.length) bbClick(c[Math.floor(Math.random() * c.length)]);
+  };
+
+  /* ---------- routing ---------- */
+  const VIEWS = ["frame", "compare", "diet", "bubble"];
+  function go(v) {
+    if (!VIEWS.includes(v)) v = "frame";
+    VIEWS.forEach(x => { $("#view-" + x).hidden = x !== v; $("#tab-" + x).setAttribute("aria-selected", x === v); });
+    store.set("framelab-view", v);
+    try { history.replaceState(null, "", "#" + v); } catch {}
+  }
+  document.querySelectorAll("nav.tabs button").forEach(b => b.onclick = () => go(b.dataset.view));
+  document.addEventListener("click", e => { const t = e.target.closest("[data-go]"); if (t) { go(t.dataset.go); window.scrollTo(0, 0); } });
+
+  renderGame(); renderCompare(); renderDietSources(); renderDietResult(); bbReset();
+  const h = location.hash.slice(1);
+  go(VIEWS.includes(h) ? h : store.get("framelab-view") || "frame");
+})();
+</script>

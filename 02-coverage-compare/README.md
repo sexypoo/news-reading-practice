@@ -109,7 +109,7 @@ npm run collect
 
 - RSS를 새로 받아 `data/articles.json`에 **쌓고**(이미 본 기사는 처음 본 시각 유지), 최근 72시간 기사로 `data/events.json`을 다시 만든다.
 - 새 기사가 하나도 없으면 파일을 건드리지 않고, 모든 피드가 실패하면 종료 코드 1로 끝난다.
-- 자주 돌릴수록 피드가 짧은 매체의 공백이 줄어 "보도 안 함" 판정이 정확해진다. `.github/workflows/collect.yml`은 합친 저장소의 루트 `.github/workflows/`로 옮겨 쓰는 워크플로로, 하루 두 번(07:10, 19:10 KST) 수집하고 데이터가 바뀌었을 때만 커밋한다(`working-directory: 02-coverage-compare`).
+- 자주 돌릴수록 피드가 짧은 매체의 공백이 줄어 "보도 안 함" 판정이 정확해진다. 저장소 루트의 `.github/workflows/collect.yml`이 하루 두 번(07:10, 19:10 KST) 수집하고 데이터가 바뀌었을 때만 커밋한다(`working-directory: 02-coverage-compare`).
 - 옵션: `--offline`(다시 받지 않고 묶음만 다시), `--threshold=0.15`(유사도 임계값), `--hours=72`(보관 기간), `--bigkinds`(빅카인즈 이슈 묶음 사용).
 
 ### 빅카인즈 키를 받았다면
@@ -132,7 +132,7 @@ npm run collect    # 데이터 다시 수집
 npm run og         # 공유 이미지 public/og.png 다시 만들기 (macOS의 Google Chrome 헤드리스 사용)
 ```
 
-Node 20.19 이상이 필요하다. 로컬 `npm run dev`에는 서버 함수가 없어서 "서버에서 최신 묶음 받기" 버튼은 안내 문구를 보여 주고 스냅샷을 그대로 쓴다. 서버 함수까지 로컬에서 돌리려면 `npx vercel dev`.
+Node 22가 필요하다. 로컬 `npm run dev`에는 서버 함수가 없어서 "서버에서 최신 묶음 받기" 버튼은 안내 문구를 보여 주고 스냅샷을 그대로 쓴다. 서버 함수까지 로컬에서 돌리려면 `npx vercel dev`.
 
 ## 배포 (Vercel)
 
@@ -142,7 +142,7 @@ Node 20.19 이상이 필요하다. 로컬 `npm run dev`에는 서버 함수가 �
 4. `vercel.json`의 `ignoreCommand`는 이 폴더가 바뀌지 않은 커밋에서는 다시 배포하지 않게 한다.
 5. 배포 주소가 정해지면 `index.html`의 `og:image`를 절대 주소로, `src/series.ts`의 앱 주소를 채운다.
 
-2026-12-06에 `npx vercel build`로 로컬 빌드를 확인했다. 빌드는 성공했고, 컴파일된 함수(`api/events.js`)를 직접 불러 200 응답(실제 RSS 수집)과 피드가 모두 실패할 때의 502 응답을 확인했다. 실제 배포는 하지 않았다. `engines`가 `>=20.19`라서 Vercel은 최신 Node 메이저 버전으로 빌드한다고 경고한다.
+2026-12-06에 `npx vercel build`로 로컬 빌드를 확인했다. 빌드는 성공했고, 컴파일된 함수(`api/events.js`)를 직접 불러 200 응답(실제 RSS 수집)과 피드가 모두 실패할 때의 502 응답을 확인했다. 실제 배포는 하지 않았다. 이후 `engines`를 `22.x`로 고정해 Vercel이 Node 22로 빌드하게 했다.
 
 정적 페이지만 필요하면(실시간 수집 없이) GitHub Pages에 `dist/`를 올려도 된다.
 

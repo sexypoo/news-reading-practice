@@ -1,0 +1,11 @@
+# 앱별 무시 목록은 각 폴더의 .gitignore에 있다.
+node_modules
+.DS_Store
+.env
+.env.*
+!.env.example
+.vercel
+
+# 로컬 도구와 백업
+.claude/
+.git-backups/

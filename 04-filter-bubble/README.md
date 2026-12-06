@@ -127,7 +127,7 @@ src/model/
 
 ## 7. 실행
 
-Node.js 20.19 이상(`package.json`의 `engines`).
+Node.js 22(`package.json`의 `engines`).
 
 ```bash
 npm install

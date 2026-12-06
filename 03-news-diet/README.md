@@ -122,7 +122,7 @@ npm run build    # dist/ 에 정적 파일 생성
 npm run og       # public/og.png(공유 미리보기 1200×630)를 다시 찍기
 ```
 
-Node.js 20.19 이상이 필요합니다(`package.json`의 `engines`).
+Node.js 22가 필요합니다(`package.json`의 `engines`).
 
 ### 공유 미리보기 이미지
 

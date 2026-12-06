@@ -109,7 +109,7 @@ npm run dev          # http://localhost:5173
 
 정적 사이트라 서버가 필요 없습니다.
 
-- **Vercel**: 앱마다 Vercel 프로젝트를 하나씩 두고 Root Directory를 이 폴더로 지정합니다. Vite가 자동 인식됩니다(Build `npm run build`, Output `dist`). `vercel.json`의 `ignoreCommand`가 이 폴더에 바뀐 것이 없는 커밋에서는 빌드를 건너뜁니다. Node 20.19 이상이 필요합니다(`package.json`의 `engines`).
+- **Vercel**: 앱마다 Vercel 프로젝트를 하나씩 두고 Root Directory를 이 폴더로 지정합니다. Vite가 자동 인식됩니다(Build `npm run build`, Output `dist`). `vercel.json`의 `ignoreCommand`가 이 폴더에 바뀐 것이 없는 커밋에서는 빌드를 건너뜁니다. Node 22가 필요합니다(`package.json`의 `engines`).
 - **공유 미리보기**: `index.html`에 og, twitter 메타 태그가 있고 이미지는 `public/og.png`입니다. 이미지는 `scripts/make-og.mjs`가 Pretendard OTF와 resvg로 그립니다(흰 바탕, 큰 제목, 형광펜 하나). 지금은 `og:image`가 `/og.png` 상대 주소라 일부 서비스에서 미리보기가 안 뜰 수 있습니다. **배포 주소가 정해지면** `og:image`, `twitter:image`를 `https://배포주소/og.png` 절대 주소로 바꾸고 `<meta property="og:url">`을 추가합니다.
 - **GitHub Pages**: 저장소 이름 경로로 배포하려면 `vite.config.ts`에 `base: "/저장소이름/"`을 넣고 `dist/`를 Pages에 올립니다.
 
