@@ -16,7 +16,6 @@ const pct = (x: number) => `${Math.round(x * 100)}%`;
  */
 export const THRESHOLDS = {
   dominantSide: 0.65,
-  lowCenter: 0.2,
   lowCoverage: 0.5,
   youtube: 0.35,
   unclear: 0.3,
@@ -26,7 +25,12 @@ export const THRESHOLDS = {
   gap: 0.5,
 } as const;
 
-export function diagnose(r: DietResult): Tip[] {
+/**
+ * centerNames: 지금 데이터에서 중도로 분류된 언론사 이름. 근거 있는 매체 중 중도는 방송 몇 곳뿐이라
+ * '중도 비중이 낮다'는 거의 모든 사람에게 해당한다. 그래서 중도가 아예 없고, 한쪽 쏠림 진단도
+ * 나오지 않았을 때만 중도 매체를 권한다.
+ */
+export function diagnose(r: DietResult, centerNames: string[] = []): Tip[] {
   const tips: Tip[] = [];
   if (!r.total) return tips;
   const T = THRESHOLDS;
@@ -55,11 +59,12 @@ export function diagnose(r: DietResult): Tip[] {
         text: `성향을 알 수 있는 출처의 ${pct(r.sideShare[dom])}가 ${SIDE_NAME[dom]} 쪽이에요. 같은 사건을 ${SIDE_NAME[other]} 쪽 매체는 어떻게 다루는지 일주일에 몇 번만 비교해 봐도 시야가 넓어집니다.`,
       });
     }
-    if (r.sideShare.C < T.lowCenter) {
+    if (!dom && r.sideShare.C === 0) {
+      const names = centerNames.length ? ` 지금 기준에서 중도로 분류된 곳은 ${centerNames.join(", ")}처럼 시청자 성향이 고르게 섞인 방송뿐이에요.` : "";
       tips.push({
-        id: "low-center",
-        rule: `중도 비중 < ${pct(T.lowCenter)}`,
-        text: "중도로 분류된 매체 비중이 낮아요. 사실 위주로 전하는 통신사나 중도 매체 기사를 하나 정해 두고 기준점으로 삼아 보세요.",
+        id: "no-center",
+        rule: "중도 언론사가 하나도 없고, 진보나 보수 쏠림 진단에도 해당하지 않음",
+        text: `식단에 중도로 분류된 언론사가 없어요.${names} 같은 사건을 이런 채널에서도 한 번 확인해 보면 양쪽 보도의 차이가 더 잘 보여요.`,
       });
     }
   }
@@ -117,7 +122,7 @@ export const RULES: string[] = [
   `성향 근거가 있는 언론사가 없으면 성향 위치를 계산하지 않음`,
   `성향을 판단할 수 있는 비중 < ${pct(THRESHOLDS.lowCoverage)}이면 '참고만' 안내`,
   `진보 또는 보수 비중 ≥ ${pct(THRESHOLDS.dominantSide)}이면 반대쪽 비교 권유 (양쪽 같은 기준)`,
-  `중도 비중 < ${pct(THRESHOLDS.lowCenter)}이면 기준점 매체 권유`,
+  `중도 언론사가 하나도 없고 쏠림 진단에도 해당하지 않으면 중도 매체 권유 (근거 있는 매체 중 중도가 방송 몇 곳뿐이라 '비중이 낮다'로는 묻지 않음)`,
   `유튜브 비중 ≥ ${pct(THRESHOLDS.youtube)}이면 추천 알고리즘 안내`,
   `커뮤니티, SNS, 메신저 비중 ≥ ${pct(THRESHOLDS.unclear)}이면 원문 확인 안내`,
   `포털 비중 ≥ ${pct(THRESHOLDS.portal)}이면 언론사 이름 확인 안내`,

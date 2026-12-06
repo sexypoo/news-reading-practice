@@ -8,12 +8,16 @@ import type { Answers, Freq, Lean, SelfLean } from "./types";
 const LEANS = new Set([-1, 0, 1]);
 const SELF_LEANS = new Set([-2, -1, 0, 1, 2]);
 
-export function encodeAnswers(a: Answers): string {
+/**
+ * includeSelf가 false면 자기 정치 성향(스스로 생각하는 위치 p=, 직접 매긴 성향 s=)을 빼고
+ * 고른 매체와 빈도(d=)만 담는다. 공유 링크의 기본값은 false다.
+ */
+export function encodeAnswers(a: Answers, { includeSelf = true }: { includeSelf?: boolean } = {}): string {
   const d = Object.entries(a.freq).filter(([, f]) => f > 0).map(([id, f]) => `${id}.${f}`).join("~");
   const s = Object.entries(a.selfRated).map(([id, l]) => `${id}.${l}`).join("~");
   const params = new URLSearchParams({ v: "2", d });
-  if (s) params.set("s", s);
-  if (a.selfPosition !== null) params.set("p", String(a.selfPosition));
+  if (includeSelf && s) params.set("s", s);
+  if (includeSelf && a.selfPosition !== null) params.set("p", String(a.selfPosition));
   return params.toString();
 }
 

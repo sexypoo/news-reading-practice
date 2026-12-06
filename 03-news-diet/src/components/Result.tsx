@@ -1,15 +1,17 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { LEAN_IS_DRAFT, OUTLETS, OUTLET_BY_ID, SOURCES } from "../lib/data";
 import { diagnose, recommend } from "../lib/diagnose";
 import { FREQ_LABEL, FREQ_WEIGHT, SELF_NAME, SIDE_NAME, SIDES, computeDiet, leanLabel, selfToScale, type DietResult } from "../lib/score";
 import { GROUPS, type Answers, type DietSource, type Lean, type SelfLean } from "../lib/types";
 import { Method } from "./Method";
 import { ShareBar } from "./ShareBar";
-import { GROUP_SHADE, fmt, signed } from "../lib/format";
-import { DraftBadge, LeanChip, pct, sideText } from "./ui";
+import { GROUP_SHADE, fmt, pct, roundShares, signed } from "../lib/format";
+import { sideText } from "../lib/lean";
+import { DraftBadge, LeanChip } from "./ui";
 
 const OUTLET_COUNT = OUTLETS.length;
 const RATED_WITH_LEAN = OUTLETS.filter((o) => o.lean !== null).length;
+const CENTER_NAMES = OUTLETS.filter((o) => o.lean === 0).map((o) => o.name);
 
 /** 식단 척도 −1(진보)~+1(보수)를 축 위 위치(%)로. */
 const pos = (v: number) => `${((v + 1) / 2) * 100}%`;
@@ -31,8 +33,11 @@ interface Props {
 
 export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
   const shared = mode !== "mine";
-  const r = computeDiet(SOURCES, answers);
-  const tips = diagnose(r);
+  // 공유 이미지가 r이 바뀔 때만 다시 그려지도록 응답이 같으면 같은 결과 객체를 쓴다.
+  const r = useMemo(() => computeDiet(SOURCES, answers), [answers]);
+  const tips = diagnose(r, CENTER_NAMES);
+  // 방송사 성향은 논조가 아니라 시청자 구성 기준이라, 식단에 들어간 방송사를 제목 아래에서 밝힌다.
+  const ratedTv = SOURCES.filter((s) => s.group === "방송" && s.origin === "rated" && (answers.freq[s.id] ?? 0) > 0).map((s) => s.name);
   const rec = recommend(SOURCES, answers, r);
   const used = SOURCES.filter((s) => (answers.freq[s.id] ?? 0) > 0);
   const headRef = useRef<HTMLHeadingElement>(null);
@@ -60,6 +65,11 @@ export function Result({ answers, mode, onEdit, onRestart, onAbout }: Props) {
                 </>
               )}
             </h1>
+            {ratedTv.length > 0 && (
+              <p className="small">
+                {ratedTv.join(", ")}의 성향은 보도 논조가 아니라 그 채널을 즐겨 보는 시청자 구성(한국갤럽 2025년 4분기)을 기준으로 분류했어요.
+              </p>
+            )}
             <p className="lead">
               언론사 성향은 방송은 한국갤럽 2025년 4분기(시청자 성향 구성), 신문은 빅카인즈 2021–22년 전문가 설문 분류에서 가져왔어요{LEAN_IS_DRAFT && <> (초안)</>}. 방향(진보, 중도, 보수)만 쓰고, 근거가 있는 곳은 {OUTLET_COUNT}곳 중 {RATED_WITH_LEAN}곳이에요.{" "}
               <button className="linkish" style={{ fontSize: "inherit" }} onClick={onAbout}>
@@ -289,14 +299,17 @@ function Axis({ r, self }: { r: DietResult; self: SelfLean | null }) {
 }
 
 function Distribution({ r }: { r: DietResult }) {
-  const t = r.total || 1;
   const other = r.total - r.ratedWeight;
   const parts = [
     ...SIDES.map((s) => ({ key: s, label: `${SIDE_NAME[s]} 언론사`, w: r.sideShare[s] * r.ratedWeight })),
     { key: "N", label: "성향 계산 제외", w: other },
   ];
-  const sideSummary = parts.map((p) => `${p.label} ${pct(p.w / t)}`).join(", ");
-  const groupSummary = GROUPS.map((g) => `${g} ${pct(r.groupWeight[g] / t)}`).join(", ");
+  // 비율은 항목마다 따로 반올림하지 않고 합이 100이 되게 나눈다(최대 잉여 방식).
+  const partPct = roundShares(parts.map((p) => p.w));
+  const groupPct = roundShares(GROUPS.map((g) => r.groupWeight[g]));
+  const knownPct = roundShares(SIDES.map((s) => r.sideShare[s]));
+  const sideSummary = parts.map((p, i) => `${p.label} ${partPct[i]}%`).join(", ");
+  const groupSummary = GROUPS.map((g, i) => `${g} ${groupPct[i]}%`).join(", ");
   return (
     <>
       <div className="block" style={{ gap: 14 }}>
@@ -305,16 +318,16 @@ function Distribution({ r }: { r: DietResult }) {
           {parts.map((p) => p.w > 0 && <span key={p.key} className={`sw-${p.key}`} style={{ flex: p.w }} />)}
         </div>
         <ul className="bar-legend" style={{ marginTop: 0 }}>
-          {parts.map((p) => (
+          {parts.map((p, i) => (
             <li key={p.key}>
               <i className={`sw-${p.key}`} aria-hidden="true" />
-              {p.label} {pct(p.w / t)}
+              {p.label} {partPct[i]}%
             </li>
           ))}
         </ul>
         {r.ratedWeight > 0 && (
           <p className="small quiet">
-            성향을 알 수 있는 부분만 놓고 보면 진보 {pct(r.sideShare.L)}, 중도 {pct(r.sideShare.C)}, 보수 {pct(r.sideShare.R)}예요.
+            성향을 알 수 있는 부분만 놓고 보면 진보 {knownPct[0]}%, 중도 {knownPct[1]}%, 보수 {knownPct[2]}%예요.
           </p>
         )}
       </div>
@@ -327,7 +340,7 @@ function Distribution({ r }: { r: DietResult }) {
           {GROUPS.map((g, i) => (
             <li key={g}>
               <i style={{ background: "var(--ink)", opacity: GROUP_SHADE[i] }} aria-hidden="true" />
-              {g} {pct(r.groupWeight[g] / t)}
+              {g} {groupPct[i]}%
             </li>
           ))}
         </ul>

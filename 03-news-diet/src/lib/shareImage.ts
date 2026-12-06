@@ -1,10 +1,11 @@
-import { GROUP_SHADE, signed } from "./format";
+import { GROUP_SHADE, roundShares, signed } from "./format";
 import { SELF_NAME, SIDE_NAME, SIDES, leanLabel, selfToScale, type DietResult } from "./score";
 import { GROUPS, type SelfLean } from "./types";
 
 /**
  * 공유용 이미지(1080×1350). 디자인 기준 v2를 따른다: 흰 바탕, Pretendard, 넓은 여백, 가는 큰 숫자,
  * 그라데이션 없는 막대. 매체 이름은 넣지 않고 집계 숫자만 그린다.
+ * self가 null이면(답하지 않았거나 공유에서 뺐으면) 스스로 생각하는 위치를 그리지 않는다.
  * 받는 사람의 테마와 무관하게 늘 밝은 색으로 그린다(토큰의 라이트 값).
  */
 const C = {
@@ -41,11 +42,15 @@ export async function drawShareImage(r: DietResult, self: SelfLean | null, draft
     draft ? "언론사 성향 값은 연구와 조사에 기반한 초안이에요(분류 기준 검토 중)." : "언론사 성향은 방송 한국갤럽 2025년 4분기, 신문 빅카인즈 2021–22, 방향만 표시해요.",
     "응답은 브라우저 안에서만 계산했고 어디에도 보내지 않았어요.",
   ];
-  const legend = (parts: { w: number; label: string }[]) => parts.filter((p) => p.w > 0).map((p) => `${p.label} ${Math.round((p.w / t) * 100)}%`);
+  // 비율은 합이 100이 되게 반올림한다(최대 잉여 방식).
+  const legend = (parts: { w: number; label: string }[]) => {
+    const shares = roundShares(parts.map((p) => p.w));
+    return parts.flatMap((p, i) => (p.w > 0 ? [`${p.label} ${shares[i]}%`] : []));
+  };
   await loadGlyphs([
     "뉴스 읽기 연습", "뉴스 식단", "내 식단은", "쪽", head ?? "성향을 말할 수 없는 식단", "실제 식단", "내가 생각하는 나", "진보 −1", "중도 0", "보수 +1",
     "0123456789+−.%–", ...stats.map((s) => s[0]), "성향, 전체 식단 기준", "매체 종류", ...legend(sideParts), ...legend(groupParts), ...foot, site,
-    self === null ? "답하지 않음" : SELF_NAME[self],
+    self === null ? "" : SELF_NAME[self],
   ]);
 
   const cv = document.createElement("canvas");
@@ -89,13 +94,15 @@ export async function drawShareImage(r: DietResult, self: SelfLean | null, draft
   ctx.letterSpacing = "-5px";
   ctx.fillStyle = C.ink;
   ctx.fillText(r.avgLean === null ? "–" : signed(r.avgLean), P, ny);
-  ctx.fillStyle = C.ink3;
-  ctx.fillText(self === null ? "–" : signed(selfToScale(self)), P + IW / 2, ny);
+  if (self !== null) {
+    ctx.fillStyle = C.ink3;
+    ctx.fillText(signed(selfToScale(self)), P + IW / 2, ny);
+  }
   ctx.letterSpacing = "0px";
   ctx.font = font(600, 26);
   ctx.fillStyle = C.ink;
   ctx.fillText(`실제 식단 ${head ?? ""}`.trim(), P, ny + 50);
-  ctx.fillText(`내가 생각하는 나 ${self === null ? "답하지 않음" : SELF_NAME[self]}`, P + IW / 2, ny + 50);
+  if (self !== null) ctx.fillText(`내가 생각하는 나 ${SELF_NAME[self]}`, P + IW / 2, ny + 50);
 
   // 축: 옅은 선, 눈금, 실제(검정 원)와 자기 인식(빈 원)
   const ay = ny + 130;

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { computeDiet, effectiveCount, leanLabel, normalizedEntropy, roundLean } from "./score";
 import { diagnose, recommend } from "./diagnose";
 import { decodeAnswers, encodeAnswers } from "./share";
+import { roundShares } from "./format";
 import type { Answers, DietSource } from "./types";
 
 // 테스트용 가상 출처. 실제 매체 데이터와 무관하다.
@@ -110,7 +111,8 @@ describe("computeDiet", () => {
   it("직접 매긴 성향은 근거 기반 평균과 섞지 않고 따로 계산한다", () => {
     const r = computeDiet(S, A({ c0: 1, yt: 3 }, { selfRated: { yt: 1 } }));
     expect(r.avgLean).toBe(0);
-    expect(r.avgLeanWithSelf).toBeCloseTo((0 * 1 + 1 * 7) / 8);
+    // 근거 있는 통신사(0, 가중치 1) + 내 느낌 보수(+1, 가중치 7) → 7 / 8
+    expect(r.avgLeanWithSelf).toBeCloseTo(7 / 8);
   });
 
   it("근거 기반 출처에 직접 매긴 값은 무시한다", () => {
@@ -137,6 +139,15 @@ describe("diagnose", () => {
   it("성향 근거가 없으면 no-rated", () => {
     expect(diagnose(computeDiet(S, A({ comm: 3 }))).map((t) => t.id)).toEqual(expect.arrayContaining(["no-rated", "unclear"]));
   });
+  it("중도가 없고 쏠림도 없을 때만 중도 매체를 권한다", () => {
+    const even = computeDiet(S, A({ l2: 2, r2: 2 }));
+    expect(diagnose(even, ["가상 통신사"]).map((t) => t.id)).toContain("no-center");
+    expect(diagnose(even, ["가상 통신사"]).find((t) => t.id === "no-center")?.text).toContain("가상 통신사");
+    // 한쪽 쏠림이면 쏠림 진단만 나오고 중도 권유는 겹쳐 나오지 않는다
+    expect(diagnose(computeDiet(S, A({ l2: 3 }))).map((t) => t.id)).not.toContain("no-center");
+    // 중도가 조금이라도 있으면 나오지 않는다
+    expect(diagnose(computeDiet(S, A({ l2: 3, r2: 3, c0: 1 }))).map((t) => t.id)).not.toContain("no-center");
+  });
   it("고른 식단이면 balanced 하나", () => {
     const r = computeDiet(S, A({ l1: 2, c0: 2, r1: 2, r2web: 1, portal: 1, yt: 1 }));
     expect(diagnose(r).map((t) => t.id)).toEqual(["balanced"]);
@@ -157,11 +168,38 @@ describe("recommend", () => {
   });
 });
 
+describe("roundShares: 합이 정확히 100", () => {
+  it.each([
+    [[1, 1, 1]],
+    [[2, 1, 1, 1, 1, 1]],
+    [[7, 3, 1, 0]],
+    [[0.333, 0.333, 0.334]],
+    [[13, 7, 3, 3, 1, 0]],
+  ])("%j", (values) => {
+    const out = roundShares(values);
+    expect(out.reduce((a, b) => a + b, 0)).toBe(100);
+    out.forEach((v, i) => expect(Math.abs(v - (values[i] / values.reduce((a, b) => a + b, 0)) * 100)).toBeLessThan(1));
+  });
+  it("소수 부분이 큰 항목부터 1씩 더하고, 같으면 앞 항목부터", () => {
+    expect(roundShares([1, 1, 1])).toEqual([34, 33, 33]);
+    expect(roundShares([7, 3, 1])).toEqual([64, 27, 9]);
+  });
+  it("값이 모두 0이면 모두 0", () => {
+    expect(roundShares([0, 0])).toEqual([0, 0]);
+  });
+});
+
 describe("share", () => {
   const ids = new Set(S.map((s) => s.id));
   it("인코딩한 응답을 그대로 되살린다", () => {
     const a = A({ l2: 3, yt: 1 }, { selfRated: { yt: -1 }, selfPosition: -2 });
     expect(decodeAnswers("#" + encodeAnswers(a), ids)).toEqual(a);
+  });
+  it("includeSelf: false면 자기 위치와 내 느낌을 링크에 담지 않는다", () => {
+    const a = A({ l2: 3, yt: 1 }, { selfRated: { yt: -1 }, selfPosition: -2 });
+    const hash = encodeAnswers(a, { includeSelf: false });
+    expect(hash).not.toMatch(/[?&]?(p|s)=/);
+    expect(decodeAnswers("#" + hash, ids)).toEqual(A({ l2: 3, yt: 1 }));
   });
   it("모르는 id와 범위 밖 값은 버린다", () => {
     expect(decodeAnswers("#v=2&d=l2.3~hack.3~r2.9&s=yt.2&p=5", ids)).toEqual(A({ l2: 3 }));

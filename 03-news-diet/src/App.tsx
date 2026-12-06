@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { About } from "./components/About";
 import { Result } from "./components/Result";
-import { FreqHints, STEPS, Survey } from "./components/Survey";
+import { FreqHints, Survey } from "./components/Survey";
 import { KNOWN_IDS } from "./lib/data";
+import { CURRENT_APP, SERIES, SERIES_NAME } from "./lib/series";
+import { STEPS } from "./lib/steps";
 import { decodeAnswers, encodeAnswers } from "./lib/share";
 import { clearAnswers, loadAnswers, saveAnswers } from "./lib/storage";
 import { EMPTY_ANSWERS, type Answers } from "./lib/types";
@@ -11,9 +13,9 @@ type View = { name: "intro" } | { name: "survey"; step: number } | { name: "resu
 type Mode = "mine" | "shared" | "sample";
 type Theme = "system" | "light" | "dark";
 
-/** 가상의 예시 응답. 실제 사람의 응답이 아니다. */
+/** 가상의 예시 응답. 실제 사람의 응답이 아니다. 공정성 규칙에 따라 진보, 보수 언론사를 같은 수, 같은 빈도로 넣었다. */
 const SAMPLE: Answers = {
-  freq: { naver: 3, "yt-politics": 2, "yt-shorts": 3, community: 2, sns: 2, messenger: 1, hani: 1, jtbc: 1, chosun: 1 },
+  freq: { naver: 3, "yt-politics": 2, "yt-shorts": 3, community: 2, sns: 2, messenger: 1, hani: 1, jtbc: 1, chosun: 1, sbs: 1 },
   selfRated: {},
   selfPosition: 0,
 };
@@ -67,15 +69,24 @@ export default function App() {
         본문으로 건너뛰기
       </a>
       <header>
-        {/* 시리즈 내비게이션. 다른 앱 주소가 정해지면 href를 바꾼다(README 참고). */}
-        <nav className="top" aria-label="뉴스 읽기 연습">
-          <strong>뉴스 읽기 연습</strong>
-          <a href="#">프레이밍 게임</a>
-          <a href="#">보도 비교</a>
-          <a href="./" aria-current="page" onClick={(e) => (e.preventDefault(), go({ name: "intro" }))}>
-            뉴스 식단
-          </a>
-          <a href="#">필터버블</a>
+        {/* 시리즈 내비게이션. 주소가 있는 앱만 링크로, 없으면 글자로 보인다(src/lib/series.ts). */}
+        <nav className="top" aria-label={SERIES_NAME}>
+          <strong>{SERIES_NAME}</strong>
+          {SERIES.map((app) =>
+            app.id === CURRENT_APP ? (
+              <a key={app.id} href="./" aria-current="page" onClick={(e) => (e.preventDefault(), go({ name: "intro" }))}>
+                {app.name}
+              </a>
+            ) : app.url ? (
+              <a key={app.id} href={app.url}>
+                {app.name}
+              </a>
+            ) : (
+              <span key={app.id} className="na">
+                {app.name}
+              </span>
+            ),
+          )}
         </nav>
         <nav className="sub" aria-label="뉴스 식단 메뉴">
           <button aria-current={view.name === "intro" ? "page" : undefined} onClick={() => go({ name: "intro" })}>
@@ -137,7 +148,7 @@ export default function App() {
       <footer className="end">
         <span>응답은 이 브라우저 밖으로 나가지 않아요.</span>
         <span>성향 색은 정당 색을 피했어요. 보라는 진보, 회색은 중도, 황토는 보수예요.</span>
-        <span>디지털 리터러시 포트폴리오 3번</span>
+        <span>{SERIES_NAME}의 네 도구 중 하나예요.</span>
       </footer>
     </div>
   );

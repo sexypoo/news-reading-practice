@@ -29,6 +29,7 @@ button { cursor: pointer; }
 .top strong { font-weight: 700; margin-right: auto; }
 .top a { text-decoration: none; color: var(--ink-2); }
 .top a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.top .na { color: var(--ink-2); }
 
 /* 앱 안의 조용한 메뉴 */
 .sub { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 24px; font-size: var(--fs-s); border-top: 1px solid var(--rule); padding-top: 14px; }
@@ -184,3 +185,7 @@ details[open] > summary::after { content: "접기"; }
   .scale span { min-height: 56px; grid-auto-flow: column; justify-content: start; padding: 0 18px; }
   .sub .theme { margin-left: 0; }
 }
+
+/* 체크박스: 기본 모양에 글자만 맞춘다 */
+.check { display: inline-flex; align-items: center; gap: 12px; font-size: var(--fs-m); cursor: pointer; }
+.check input { width: 20px; height: 20px; margin: 0; accent-color: var(--ink); }
