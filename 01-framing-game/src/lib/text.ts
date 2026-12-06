@@ -52,3 +52,37 @@ export const formatDate = (iso: string) => {
   const d = new Date(iso);
   return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul", year: "numeric", month: "long", day: "numeric" });
 };
+
+/** ISO 시각을 서울 기준 날짜(YYYY-MM-DD)로 바꾼다. 날짜만 있는 값은 그대로 둔다. */
+export const seoulDay = (iso: string) => {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(iso)) return iso;
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString("sv-SE", { timeZone: "Asia/Seoul" });
+};
+
+/** 여러 날짜 중 가장 이른 날과 늦은 날(서울 기준) */
+export function dayRange(isos: string[]): { from: string; to: string } {
+  const days = isos.map(seoulDay).sort();
+  return { from: days[0], to: days[days.length - 1] };
+}
+
+const parts = (day: string) => day.split("-").map(Number) as [number, number, number];
+
+/** "2026년 10월 23일부터 26일까지"처럼 같은 해, 같은 달이면 앞부분을 줄인다. */
+export function formatDayRange({ from, to }: { from: string; to: string }): string {
+  const [y1, m1, d1] = parts(from), [y2, m2, d2] = parts(to);
+  const head = `${y1}년 ${m1}월 ${d1}일`;
+  if (from === to) return head;
+  const tail = y1 !== y2 ? `${y2}년 ${m2}월 ${d2}일` : m1 !== m2 ? `${m2}월 ${d2}일` : `${d2}일`;
+  return `${head}부터 ${tail}까지`;
+}
+
+/** "2026년 10월"처럼 기간의 달을 짧게 쓴다. 여러 달에 걸치면 "2026년 10월부터 11월". */
+export function formatMonthSpan({ from, to }: { from: string; to: string }): string {
+  const [y1, m1] = parts(from), [y2, m2] = parts(to);
+  if (y1 === y2 && m1 === m2) return `${y1}년 ${m1}월`;
+  return `${y1}년 ${m1}월부터 ${y1 === y2 ? "" : `${y2}년 `}${m2}월`;
+}
+
+/** "2026-10-25"를 "2026년 10월 25일"로 */
+export const formatDay = (day: string) => { const [y, m, d] = parts(seoulDay(day)); return `${y}년 ${m}월 ${d}일`; };

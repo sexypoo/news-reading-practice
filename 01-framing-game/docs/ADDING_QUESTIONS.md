@@ -43,7 +43,7 @@ npm run collect -- 키워드1 키워드2
 - `title`, `date`, `url`은 `data/candidates/*.json`에서 **복사해서 붙여 넣으세요**(직접 타이핑하지 말 것).
 - `frames[].text`는 제목 안에 그대로 있는 부분 문자열이어야 합니다. 같은 말이 두 번 나오면 첫 번째가 칠해집니다.
 - `tech`는 `src/data/techniques.ts`의 기법 id 중 하나: `number`, `contrast`, `repeat`, `motive`, `evaluation`, `intensifier`, `angle`, `metaphor`, `label`, `quote`, `verb`, `causal`.
-- 언론사 성향은 프레임 랩 공통 기준(`shared/outlets.json`)을 복사한 것입니다. `src/data/outlets.json`을 직접 고치지 마세요. 새 매체가 필요하면 공통 기준에 먼저 추가한 뒤 `npm run sync:outlets`로 복사합니다(`outlet` 값은 공통 기준의 `id`).
+- 언론사 성향은 뉴스 읽기 연습 공통 기준(`shared/outlets.json`)을 복사한 것입니다. `src/data/outlets.json`을 직접 고치지 마세요. 새 매체가 필요하면 공통 기준에 먼저 추가한 뒤 `npm run sync:outlets`로 복사합니다(`outlet` 값은 공통 기준의 `id`).
 
 ## 4. 확인
 

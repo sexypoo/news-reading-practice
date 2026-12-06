@@ -49,7 +49,7 @@ export const TECHNIQUES: Record<TechId, Technique> = {
   },
   angle: {
     name: "관점과 표적 선택",
-    short: "사건의 여러 결과·대상 중 하나를 골라 제목의 초점으로 삼는다.",
+    short: "사건의 여러 결과나 대상 중 하나를 골라 제목의 초점으로 삼는다.",
     effect: "'경협 기대감', '쿠팡 등 겨냥'처럼 사건을 읽는 틀이 정해진다.",
     ask: "같은 사건에서 다른 초점을 잡으면 어떤 제목이 될까?",
   },
@@ -61,7 +61,7 @@ export const TECHNIQUES: Record<TechId, Technique> = {
   },
   label: {
     name: "딱지 붙이기",
-    short: "'○○의 변호사', '○○파'처럼 인물·정책을 한 단어 꼬리표로 부른다.",
+    short: "'○○의 변호사', '○○파'처럼 인물이나 정책을 한 단어 꼬리표로 부른다.",
     effect: "독자가 대상을 판단하기 전에 틀이 먼저 씌워진다.",
     ask: "이 딱지는 누가 붙였나? 당사자도 그렇게 부를까?",
   },

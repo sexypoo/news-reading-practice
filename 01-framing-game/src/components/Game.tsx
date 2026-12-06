@@ -1,10 +1,10 @@
-import { useState } from "react";
-import { OUTLETS, ROUNDS } from "../data";
+import { useEffect, useRef, useState } from "react";
+import { OUTLETS, REPORT_RANGE, ROUNDS } from "../data";
 import { TECHNIQUES } from "../data/techniques";
 import { decodeResult } from "../lib/share";
 import { shuffle } from "../lib/shuffle";
 import { store } from "../lib/storage";
-import { formatDate } from "../lib/text";
+import { formatDate, formatDayRange, formatMonthSpan } from "../lib/text";
 import { usePainted } from "../lib/usePainted";
 import type { Mode, Round, RoundResult, Side } from "../types";
 import { Marked } from "./HeadlineCard";
@@ -34,9 +34,15 @@ export function Game({ onOpen }: { onOpen: (view: "techniques" | "method") => vo
   const [results, setResults] = useState<RoundResult[]>([]);
   const [shared] = useState(() => decodeResult(window.location.hash));
   const samplePainted = usePainted(stage === "intro", 500);
+  const [askQuit, setAskQuit] = useState(false);
+  const quitRef = useRef<HTMLParagraphElement>(null);
+  const quitBtnRef = useRef<HTMLButtonElement>(null);
+  // 확인 문장이 나타나면 그쪽으로 초점을 옮긴다.
+  useEffect(() => { if (askQuit) quitRef.current?.focus(); }, [askQuit]);
+  const cancelQuit = () => { setAskQuit(false); requestAnimationFrame(() => quitBtnRef.current?.focus()); };
 
   const start = (m: Mode, rounds: Round[] = ROUNDS) => {
-    setMode(m); setDeck(makeDeck(rounds)); setIdx(0); setResults([]); setStage("play");
+    setMode(m); setDeck(makeDeck(rounds)); setIdx(0); setResults([]); setStage("play"); setAskQuit(false);
     if (window.location.hash.startsWith("#result")) history.replaceState(null, "", window.location.pathname);
     window.scrollTo({ top: 0 });
   };
@@ -72,7 +78,17 @@ export function Game({ onOpen }: { onOpen: (view: "techniques" | "method") => vo
               })}
             </ol>
             <button type="button" className="text-btn" onClick={() => onOpen("techniques")}>기법 사전</button>
-            <button type="button" className="text-btn" onClick={() => { if (confirm("지금까지 푼 기록을 버리고 처음 화면으로 갈까요?")) setStage("intro"); }}>처음으로</button>
+            {!askQuit ? (
+              <button ref={quitBtnRef} type="button" className="text-btn" onClick={() => setAskQuit(true)}>처음으로</button>
+            ) : (
+              <div className="confirm" role="group" aria-labelledby="quit-q">
+                <p id="quit-q" ref={quitRef} tabIndex={-1}>지금까지 푼 기록을 버리고 처음 화면으로 갈까요?</p>
+                <div className="confirm-actions">
+                  <button type="button" className="text-btn strong" onClick={() => { setAskQuit(false); setStage("intro"); window.scrollTo({ top: 0 }); }}>기록 버리고 처음으로</button>
+                  <button type="button" className="text-btn" onClick={cancelQuit}>계속 풀기</button>
+                </div>
+              </div>
+            )}
           </div>
         }
       />
@@ -104,7 +120,10 @@ export function Game({ onOpen }: { onOpen: (view: "techniques" | "method") => vo
       )}
 
       <section className={`row ${shared ? "" : "first"}`} aria-labelledby="hero-title">
-        <p className="name" id="hero-title">프레이밍 게임</p>
+        <div className="name">
+          <p id="hero-title">프레이밍 게임</p>
+          <p className="name-sub">{formatMonthSpan(REPORT_RANGE)} 보도 기준</p>
+        </div>
         <div className="body">
           <p className="lead">
             같은 날 같은 사건을 다룬 실제 헤드라인 두 개를 보고, 어느 쪽이 진보, 어느 쪽이 보수로 분류된 매체의 제목인지 맞혀 보세요.
@@ -145,7 +164,7 @@ export function Game({ onOpen }: { onOpen: (view: "techniques" | "method") => vo
             <li>
               <b>문제</b>
               <span>
-                모두 {ROUNDS.length}문제이고 2026년 10월 23일부터 26일 사이의 실제 보도입니다. 맞히는 것보다 왜 헷갈렸는지가 중요해요.
+                모두 {ROUNDS.length}문제이고 {formatDayRange(REPORT_RANGE)}의 실제 보도입니다. 맞히는 것보다 왜 헷갈렸는지가 중요해요.
                 실제 뉴스는 진보 매체가 진보 정부를 비판하기도 하고, 보수 매체가 건조하게 쓰기도 합니다.
               </span>
             </li>

@@ -17,6 +17,8 @@ interface Props {
 
 export function Summary({ deck, results, mode, onRestart, onRetryWrong, onSwitchMode, onOpen }: Props) {
   const [shareMsg, setShareMsg] = useState("");
+  // 공유가 안 되면 링크를 화면에 보여 준다. 주소창은 건드리지 않는다(새로고침하면 남의 결과처럼 보이므로).
+  const [fallbackUrl, setFallbackUrl] = useState<string | null>(null);
   const total = deck.length;
   const correct = results.filter(r => r?.correct).length;
   const hard = deck.map((d, k) => ({ d, r: results[k] })).filter(x => x.d.round.difficulty === 3);
@@ -54,8 +56,8 @@ export function Summary({ deck, results, mode, onRestart, onRetryWrong, onSwitch
     const url = `${window.location.origin}${window.location.pathname}${encodeResult({ mode, correct, total, clueRate, weak })}`;
     const text = `헤드라인 프레이밍 게임: 실제 헤드라인 ${total}개 중 ${correct}개를 맞혔어요${clueRate != null ? ` (단서 단어 ${clueRate}% 찾음)` : ""}.`;
     const res = await shareText(text, url);
-    setShareMsg(res === "copied" ? "결과 링크를 클립보드에 복사했어요." : res === "shared" ? "공유했어요." : "공유하지 못했어요. 주소창의 링크를 직접 복사해 주세요.");
-    if (res === "failed") history.replaceState(null, "", url);
+    setShareMsg(res === "copied" ? "결과 링크를 클립보드에 복사했어요." : res === "shared" ? "공유했어요." : "공유하지 못했어요. 아래 링크를 직접 복사해 주세요.");
+    setFallbackUrl(res === "failed" ? url : null);
   };
 
   return (
@@ -79,6 +81,12 @@ export function Summary({ deck, results, mode, onRestart, onRetryWrong, onSwitch
             <button type="button" className="btn quiet" onClick={share}>결과 공유</button>
           </div>
           <p className="note" role="status" aria-live="polite">{shareMsg}</p>
+          {fallbackUrl && (
+            <p className="share-link">
+              <label htmlFor="share-url">결과 링크</label>
+              <input id="share-url" type="text" readOnly value={fallbackUrl} onFocus={e => e.currentTarget.select()} />
+            </p>
+          )}
           <p className="note">다시 하기는 문제 순서와 A, B 자리를 새로 섞습니다.{total < ROUNDS.length && " 틀린 문제만 다시 푼 결과는 최고 기록에 반영하지 않아요."}</p>
         </div>
       </section>

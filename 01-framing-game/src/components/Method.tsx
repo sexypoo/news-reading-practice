@@ -1,4 +1,5 @@
-import { COLLECTED_AT, OUTLET_DATA, OUTLETS, ROUNDS, SOURCES } from "../data";
+import { formatDay, formatDayRange } from "../lib/text";
+import { COLLECTED_AT, REPORT_RANGE, OUTLET_DATA, OUTLETS, ROUNDS, SOURCES } from "../data";
 import type { Outlet } from "../types";
 import { Lean } from "./Lean";
 
@@ -99,7 +100,7 @@ export function Method() {
         <h2 className="name" id="m-data">헤드라인 데이터</h2>
         <div className="body prose">
           <ul className="bullets">
-            <li>모든 제목은 각 언론사 공식 RSS에서 {COLLECTED_AT}에 수집한 <b>실제 헤드라인</b>입니다. 제목, 언론사, 날짜, 원문 링크만 저장하고 기사 본문은 저장하지 않습니다.</li>
+            <li>모든 제목은 각 언론사 공식 RSS에서 {formatDay(COLLECTED_AT)}에 수집한 <b>실제 헤드라인</b>이고, 보도 날짜는 {formatDayRange(REPORT_RANGE)}입니다. 제목, 언론사, 날짜, 원문 링크만 저장하고 기사 본문은 저장하지 않습니다.</li>
             <li>수집한 제목은 스크립트로 원문 페이지의 제목과 한 글자씩 대조해 확인했습니다.</li>
             <li>문제마다 진보로 분류된 매체 1개와 보수로 분류된 매체 1개의 제목을 짝지었습니다. 분류 없는 연합뉴스는 같은 사건의 다른 제목에만 참고용으로 나옵니다.</li>
             <li>공정성 점검: 문제 짝에 표시한 단서 단어는 진보 쪽 {count("L")}개, 보수 쪽 {count("R")}개입니다. 문제마다 쓰인 기법 종류를 더하면 진보 {techCount("L")}, 보수 {techCount("R")}입니다.</li>

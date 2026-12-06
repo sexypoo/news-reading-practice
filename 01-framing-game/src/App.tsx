@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Game } from "./components/Game";
 import { Glossary } from "./components/Glossary";
 import { Method } from "./components/Method";
+import { APPS, CURRENT_APP } from "./apps";
 import { applyTheme, loadTheme, type ThemePref } from "./lib/theme";
 
 type View = "game" | "techniques" | "method";
@@ -9,13 +10,6 @@ const VIEWS: { id: View; name: string }[] = [
   { id: "game", name: "게임" },
   { id: "techniques", name: "기법 사전" },
   { id: "method", name: "분류 기준과 출처" },
-];
-// 시리즈의 네 앱. 배포 주소가 정해지면 href를 채운다(README 참고).
-const APPS = [
-  { name: "프레이밍 게임", href: "#", current: true },
-  { name: "보도 비교", href: "#" },
-  { name: "뉴스 식단", href: "#" },
-  { name: "필터버블", href: "#" },
 ];
 const viewFromHash = (): View => {
   const h = window.location.hash.replace(/^#\/?/, "");
@@ -50,7 +44,11 @@ export default function App() {
       <a className="skip" href="#main">본문으로 건너뛰기</a>
       <nav className="top" aria-label="뉴스 읽기 연습">
         <strong>뉴스 읽기 연습</strong>
-        {APPS.map(a => <a key={a.name} href={a.href} aria-current={a.current ? "page" : undefined}>{a.name}</a>)}
+        {APPS.map(a => a.id === CURRENT_APP
+          ? <span key={a.id} className="app current" aria-current="page">{a.name}</span>
+          : a.url
+            ? <a key={a.id} className="app" href={a.url}>{a.name}</a>
+            : <span key={a.id} className="app">{a.name}</span>)}
       </nav>
       <div className="local">
         <nav aria-label="이 앱의 화면">
@@ -64,7 +62,8 @@ export default function App() {
       </div>
 
       <main id="main" tabIndex={-1}>
-        {view === "game" && <Game onOpen={v => go(v)} />}
+        {/* 게임은 늘 마운트해 두고 숨기기만 한다. 다른 화면에 다녀오거나 뒤로 가기를 해도 진행이 남는다. */}
+        <div hidden={view !== "game"}><Game onOpen={v => go(v)} /></div>
         {view === "techniques" && <Glossary />}
         {view === "method" && <Method />}
       </main>

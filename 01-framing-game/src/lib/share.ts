@@ -13,7 +13,9 @@ export function encodeResult(r: SharedResult): string {
 export function decodeResult(hash: string): SharedResult | null {
   if (!hash.startsWith("#result?")) return null;
   const p = new URLSearchParams(hash.slice("#result?".length));
-  const [correct, total] = (p.get("s") ?? "").split("-").map(Number);
+  const s = /^(\d+)-(\d+)$/.exec(p.get("s") ?? "");
+  if (!s) return null;
+  const correct = Number(s[1]), total = Number(s[2]);
   const mode = p.get("m");
   if (!(mode === "quick" || mode === "deep") || !Number.isInteger(correct) || !Number.isInteger(total) || total <= 0 || correct < 0 || correct > total) return null;
   const c = p.get("c");

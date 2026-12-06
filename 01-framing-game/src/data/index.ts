@@ -1,6 +1,7 @@
 import outletsJson from "./outlets.json";
 import roundsJson from "./rounds.json";
 import type { Outlet, Round } from "../types";
+import { dayRange } from "../lib/text";
 
 export interface LeanSource {
   id: string;
@@ -25,6 +26,8 @@ export const SOURCES: Record<string, LeanSource> = Object.fromEntries(OUTLET_DAT
 export const OUTLETS: Record<string, Outlet> = Object.fromEntries(OUTLET_DATA.outlets.map(o => [o.id, o]));
 export const ROUNDS = roundsJson.rounds as Round[];
 export const COLLECTED_AT = roundsJson.collectedAt;
+/** 문제에 쓰인 모든 제목(짝과 참고 제목)의 보도 날짜 범위. 서울 기준. */
+export const REPORT_RANGE = dayRange(ROUNDS.flatMap(r => [r.pair.L, r.pair.R, ...r.others]).map(h => h.date));
 
 /** 게임의 정답 판정에 쓰는 쪽. 중도(0)와 분류 없음(null)은 판정에서 뺀다. */
 export const leanSide = (outletId: string): "L" | "R" | null => {

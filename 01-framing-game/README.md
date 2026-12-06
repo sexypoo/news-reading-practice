@@ -2,7 +2,7 @@
 
 > 같은 사건, 다른 단어. 언론사 이름을 가린 **실제 헤드라인** 두 개를 보고 어느 쪽 매체의 제목인지 맞히며 프레이밍 기법을 익히는 뉴스 리터러시 게임.
 
-디지털 리터러시 포트폴리오 「프레임 랩」의 첫 번째 프로젝트입니다. [Ground News](https://ground.news)처럼 같은 사건의 보도를 나란히 놓고 보는 경험을, 한국 정치 뉴스의 헤드라인 한 줄에 집중해 게임으로 만들었습니다.
+디지털 리터러시 시리즈 「뉴스 읽기 연습」의 첫 번째 앱입니다. [Ground News](https://ground.news)처럼 같은 사건의 보도를 나란히 놓고 보는 경험을, 한국 정치 뉴스의 헤드라인 한 줄에 집중해 게임으로 만들었습니다.
 
 ## 문제 정의
 
@@ -54,13 +54,13 @@
 ### 헤드라인
 
 - 2026년 10월 25일, 각 언론사의 **공식 RSS**(한겨레·경향신문·조선일보·동아일보·연합뉴스의 정치/경제/사회 피드)에서 수집했습니다.
-- 문제 9개, 제목 38개(문제 짝 18개 + 참고용 20개). 보도 시점은 2026년 10월 23~26일입니다.
-- 38개 제목 모두 `npm run verify:headlines`로 원문 페이지의 제목과 대조해 **일치함을 확인**했습니다(2026-10-25 기준).
+- 문제 9개, 제목 38개(문제 짝 18개 + 참고용 20개). 보도 시점은 2026년 10월 23일부터 26일까지입니다. 화면의 날짜 범위는 `rounds.json`의 날짜에서 계산합니다.
+- 38개 제목 모두 `npm run verify:headlines`로 원문 페이지의 제목과 대조해 **일치함을 확인**했습니다(2026-10-25 수집 때, 2026-12-06 다시 확인해 38개 모두 일치). 스크립트는 페이지를 못 읽으면 HTTP 상태와 봇 차단 여부를 따로 표시합니다. 못 읽은 것은 불일치로 세지 않고, 차단을 우회하지도 않습니다.
 - 헤드라인 저작권은 각 언론사에 있습니다. 교육 목적으로 제목과 링크만 인용합니다.
 
-### 언론사 성향 분류 (프레임 랩 공통 기준, 2026-10-30 확정)
+### 언론사 성향 분류 (뉴스 읽기 연습 공통 기준)
 
-프레임 랩의 다른 앱과 같은 공통 기준 `shared/outlets.json`(매체 29곳)을 [src/data/outlets.json](src/data/outlets.json)으로 복사해 씁니다. 값은 이 프로젝트 안에서 고치지 않습니다. 기준이 바뀌면 `npm run sync:outlets`로 다시 복사하고, `npm run check:data`가 원본과 다르면 빌드를 막습니다.
+시리즈의 다른 앱과 같은 공통 기준 `shared/outlets.json`(매체 29곳)을 [src/data/outlets.json](src/data/outlets.json)으로 복사해 씁니다. 값은 이 프로젝트 안에서 고치지 않습니다. 기준이 바뀌면 `npm run sync:outlets`로 다시 복사하고, `npm run check:data`가 원본과 다르면 빌드를 막습니다.
 
 - **값은 방향만**: 진보 −1 · 중도 0 · 보수 +1 · 근거 없음 `null`. 강도는 표시하지 않습니다.
 - **신문·통신·인터넷**: 빅카인즈 × 언더스코어 이슈 리포트의 **전문가 설문 분류**(전문가 10명, 1~5점 평균을 2.5·3.5에서 나눔). 여기 없는 매체만 같은 보고서의 문헌 분류로 채웁니다. 출처끼리 평균하지 않습니다.
@@ -78,7 +78,7 @@
 
 - 출처: 언더스코어, 「언론의 여론조사 보도, 왜 주의해서 살펴봐야 할까?」, [빅카인즈 이슈 리포트](https://www.bigkinds.or.kr/media/issueReportDetail.do?pageNm=7).
 - 정답 판정에는 진보(−1)·보수(+1)로 분류된 매체만 씁니다. 중도(0)와 분류 없음(`null`)은 '같은 사건, 다른 제목'에 참고용으로만 나옵니다.
-- **한계**: 빅카인즈 분류는 2021–22년(20대 대선 무렵) 조사라 지금 지형과 다를 수 있습니다. 보고서는 중도 목록을 밝히지 않아, 목록에 없는 매체는 중도가 아니라 분류 없음입니다. 이 한계와 출처별 조사 시점, 매체별 근거는 게임의 「분류 기준 · 출처」 화면에 그대로 공개되어 있습니다.
+- **한계**: 빅카인즈 분류는 2021–22년(20대 대선 무렵) 조사라 지금 지형과 다를 수 있습니다. 보고서는 중도 목록을 밝히지 않아, 목록에 없는 매체는 중도가 아니라 분류 없음입니다. 이 한계와 출처별 조사 시점, 매체별 근거는 게임의 「분류 기준과 출처」 화면에 그대로 공개되어 있습니다.
 
 ### 빅카인즈 API를 쓰지 않은 이유
 
@@ -99,6 +99,9 @@ npm run dev          # http://localhost:5173
 | `npm run verify:headlines` | 모든 원문 링크를 열어 제목 대조 (인터넷 필요) |
 | `npm run collect -- 키워드…` | 언론사 RSS에서 새 문제 후보 수집 |
 | `npm run sync:outlets` | 공통 언론사 성향 기준(`../shared/outlets.json`) 다시 복사 |
+| `npm test` | 순수 함수(형광펜, 단어 나누기, 날짜, 결과 링크)와 데이터 균형 테스트 (Vitest) |
+| `npm run lint` | oxlint |
+| `npm run make:og` | 공유 미리보기 이미지 `public/og.png`(1200×630) 다시 만들기 |
 
 문제 추가 방법: [docs/ADDING_QUESTIONS.md](docs/ADDING_QUESTIONS.md)
 
@@ -106,7 +109,8 @@ npm run dev          # http://localhost:5173
 
 정적 사이트라 서버가 필요 없습니다.
 
-- **Vercel**: 저장소를 import하면 Vite가 자동 인식됩니다(Build `npm run build`, Output `dist`). 별도 설정 파일이 필요 없습니다.
+- **Vercel**: 앱마다 Vercel 프로젝트를 하나씩 두고 Root Directory를 이 폴더로 지정합니다. Vite가 자동 인식됩니다(Build `npm run build`, Output `dist`). `vercel.json`의 `ignoreCommand`가 이 폴더에 바뀐 것이 없는 커밋에서는 빌드를 건너뜁니다. Node 20.19 이상이 필요합니다(`package.json`의 `engines`).
+- **공유 미리보기**: `index.html`에 og, twitter 메타 태그가 있고 이미지는 `public/og.png`입니다. 이미지는 `scripts/make-og.mjs`가 Pretendard OTF와 resvg로 그립니다(흰 바탕, 큰 제목, 형광펜 하나). 지금은 `og:image`가 `/og.png` 상대 주소라 일부 서비스에서 미리보기가 안 뜰 수 있습니다. **배포 주소가 정해지면** `og:image`, `twitter:image`를 `https://배포주소/og.png` 절대 주소로 바꾸고 `<meta property="og:url">`을 추가합니다.
 - **GitHub Pages**: 저장소 이름 경로로 배포하려면 `vite.config.ts`에 `base: "/저장소이름/"`을 넣고 `dist/`를 Pages에 올립니다.
 
 ## 구조
@@ -117,14 +121,17 @@ src/
   data/outlets.json     언론사 성향 공통 기준의 복사본 (직접 고치지 않음)
   data/techniques.ts    프레이밍 기법 12개의 정의·효과·질문
   components/           Game(흐름), RoundView(문제와 공개), HeadlineCard, Lean(성향 표시), Summary, Glossary, Method
-  lib/                  text(형광펜·단어 나누기) · share(결과 링크) · theme · storage · shuffle
+  lib/                  text(형광펜, 단어 나누기, 날짜), share(결과 링크), theme, storage, shuffle
+  **/*.test.ts          Vitest 테스트
+  apps.ts               시리즈 네 앱의 이름과 주소
 scripts/
   collect-rss.mjs       RSS 후보 수집 (제목·언론사·날짜·링크만)
   verify-headlines.mjs  원문 제목 대조
   check-data.mjs        데이터 점검과 균형 계산, 공통 기준과 대조
   sync-outlets.mjs      공통 기준 복사
+  make-og.mjs           공유 미리보기 이미지 생성
 ```
 
 React 19 + Vite + TypeScript, 순수 CSS(공통 디자인 토큰 `src/tokens.css`는 `shared/tokens.css`의 복사본). 런타임 의존성은 React와 Pretendard 글꼴뿐입니다.
 
-맨 위 내비게이션의 다른 세 앱 링크(보도 비교, 뉴스 식단, 필터버블)는 배포 주소가 아직 없어 `#`로 두었습니다. 주소가 정해지면 `src/App.tsx`의 `APPS`를 채웁니다.
+맨 위 내비게이션의 앱 목록과 주소는 `src/apps.ts`의 `APPS` 한 곳에 있습니다. 배포 주소가 아직 없어 `url`이 모두 `null`이고, 주소가 없는 앱은 링크가 아닌 글자로만 보입니다. 주소가 정해지면 `url`만 채우면 됩니다.

@@ -24,9 +24,10 @@ code { font-family: inherit; font-weight: 600; }
 /* 맨 위 한 줄 내비게이션과 이 앱의 화면 전환 */
 .top { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; padding-top: max(28px, env(safe-area-inset-top, 0px)); font-size: var(--fs-s); }
 .top strong { font-weight: 700; margin-right: auto; }
-.top a { text-decoration: none; color: var(--ink-2); }
-.top a:hover { color: var(--ink); }
-.top a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.top .app { color: var(--ink-2); }
+.top a.app { text-decoration: none; }
+.top a.app:hover { color: var(--ink); text-decoration: underline; }
+.top .app.current { color: var(--ink); font-weight: 600; }
 .local { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); font-size: var(--fs-s); }
 .local nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .text-btn { background: none; border: 0; padding: 0; color: var(--ink-2); font-size: inherit; text-align: left; }
@@ -123,6 +124,12 @@ mark.tok-miss { text-decoration: underline dashed var(--ink); text-decoration-th
 
 /* 진행 상황(왼쪽 칸) */
 .progress { display: grid; gap: 14px; margin-top: 20px; justify-items: start; font-weight: 400; }
+.confirm { display: grid; gap: 10px; padding-top: 12px; border-top: 1px solid var(--rule); color: var(--ink); max-width: 18em; }
+.confirm p:focus { outline: none; }
+.confirm-actions { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.confirm-actions .text-btn { min-height: 44px; }
+.share-link { display: grid; gap: 6px; margin-top: 12px; max-width: 40em; font-size: var(--fs-s); color: var(--ink-2); }
+.share-link input { font: inherit; color: var(--ink); background: var(--paper); border: 1px solid var(--ink-3); border-radius: 8px; padding: 10px 12px; width: 100%; }
 .steps { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0 0 8px; padding: 0; }
 .steps li { width: 10px; height: 10px; border-radius: 2px; background: var(--rule); }
 .steps li.ok { background: var(--ink); }
@@ -185,6 +192,7 @@ mark.tok-miss { text-decoration: underline dashed var(--ink); text-decoration-th
   .list > li, .examples > li { grid-template-columns: minmax(0, 1fr); }
   .recap > li { grid-template-columns: 4em minmax(0, 1fr); }
   .progress { grid-template-columns: auto auto auto; align-items: center; gap: 8px 20px; margin-top: 8px; }
-  .progress .name-sub, .progress .steps { grid-column: 1 / -1; }
+  .progress .name-sub, .progress .steps, .progress .confirm { grid-column: 1 / -1; }
+  .confirm { max-width: none; }
   .big-num { font-size: 44px; }
 }
