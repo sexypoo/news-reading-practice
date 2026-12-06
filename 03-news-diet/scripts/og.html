@@ -1,0 +1,33 @@
+<!doctype html>
+<!-- 공유 미리보기 이미지(public/og.png, 1200×630) 원본. `npm run og`가 헤드리스 Chrome으로 이 파일을 찍는다.
+     디자인 기준 v2: 흰 바탕, Pretendard, 큰 제목, 색은 성향 표시에만. -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: "Pretendard Variable"; font-weight: 45 920; src: url("../node_modules/pretendard/dist/web/variable/woff2/PretendardVariable.woff2") format("woff2-variations"); }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1200px; height: 630px; background: #fff; color: #000; font-family: "Pretendard Variable", sans-serif; -webkit-font-smoothing: antialiased; word-break: keep-all; }
+  .page { position: relative; width: 1200px; height: 630px; padding: 72px 88px; display: grid; grid-template-columns: 3fr 9fr; column-gap: 48px; }
+  .top { grid-column: 1 / -1; display: flex; gap: 24px; font-size: 22px; align-self: start; }
+  .top b { font-weight: 700; }
+  .top span { color: #6b6b6b; }
+  .name { font-size: 22px; font-weight: 600; color: #6b6b6b; padding-top: 14px; }
+  h1 { font-size: 76px; font-weight: 700; line-height: 1.18; letter-spacing: -0.035em; }
+  p { margin-top: 28px; font-size: 26px; line-height: 1.6; color: #6b6b6b; letter-spacing: -0.005em; max-width: 30em; }
+  .bar { display: flex; gap: 6px; height: 14px; margin-top: 40px; width: 560px; }
+  .bar i { border-radius: 3px; }
+</style>
+</head>
+<body>
+  <div class="page">
+    <div class="top"><b>뉴스 읽기 연습</b><span>뉴스 식단</span></div>
+    <div class="name">뉴스 식단</div>
+    <div>
+      <h1>나는 어떤 뉴스를<br>보고 있을까?</h1>
+      <p>평소 보는 매체와 빈도로 내 정보 식단의 성향과 다양성을 진단해요. 응답은 브라우저 밖으로 나가지 않아요.</p>
+      <div class="bar" aria-hidden="true"><i style="flex:3;background:#5b4bdb"></i><i style="flex:2;background:#9a9a9a"></i><i style="flex:3;background:#c98a1b"></i><i style="flex:2;background:#d4d4d4"></i></div>
+    </div>
+  </div>
+</body>
+</html>
