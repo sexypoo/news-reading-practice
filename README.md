@@ -31,17 +31,15 @@ npm run dev
 
 `npm test`, `npm run lint`, `npm run build`도 앱 폴더 안에서 실행합니다.
 
-## 배포 (Vercel)
+## 배포
 
-앱 하나에 Vercel 프로젝트 하나를 만듭니다. 네 프로젝트 모두 같은 GitHub 저장소를 연결하고, 프로젝트마다 **Root Directory**를 앱 폴더(`01-framing-game` 등)로 지정합니다. 나머지 설정은 Vite 기본값을 그대로 씁니다.
+**지금 쓰는 곳: GitHub Pages.** https://sexypoo.github.io/news-reading-practice/ 에 소개 페이지(`site/index.html`)와 네 앱이 하위 폴더로 올라갑니다. `main`에 푸시하면 [`.github/workflows/pages.yml`](.github/workflows/pages.yml)이 네 앱을 각자의 하위 경로(`--base`)로 빌드해 배포합니다. 보도 비교 앱은 서버 함수 없이 `VITE_NO_API=1`로 빌드되어, 하루 두 번 자동으로 모은 스냅샷만 보여 줍니다.
 
-- 각 앱의 `vercel.json`에 있는 `ignoreCommand`가 그 폴더에 바뀐 것이 없는 커밋에서는 빌드를 건너뜁니다.
-- `02-coverage-compare`에는 서버 함수 `api/events.ts`가 함께 배포됩니다. 환경 변수는 필요 없습니다.
-- 배포 주소가 정해지면 각 앱의 시리즈 내비게이션 주소(01은 `src/apps.ts`, 02와 04는 `src/series.ts`, 03은 `src/lib/series.ts`)와 `index.html`의 `og:image`를 절대 주소로 채웁니다.
+**Vercel로 옮기려면** 앱 하나에 Vercel 프로젝트 하나를 만들고 같은 저장소를 연결한 뒤, 프로젝트마다 **Root Directory**를 앱 폴더로 지정합니다. 각 앱의 `vercel.json`(`ignoreCommand`로 바뀐 것이 없는 앱은 빌드를 건너뜀)이 이미 들어 있고, 보도 비교 앱은 서버 함수 `api/events.ts`까지 함께 배포됩니다. 이때 시리즈 내비게이션 주소(01은 `src/apps.ts`, 02와 04는 `src/series.ts`, 03은 `src/lib/series.ts`)와 `index.html`의 `og:image`, `og:url`을 새 주소로 바꿉니다.
 
 ## 데이터 자동 수집
 
-[`.github/workflows/collect.yml`](.github/workflows/collect.yml)이 하루 두 번(07:10, 19:10 KST) 보도 비교 앱의 RSS를 모으고, 바뀐 데이터가 있을 때만 커밋합니다. GitHub 저장소의 Settings > Actions > General > Workflow permissions를 "Read and write permissions"로 바꿔야 커밋할 수 있습니다.
+[`.github/workflows/collect.yml`](.github/workflows/collect.yml)이 하루 두 번(07:10, 19:10 KST) 보도 비교 앱의 RSS를 모으고, 바뀐 데이터가 있을 때만 커밋합니다. 수집 결과가 커밋되면 Pages도 다시 배포됩니다.
 
 ## 라이선스
 

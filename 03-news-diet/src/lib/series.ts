@@ -10,10 +10,10 @@ export interface SeriesApp {
 
 export const SERIES_NAME = "뉴스 읽기 연습";
 export const SERIES: SeriesApp[] = [
-  { id: "framing-game", name: "프레이밍 게임", url: null },
-  { id: "coverage-compare", name: "보도 비교", url: null },
-  { id: "news-diet", name: "뉴스 식단", url: null },
-  { id: "filter-bubble", name: "필터버블", url: null },
+  { id: "framing-game", name: "프레이밍 게임", url: "https://sexypoo.github.io/news-reading-practice/01-framing-game/" },
+  { id: "coverage-compare", name: "보도 비교", url: "https://sexypoo.github.io/news-reading-practice/02-coverage-compare/" },
+  { id: "news-diet", name: "뉴스 식단", url: "https://sexypoo.github.io/news-reading-practice/03-news-diet/" },
+  { id: "filter-bubble", name: "필터버블", url: "https://sexypoo.github.io/news-reading-practice/04-filter-bubble/" },
 ];
 /** 이 앱의 id */
 export const CURRENT_APP = "news-diet";

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>뉴스 읽기 연습</title>
+<meta name="description" content="같은 사건이 매체에 따라 어떻게 다르게 보도되는지 직접 해 보며 익히는 웹앱 네 개." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="뉴스 읽기 연습" />
+<meta property="og:description" content="같은 사건이 매체에 따라 어떻게 다르게 보도되는지 직접 해 보며 익히는 웹앱 네 개." />
+<meta property="og:image" content="https://sexypoo.github.io/news-reading-practice/01-framing-game/og.png" />
+<meta property="og:url" content="https://sexypoo.github.io/news-reading-practice/" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+:root { --paper:#fff; --ink:#000; --ink-2:#6b6b6b; --ink-3:#a3a3a3; --rule:#ebebeb; --hl:#ffe45c;
+  --font:"Pretendard Variable","Pretendard","Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;
+  --space:clamp(88px,12vw,160px); color-scheme:light; }
+@media (prefers-color-scheme: dark) { :root { --paper:#121212; --ink:#fff; --ink-2:#a0a0a0; --ink-3:#6a6a6a; --rule:#2a2a2a; color-scheme:dark; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--font); font-size:17px; line-height:1.75; letter-spacing:-.005em; -webkit-font-smoothing:antialiased; word-break:keep-all; }
+.page { max-width:1200px; margin:0 auto; padding:0 max(24px, env(safe-area-inset-left,0px)); }
+h1,h2,p { margin:0; }
+a { color:inherit; }
+:focus-visible { outline:2px solid var(--ink); outline-offset:4px; border-radius:4px; }
+.top { padding-block:28px; font-size:15px; font-weight:700; }
+.row { display:grid; grid-template-columns:3fr 9fr; gap:0 48px; padding-top:var(--space); }
+.row > .name { font-size:15px; font-weight:600; color:var(--ink-2); padding-top:.45em; }
+h1 { font-size:clamp(34px,5.6vw,64px); font-weight:700; line-height:1.2; letter-spacing:-.035em; max-width:13em; text-wrap:balance; }
+mark { background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88% / 100% 42%; color:inherit; }
+@media (prefers-color-scheme: dark) { mark { background-size:100% 100%; background-position:0 50%; color:#000; } }
+.intro { margin-top:32px; font-size:20px; color:var(--ink-2); max-width:34em; line-height:1.65; }
+.apps { list-style:none; margin:0; padding:0; }
+.apps li { border-top:1px solid var(--rule); }
+.apps li:last-child { border-bottom:1px solid var(--rule); }
+.apps a { display:grid; grid-template-columns:3em 1fr; gap:4px 24px; padding-block:32px; text-decoration:none; }
+.apps .n { font-size:15px; color:var(--ink-3); font-variant-numeric:tabular-nums; padding-top:.35em; }
+.apps h2 { font-size:clamp(24px,3vw,32px); font-weight:700; letter-spacing:-.025em; line-height:1.3; }
+.apps a:hover h2 { text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:2px; }
+.apps p { grid-column:2; color:var(--ink-2); max-width:36em; }
+.text p + p { margin-top:16px; }
+.text { max-width:36em; color:var(--ink-2); }
+.end { padding-block:var(--space) 64px; font-size:14px; color:var(--ink-3); }
+@media (max-width:760px) { .row { grid-template-columns:1fr; gap:20px; } .apps a { grid-template-columns:1fr; } .apps p { grid-column:1; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="top">뉴스 읽기 연습</header>
+  <main>
+    <section class="row">
+      <p class="name">소개</p>
+      <div>
+        <h1>같은 사건도 <mark>누가 쓰느냐에 따라</mark> 다르게 읽힙니다</h1>
+        <p class="intro">한국 정치 뉴스를 실제 헤드라인과 실제 보도 데이터로 다시 읽어 보는 웹앱 네 개입니다. 네 앱은 같은 언론사 성향 기준을 씁니다.</p>
+      </div>
+    </section>
+    <section class="row" aria-labelledby="apps-title">
+      <p class="name" id="apps-title">앱</p>
+      <ul class="apps">
+        <li><a href="01-framing-game/"><span class="n">1</span><h2>프레이밍 게임</h2><p>같은 사건을 다룬 실제 헤드라인 두 개를 보고, 어느 매체의 제목인지와 어떤 단어가 결론을 바꾸는지 찾습니다.</p></a></li>
+        <li><a href="02-coverage-compare/"><span class="n">2</span><h2>보도 비교</h2><p>언론사 RSS를 하루 두 번 모아 사건별로 묶고, 어떤 성향의 매체가 보도했고 어디가 보도하지 않았는지 보여 줍니다.</p></a></li>
+        <li><a href="03-news-diet/"><span class="n">3</span><h2>뉴스 식단</h2><p>자주 보는 매체를 고르면 내 뉴스 소비가 어느 쪽에 몰려 있는지 진단합니다. 응답은 브라우저 밖으로 나가지 않습니다.</p></a></li>
+        <li><a href="04-filter-bubble/"><span class="n">4</span><h2>필터버블</h2><p>가상의 영상 피드에서 클릭을 이어 갈 때 추천이 한쪽으로 좁혀지는 과정을 체험합니다.</p></a></li>
+      </ul>
+    </section>
+    <section class="row" aria-labelledby="method-title">
+      <p class="name" id="method-title">기준</p>
+      <div class="text">
+        <p>언론사 성향은 진보, 중도, 보수의 세 단계로만 나눕니다. 신문, 통신, 인터넷 매체는 빅카인즈와 언더스코어의 전문가 설문(2021–22)을, 방송은 한국갤럽 「한국인이 즐겨보는 뉴스 채널」 최신 차수의 시청자 구성을 따릅니다. 출처가 없는 매체는 분류하지 않습니다.</p>
+        <p>기사 본문은 저장하거나 보여 주지 않고 제목, 언론사, 날짜, 원문 링크만 씁니다. 코드와 기준은 <a href="https://github.com/sexypoo/news-reading-practice">GitHub 저장소</a>에 있습니다.</p>
+      </div>
+    </section>
+  </main>
+  <p class="end">기사 제목의 권리는 각 언론사에, 조사 수치의 권리는 각 조사 기관에 있습니다.</p>
+</div>
+</body>
+</html>

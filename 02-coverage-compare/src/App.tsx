@@ -18,6 +18,9 @@ const OUTLETS = LEANS.outlets;
 type Filter = "all" | "blindL" | "blindR";
 type EventRow = { ev: StoryEvent; t: Tally };
 
+// 서버 함수가 없는 정적 배포(GitHub Pages)에서는 VITE_NO_API=1로 빌드해 "최신 묶음 받기"를 숨긴다.
+const HAS_API = import.meta.env.VITE_NO_API !== "1";
+
 export default function App() {
   const [data, setData] = useState<EventsFile>(snapshot as EventsFile);
   const [live, setLive] = useState<"idle" | "loading" | "live" | "error">("idle");
@@ -182,13 +185,19 @@ export default function App() {
             <span>기사 {data.articleCount}건</span>
             <span>사건 {data.events.length}개</span>
           </p>
-          <div className="actions">
-            <button className="btn primary" onClick={fetchLatest} disabled={live === "loading"}>
-              {live === "loading" ? "받는 중" : "서버에서 최신 묶음 받기"}
-            </button>
-          </div>
-          <p className="note actions-note">서버는 언론사 RSS를 다시 받아 사건을 묶고, 같은 결과를 30분 동안 저장해 둡니다. 30분 안에 다시 누르면 저장된 묶음이 옵니다.</p>
-          {live === "error" && <p className="note bad" role="status">서버 함수(/api/events)에 연결하지 못해 스냅샷을 그대로 보여 줍니다. 배포 환경에서만 동작해요.</p>}
+          {HAS_API ? (
+            <>
+              <div className="actions">
+                <button className="btn primary" onClick={fetchLatest} disabled={live === "loading"}>
+                  {live === "loading" ? "받는 중" : "서버에서 최신 묶음 받기"}
+                </button>
+              </div>
+              <p className="note actions-note">서버는 언론사 RSS를 다시 받아 사건을 묶고, 같은 결과를 30분 동안 저장해 둡니다. 30분 안에 다시 누르면 저장된 묶음이 옵니다.</p>
+              {live === "error" && <p className="note bad" role="status">서버 함수(/api/events)에 연결하지 못해 스냅샷을 그대로 보여 줍니다. 배포 환경에서만 동작해요.</p>}
+            </>
+          ) : (
+            <p className="note actions-note">스냅샷은 하루 두 번(오전 7시, 오후 7시) 언론사 RSS를 자동으로 다시 모아 새로 만듭니다.</p>
+          )}
         </Row>
 
         <Method data={data} outlets={outlets} leans={LEANS} />
