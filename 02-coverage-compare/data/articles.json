@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:26:57.077Z",
+ "updatedAt": "2026-12-20T00:53:21.830Z",
  "feeds": [
   {
    "outletId": "chosun",
@@ -59,7 +59,7 @@
    "outletId": "newsis",
    "url": "https://newsis.com/RSS/politics.xml",
    "ok": true,
-   "items": 94
+   "items": 100
   },
   {
    "outletId": "sbs",
@@ -71,13 +71,13 @@
    "outletId": "jtbc",
    "url": "https://news-ex.jtbc.co.kr/v1/get/rss/section/politics",
    "ok": true,
-   "items": 26
+   "items": 18
   },
   {
    "outletId": "mbc",
    "url": "https://imnews.imbc.com/news/2026/politics/",
    "ok": true,
-   "items": 135
+   "items": 85
   },
   {
    "outletId": "yonhaptv",
@@ -106,8 +106,9 @@
   {
    "outletId": "pressian",
    "url": "https://www.pressian.com/api/v3/site/rss/section/65",
-   "ok": true,
-   "items": 25
+   "ok": false,
+   "items": 0,
+   "error": "fetch failed"
   },
   {
    "outletId": "mediatoday",
@@ -145,12 +146,12 @@
    "source": "rss"
   },
   {
-   "id": "169eyb5",
+   "id": "1734ej8",
    "outletId": "chosun",
-   "title": "한미 정상, 18일 회담… 원잠·핵연료 농축 등 논의",
-   "link": "https://www.chosun.com/politics/politics_general/2026/12/18/MBICLPQZ4NAPXNGSVEYB3R7UZM/",
-   "publishedAt": "2026-12-16T15:45:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
+   "title": "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
+   "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/20/P62N4BEGEBGHROIJLKBR65QGEQ/",
+   "publishedAt": "2026-12-19T20:30:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -244,6 +245,15 @@
    "source": "rss"
   },
   {
+   "id": "1f4z5j8",
+   "outletId": "chosun",
+   "title": "대법원장 탄핵 역풍... 김민석부터 위태롭다",
+   "link": "https://www.chosun.com/politics/2026/12/20/QP7NSEM7J5GPLJATUU6UD4A5YI/",
+   "publishedAt": "2026-12-19T20:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1fr38ee",
    "outletId": "chosun",
    "title": "與권칠승 한은 이전 반발에 “‘행동하는 양심’과 무슨 연관? 어이없다”",
@@ -259,6 +269,15 @@
    "link": "https://www.chosun.com/politics/politics_general/2026/12/18/UXVOZSGJUBG4DAIMCM3ZGFFATU/",
    "publishedAt": "2026-12-18T03:38:23.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1hhohn6",
+   "outletId": "chosun",
+   "title": "화환으로 뒤덮인 美 국립묘지… 참전용사들, 크리스마스가 외롭지 않다",
+   "link": "https://www.chosun.com/international/us/2026/12/20/E7GJ6PY53ZHD3KVESO7CM2FWJI/",
+   "publishedAt": "2026-12-19T20:57:07.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -280,21 +299,21 @@
    "source": "rss"
   },
   {
-   "id": "1kzjcgs",
-   "outletId": "chosun",
-   "title": "‘줄기 흔들면 꽃 못 피워’… 봉욱 전 수석이 말한 검찰개혁",
-   "link": "https://www.chosun.com/politics/politics_general/2026/12/17/C7LC2WIESZHDXOOKKXQEBVUWCI/",
-   "publishedAt": "2026-12-17T00:15:55.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "1md2b1l",
    "outletId": "chosun",
    "title": "유시민은 오웰, 李대통령은 톨킨, 친명 의원은 베버… 정치 난맥 속 소환되는 고전들",
    "link": "https://www.chosun.com/politics/assembly/2026/12/17/4SPBGOAU4JCK3K35OTPPNDZTSE/",
    "publishedAt": "2026-12-17T03:53:37.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1mfpp8p",
+   "outletId": "chosun",
+   "title": "김정은, 2일차 전원회의서 ‘중요 연설’... “투쟁 지침 명시”",
+   "link": "https://www.chosun.com/politics/north_korea/2026/12/20/CHEYTDI3KZEDRAFYAFRB7W5XNA/",
+   "publishedAt": "2026-12-20T00:33:24.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -321,15 +340,6 @@
    "title": "與 청년 논객, 고대 학생총회 등장한 햄버거에 “간식으로 민주주의 매수”",
    "link": "https://www.chosun.com/politics/politics_general/2026/12/18/KUVWHDIUUBDGTBKYZPPBKWF6BM/",
    "publishedAt": "2026-12-18T07:53:21.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
-   "id": "1o0sk1v",
-   "outletId": "chosun",
-   "title": "평일 반나절 골프장에서 보낸 트럼프… 한미 ‘골프 회동’ 기대감 상승",
-   "link": "https://www.chosun.com/international/us/2026/12/17/S7VLQPJFOZFCTNHKKQ3CKOXTLA/",
-   "publishedAt": "2026-12-16T20:19:36.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
@@ -361,15 +371,6 @@
    "source": "rss"
   },
   {
-   "id": "1q6qf26",
-   "outletId": "chosun",
-   "title": "김민석 “‘曺 탄핵’, 분위기 형성 차원 아니다”…정청래 비판",
-   "link": "https://www.chosun.com/politics/assembly/2026/12/17/ACH7TIXUCFE7DBYCAZOE6VEU7U/",
-   "publishedAt": "2026-12-17T00:07:12.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "1qkmhaj",
    "outletId": "chosun",
    "title": "김민석, 曺 탄핵 책임론에 “당대표는 당 모든 일에 책임”",
@@ -394,15 +395,6 @@
    "link": "https://www.chosun.com/politics/blue_house/2026/12/19/YJPRUAAACFHUBA65UELHIHB254/",
    "publishedAt": "2026-12-18T15:39:00.000Z",
    "seenAt": "2026-12-18T16:10:36.873Z",
-   "source": "rss"
-  },
-  {
-   "id": "1sh8d4v",
-   "outletId": "chosun",
-   "title": "李대통령, 임웅순 외교장관 임명안 재가... 靑 “한미 정상회담 대비”",
-   "link": "https://www.chosun.com/politics/politics_general/2026/12/17/IGOUWOPPVJCVPL4TIQ5QRZAUE4/",
-   "publishedAt": "2026-12-16T22:04:33.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
   {
@@ -496,33 +488,6 @@
    "source": "rss"
   },
   {
-   "id": "58zs5w",
-   "outletId": "chosun",
-   "title": "李대통령, 시진핑과 G20서 별도 회동",
-   "link": "https://www.chosun.com/politics/blue_house/2026/12/17/5PONSKZEWNDYTGYXCJD6Z7OBEI/",
-   "publishedAt": "2026-12-16T15:45:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
-   "id": "5k2uk",
-   "outletId": "chosun",
-   "title": "트럼프, G20 회의 중간에 “이쯤에서 끝”… 李대통령, 준비한 발언 못해",
-   "link": "https://www.chosun.com/politics/blue_house/2026/12/18/3QZSAADWD5GYTMQC6QTC3TKA64/",
-   "publishedAt": "2026-12-16T15:44:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
-   "id": "60vpd8",
-   "outletId": "chosun",
-   "title": "한준호로 무너진 민심, 집값과 주가로 잡겠다는 여권",
-   "link": "https://www.chosun.com/politics/2026/12/17/EB3U3JWKFVA4TDWYYLYKE5HJ44/",
-   "publishedAt": "2026-12-17T00:29:31.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "6qdzn6",
    "outletId": "chosun",
    "title": "“민심 이긴 정권 없어” 원조 친명도 한준호 임명 비판",
@@ -586,15 +551,6 @@
    "source": "rss"
   },
   {
-   "id": "cfnp9u",
-   "outletId": "chosun",
-   "title": "김정은 6일 연속 공개 행보… 군수 공장 현지 지도",
-   "link": "https://www.chosun.com/politics/north_korea/2026/12/17/TKWMZKQ4LNBGJKYS77Q56TOOAA/",
-   "publishedAt": "2026-12-16T23:14:05.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "cyhy79",
    "outletId": "chosun",
    "title": "[단독] 지지율 ‘2’자 나오자… 與 “전국민 현금 지원 검토”",
@@ -609,15 +565,6 @@
    "title": "李 지지율 취임 후 최저 31%…국힘 33% 민주 32% ‘첫 역전’ [한국갤럽]",
    "link": "https://www.chosun.com/politics/assembly/2026/12/18/UJJ2BM7IEJCFXDNNSSIHWB4TBQ/",
    "publishedAt": "2026-12-18T01:25:56.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
-   "id": "d4zm7q",
-   "outletId": "chosun",
-   "title": "같은 날 탄핵과 면직… 조희대·박상용 살아 돌아올 수 있을까",
-   "link": "https://www.chosun.com/politics/2026/12/17/7TYRN37ZXFBVTOA6YK5P4B7ORY/",
-   "publishedAt": "2026-12-16T18:00:00.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
@@ -637,15 +584,6 @@
    "link": "https://www.chosun.com/international/us/2026/12/20/7JN6YYCORVA4BMWELZ35B4QUTA/",
    "publishedAt": "2026-12-19T15:19:40.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
-   "source": "rss"
-  },
-  {
-   "id": "e4uebc",
-   "outletId": "chosun",
-   "title": "순방 중인 李대통령, 강금실·임웅순·홍익표도 임명 강행 수순",
-   "link": "https://www.chosun.com/politics/politics_general/2026/12/17/WUX2RE4355AXNOI2WBKXZZMHTU/",
-   "publishedAt": "2026-12-16T15:44:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
   {
@@ -748,15 +686,6 @@
    "source": "rss"
   },
   {
-   "id": "nloxql",
-   "outletId": "chosun",
-   "title": "[단독] 北이 미사일 쏠 때도 오물 풍선 보낼 때도… 김규하, 골프장 갔다",
-   "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/17/BM3NI5OHDZG43M2PFGIMP42UZU/",
-   "publishedAt": "2026-12-16T20:00:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "oklsw3",
    "outletId": "chosun",
    "title": "민주당 대학생委 전 간부 ‘반탄’ 시국선언... “징계 각오했다”",
@@ -802,21 +731,21 @@
    "source": "rss"
   },
   {
+   "id": "w3sxye",
+   "outletId": "chosun",
+   "title": "자식뻘 MZ에 경고장 받고도 부끄러움 모르는 운동권黨",
+   "link": "https://www.chosun.com/politics/politics_general/2026/12/20/AQ4IHEQNNNCN7GGSCHTDMJIXKY/",
+   "publishedAt": "2026-12-19T18:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "wvu8ek",
    "outletId": "chosun",
    "title": "조국 “국민배당 100만원 줘도 국민들 민주당 안 찍어…돈 받고 욕할 것”",
    "link": "https://www.chosun.com/politics/politics_general/2026/12/19/OVR6YQVND5BHJF2S5FVIJ2CVZM/",
    "publishedAt": "2026-12-19T09:07:57.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
-   "source": "rss"
-  },
-  {
-   "id": "yv09gb",
-   "outletId": "chosun",
-   "title": "정청래 “조희대 탄핵, 인용 안돼도 당 분위기 일신하는데 좋아”",
-   "link": "https://www.chosun.com/politics/politics_general/2026/12/17/DXEKSAEVKRH5VL4B5G62VW2JEM/",
-   "publishedAt": "2026-12-16T15:44:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
   {
@@ -970,6 +899,15 @@
    "link": "https://www.donga.com/news/Inter/article/all/20261219/135229954/1",
    "publishedAt": "2026-12-19T02:26:00.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "1atyth",
+   "outletId": "donga",
+   "title": "北 김정은, ‘연말 전원회의’ 2일차 회의서 연설…세부 내용은 비공개",
+   "link": "https://www.donga.com/news/Politics/article/all/20261220/135230509/1",
+   "publishedAt": "2026-12-19T22:22:38.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -1495,6 +1433,15 @@
    "source": "rss"
   },
   {
+   "id": "hbke3n",
+   "outletId": "donga",
+   "title": "러시아 앞바다에서 생존한 탈북민… 북한 인권 산증인 되다[주성하의 북에서 온 이웃]",
+   "link": "https://www.donga.com/news/Politics/article/all/20261215/135170861/1",
+   "publishedAt": "2026-12-20T00:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "hujs7h",
    "outletId": "donga",
    "title": "李, 핵잠-원자력 협의 가속 당부…트럼프는 무역적자 부각",
@@ -1796,6 +1743,16 @@
    "publishedAt": "2026-12-17T15:00:00.000Z",
    "dateOnly": true,
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1pl68ah",
+   "outletId": "hani",
+   "title": "핵잠·전작권 ‘속도’ 공감했지만…트럼프 ‘무역적자’ 새 청구서 내밀었다",
+   "link": "https://www.hani.co.kr/arti/politics/bluehouse/1292751.html",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -2145,6 +2102,15 @@
    "link": "https://www.hankyung.com/article/2026121999407",
    "publishedAt": "2026-12-18T22:34:12.000Z",
    "seenAt": "2026-12-19T01:14:34.547Z",
+   "source": "rss"
+  },
+  {
+   "id": "1bga5xu",
+   "outletId": "hankyung",
+   "title": "'정부 심판론' 반사이익 못 챙겼다…국민의힘 외면한 중도층",
+   "link": "https://www.hankyung.com/article/2026122006387",
+   "publishedAt": "2026-12-19T23:02:20.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -2559,6 +2525,15 @@
    "link": "https://www.hankyung.com/article/202612175725i",
    "publishedAt": "2026-12-17T01:55:46.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "jfpgro",
+   "outletId": "hankyung",
+   "title": "\"국회의원님 갑질 기가차\"…성추행·외모 평가에 폭언까지",
+   "link": "https://www.hankyung.com/article/2026122007067",
+   "publishedAt": "2026-12-20T00:10:39.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -3507,6 +3482,15 @@
    "source": "rss"
   },
   {
+   "id": "t5ypk8",
+   "outletId": "jtbc",
+   "title": "김용민 \"12·3 내란 성공했다면…전국 법관 모두 범죄자\"",
+   "link": "https://news.jtbc.co.kr/article/NB12333865",
+   "publishedAt": "2026-12-19T23:45:18.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "tfd6nl",
    "outletId": "jtbc",
    "title": "\"이런 상황에선 관계 유지 어렵다\"…실시간으로 한국 압박한 트럼프 [현장영상]",
@@ -3549,6 +3533,15 @@
    "link": "https://news.jtbc.co.kr/article/NB12333832",
    "publishedAt": "2026-12-19T06:34:26.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "utwbq2",
+   "outletId": "jtbc",
+   "title": "김태규 \"대통령 두 번 잡아먹은 헌재\"…사법독립 외치며 \"압박하라\"는 국힘",
+   "link": "https://news.jtbc.co.kr/article/NB12333863",
+   "publishedAt": "2026-12-19T15:38:31.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -3696,24 +3689,6 @@
    "source": "rss"
   },
   {
-   "id": "1fbooj6",
-   "outletId": "khan",
-   "title": "김영진, 최저 국정 지지율에 “민심과 맞서 싸워 성공한 정권 없어…엄중히 받아들이고 반성해야”",
-   "link": "https://www.khan.co.kr/article/202612170852001/",
-   "publishedAt": "2026-12-16T23:52:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
-   "id": "1igeafq",
-   "outletId": "khan",
-   "title": "‘825조 예산·K보너스’로 국면전환 노리는 여당…당내에서도 “얄팍한 수” 비판",
-   "link": "https://www.khan.co.kr/article/202612170600071/",
-   "publishedAt": "2026-12-16T21:00:07.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "1kjbnx7",
    "outletId": "khan",
    "title": "8시30분→10시30분→자정→될 때까지···우여곡절끝 열린 고려대 학생총회",
@@ -3765,15 +3740,6 @@
    "link": "https://www.khan.co.kr/article/202612191604001/",
    "publishedAt": "2026-12-19T07:04:00.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
-   "source": "rss"
-  },
-  {
-   "id": "1ncm641",
-   "outletId": "khan",
-   "title": "김민석, 조희대 탄핵소추에 “다른 정무적 의미 없어…당 주요 스피커, 말할 때 신중해야”",
-   "link": "https://www.khan.co.kr/article/202612170747001/",
-   "publishedAt": "2026-12-16T22:47:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
   {
@@ -3840,15 +3806,6 @@
    "source": "rss"
   },
   {
-   "id": "72xosw",
-   "outletId": "khan",
-   "title": "이 대통령, 임웅순 외교장관 임명안 초고속 재가···“한·미 정상회담 참석 위해”",
-   "link": "https://www.khan.co.kr/article/202612170700001/",
-   "publishedAt": "2026-12-16T22:00:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "9iextx",
    "outletId": "khan",
    "title": "장동혁 “‘당게 사건’ 동일 IP에 한동훈 가족 외 3명 더 팀으로 움직여…글 쓴 한동훈은 70년대생”",
@@ -3903,12 +3860,12 @@
    "source": "rss"
   },
   {
-   "id": "ffw1kj",
+   "id": "fq1vig",
    "outletId": "khan",
-   "title": "[반도 앨리스] 한한령 해제 온기 도는데 ‘중풍’ 공세···공직 후보자에 프레임 씌우는 국힘",
-   "link": "https://www.khan.co.kr/article/202612170600041/",
-   "publishedAt": "2026-12-16T21:00:04.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
+   "title": "귀여운 다람쥐가 무장한 채 비밀 무기고 습격…미사일·총격전 가득한 북한 어린이 만화[반도앨리스]",
+   "link": "https://www.khan.co.kr/article/202612200801001/",
+   "publishedAt": "2026-12-19T23:01:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -3918,15 +3875,6 @@
    "link": "https://www.khan.co.kr/article/202612191828001/",
    "publishedAt": "2026-12-19T09:28:00.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
-   "source": "rss"
-  },
-  {
-   "id": "i9qnpl",
-   "outletId": "khan",
-   "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”",
-   "link": "https://www.khan.co.kr/article/202612170105001/",
-   "publishedAt": "2026-12-16T16:05:00.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
    "source": "rss"
   },
   {
@@ -4398,15 +4346,6 @@
    "source": "rss"
   },
   {
-   "id": "1toceok",
-   "outletId": "kmib",
-   "title": "李대통령, 임웅순 외교장관 임명안 재가⋯한미회담 참석할 듯",
-   "link": "https://www.kmib.co.kr/article/20261217500029",
-   "publishedAt": "2026-12-16T22:02:23.000Z",
-   "seenAt": "2026-12-18T08:59:36.476Z",
-   "source": "rss"
-  },
-  {
    "id": "1va0soe",
    "outletId": "kmib",
    "title": "민주당, ‘탄핵 반대 50만 서명’ 주진우에 “검증되지 않은 숫자”",
@@ -4852,6 +4791,16 @@
    "source": "rss"
   },
   {
+   "id": "154dwa1",
+   "outletId": "mbc",
+   "title": "지지율 하락에 '자성론' 분출‥야당은 '장외 압박'",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001838_37012.html",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "17dlf4k",
    "outletId": "mbc",
    "title": "국힘 \"내 편이면 민주화, 반대하면 극우? 민주당 이중잣대\"",
@@ -5109,6 +5058,16 @@
    "publishedAt": "2026-12-17T15:00:00.000Z",
    "dateOnly": true,
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1rbzg76",
+   "outletId": "mbc",
+   "title": "\"핵잠 추진 동력 확보\"‥이 대통령 오늘 귀국길",
+   "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10001837_37012.html",
+   "publishedAt": "2026-12-19T15:00:00.000Z",
+   "dateOnly": true,
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -6371,6 +6330,15 @@
    "source": "rss"
   },
   {
+   "id": "10z4tl0",
+   "outletId": "newsis",
+   "title": "北 김정은, 당 전원회의 이틀째 '중요연설'…\"국가발전 고조\"",
+   "link": "https://www.newsis.com/view/NISX20261220_0003916153",
+   "publishedAt": "2026-12-19T22:42:06.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "11nqdoi",
    "outletId": "newsis",
    "title": "與 권칠승 \"한은 지방 이전이 '행동하는 양심'과 무슨 연관\"",
@@ -6521,6 +6489,15 @@
    "link": "https://www.newsis.com/view/NISX20261219_0003915942",
    "publishedAt": "2026-12-19T03:35:01.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "1ascsvw",
+   "outletId": "newsis",
+   "title": "美 가뜩이나 미온적인데…日 핵잠 검토에 韓 불똥 우려",
+   "link": "https://www.newsis.com/view/NISX20261219_0003915945",
+   "publishedAt": "2026-12-19T21:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -7019,12 +6996,30 @@
    "source": "rss"
   },
   {
+   "id": "1mdrqcz",
+   "outletId": "newsis",
+   "title": "조희대 측, '조기 각하' 힘 준 답변서 마무리 수순…담길 내용은",
+   "link": "https://www.newsis.com/view/NISX20261219_0003916084",
+   "publishedAt": "2026-12-19T22:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1mra3ul",
    "outletId": "newsis",
    "title": "고대생 2166명 '탄핵 규탄'…이병태 \"이재명 정권은 사실상 끝났다\"",
    "link": "https://www.newsis.com/view/NISX20261219_0003915890",
    "publishedAt": "2026-12-19T04:51:00.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "1mtvjc6",
+   "outletId": "newsis",
+   "title": "조희대 탄핵 후폭풍에 정국 냉각…연말 민생법안 처리도 비상",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915643",
+   "publishedAt": "2026-12-19T21:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -7043,6 +7038,15 @@
    "link": "https://www.newsis.com/view/NISX20261218_0003915642",
    "publishedAt": "2026-12-18T09:27:22.000Z",
    "seenAt": "2026-12-18T16:10:36.873Z",
+   "source": "rss"
+  },
+  {
+   "id": "1n7a3zo",
+   "outletId": "newsis",
+   "title": "'22년 민의의 전당' 옛 광주시의회 본회의장 활용법 이견 분분",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915560",
+   "publishedAt": "2026-12-20T00:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -7097,6 +7101,15 @@
    "link": "https://www.newsis.com/view/NISX20261218_0003915649",
    "publishedAt": "2026-12-18T09:27:48.000Z",
    "seenAt": "2026-12-18T16:10:36.873Z",
+   "source": "rss"
+  },
+  {
+   "id": "1olb9yi",
+   "outletId": "newsis",
+   "title": "여성운동가부터 평론가까지…역대 女 문체부 장관 주목",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915571",
+   "publishedAt": "2026-12-19T21:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -7322,6 +7335,24 @@
    "link": "https://www.newsis.com/view/NISX20261218_0003914698",
    "publishedAt": "2026-12-18T01:50:36.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1uy47hy",
+   "outletId": "newsis",
+   "title": "국힘 \"한미정상회담, '마러라고 참사'…얻는 것 없는 전형적 호구외교\"",
+   "link": "https://www.newsis.com/view/NISX20261220_0003916177",
+   "publishedAt": "2026-12-19T23:56:44.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
+   "id": "1ww7qcp",
+   "outletId": "newsis",
+   "title": "홍준표 \"대학가 분노, '정권 타도 투쟁'으로 번질 수도\"",
+   "link": "https://www.newsis.com/view/NISX20261220_0003916198",
+   "publishedAt": "2026-12-20T00:15:28.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -7586,6 +7617,15 @@
    "source": "rss"
   },
   {
+   "id": "f0vgyn",
+   "outletId": "newsis",
+   "title": "국힘, 이번주 '한동훈 징계' 분수령…대여투쟁 속 내홍 불가피",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915473",
+   "publishedAt": "2026-12-19T21:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "f334h0",
    "outletId": "newsis",
    "title": "경기도, ‘군유휴지 활용·지원’ 5개년 계획 수립 추진",
@@ -7637,6 +7677,15 @@
    "link": "https://www.newsis.com/view/NISX20261219_0003915961",
    "publishedAt": "2026-12-19T09:27:00.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "fpttsq",
+   "outletId": "newsis",
+   "title": "한준호 직무회피 '초읽기'…장관 권한 어디까지 제한되나",
+   "link": "https://www.newsis.com/view/NISX20261219_0003915929",
+   "publishedAt": "2026-12-19T23:01:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -8153,6 +8202,15 @@
    "source": "rss"
   },
   {
+   "id": "satsjb",
+   "outletId": "newsis",
+   "title": "\"1200억 부족\" 예비군훈련장 국가 주도 이전 촉구",
+   "link": "https://www.newsis.com/view/NISX20261218_0003915675",
+   "publishedAt": "2026-12-19T23:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "sfabjo",
    "outletId": "newsis",
    "title": "한동훈 \"저질 민주주의에 민주공화국 헌정 체계 무너져\"",
@@ -8186,6 +8244,15 @@
    "link": "https://www.newsis.com/view/NISX20261219_0003916051",
    "publishedAt": "2026-12-19T09:09:08.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "tbeyd1",
+   "outletId": "newsis",
+   "title": "[오늘의 주요일정]정치(12월20일 일요일)",
+   "link": "https://www.newsis.com/view/NISX20261219_0003916103",
+   "publishedAt": "2026-12-19T20:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -8675,15 +8742,6 @@
    "source": "rss"
   },
   {
-   "id": "1n9b880",
-   "outletId": "pressian",
-   "title": "트럼프 \"시 주석과 북한 문제 매우 짧게 대화…최첨단 반도체 아니면 기꺼이 中에 판매\"",
-   "link": "https://www.pressian.com/pages/articles/2026121707570242890",
-   "publishedAt": "2026-12-16T23:05:29.000Z",
-   "seenAt": "2026-12-19T01:14:34.547Z",
-   "source": "rss"
-  },
-  {
    "id": "e959lg",
    "outletId": "pressian",
    "title": "네타냐후 물러나도 여전한 이스라엘…유엔 평화유지군 시설 포격으로 4명 숨져",
@@ -8807,6 +8865,15 @@
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899155",
    "publishedAt": "2026-12-18T01:30:00.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "15nq7t",
+   "outletId": "sbs",
+   "title": "국힘 \"한미 정상회담, '마러라고 참사'이자 '호구 외교'\"",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901270",
+   "publishedAt": "2026-12-20T00:39:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -9032,6 +9099,15 @@
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898814",
    "publishedAt": "2026-12-17T23:11:00.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "5zray4",
+   "outletId": "sbs",
+   "title": "국힘, 장외 여론전 고삐…민주, 호남 민심 다잡기",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901134",
+   "publishedAt": "2026-12-19T22:14:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -9359,6 +9435,15 @@
    "source": "rss"
   },
   {
+   "id": "130xxj6",
+   "outletId": "segye",
+   "title": "드론 막고 AI 품는 장갑차…K-21·레드백의 진화 [박수찬의 軍]",
+   "link": "https://www.segye.com/newsView/20261218510658",
+   "publishedAt": "2026-12-19T23:30:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "14pdfi5",
    "outletId": "segye",
    "title": "김민석 “국민의힘, 뻔뻔하기 그지없어… 사죄해도 모자랄 판”",
@@ -9512,6 +9597,15 @@
    "source": "rss"
   },
   {
+   "id": "1nq8gr4",
+   "outletId": "segye",
+   "title": "조국만 35일 만에 물러난 게 아니었다… 한준호가 내건 ‘100일’은 어떻게 흘러갈까",
+   "link": "https://www.segye.com/newsView/20261218510300",
+   "publishedAt": "2026-12-20T00:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1p6akoo",
    "outletId": "segye",
    "title": "‘골프 회동’ 묻자 李 보며 “부인이 잘 친다던데”…트럼프, 김혜경 여사 실력 언급까지",
@@ -9554,6 +9648,15 @@
    "link": "https://www.segye.com/newsView/20261218512132",
    "publishedAt": "2026-12-18T07:37:40.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1tgm4z",
+   "outletId": "segye",
+   "title": "“당 주류와 다른 얘기하면 정치적 생명 끊는 일”… 청년정치의 현주소",
+   "link": "https://www.segye.com/newsView/20261219505900",
+   "publishedAt": "2026-12-19T09:10:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -9737,12 +9840,30 @@
    "source": "rss"
   },
   {
+   "id": "qx7k72",
+   "outletId": "segye",
+   "title": "美 경제안보 외교 이끈 헬버그 떠난다…김진아 2차관과 긴밀한 물밑 협의",
+   "link": "https://www.segye.com/newsView/20261219506278",
+   "publishedAt": "2026-12-19T10:43:47.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "tz2mli",
    "outletId": "segye",
    "title": "한동훈, ‘연내 복당’ 무산돼도 당권 도전 가능할까… 황교안·오세훈 때는 예외 적용",
    "link": "https://www.segye.com/newsView/20261218510557",
    "publishedAt": "2026-12-19T05:30:00.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "ucyu6j",
+   "outletId": "segye",
+   "title": "신라금관 이어 ‘황금 골프채’… 마러라고 한·미 정상회담 위해 트럼프 맞춤 선물 준비한 李",
+   "link": "https://www.segye.com/newsView/20261219505478",
+   "publishedAt": "2026-12-19T08:40:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -10070,6 +10191,15 @@
    "source": "rss"
   },
   {
+   "id": "1cp2pbs",
+   "outletId": "tvchosun",
+   "title": "민주당에 등 돌린 중도층, 국민의힘으로는 가지 않았다…중도층 지지율 24%",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090001.html",
+   "publishedAt": "2026-12-19T21:14:36.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1crktfq",
    "outletId": "tvchosun",
    "title": "與 조계원 \"'모두의 AI', 진보와 보수 가르는 도구 아냐\"",
@@ -10148,6 +10278,15 @@
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990057.html",
    "publishedAt": "2026-12-19T05:27:31.000Z",
    "seenAt": "2026-12-19T15:26:57.077Z",
+   "source": "rss"
+  },
+  {
+   "id": "1k9oib7",
+   "outletId": "tvchosun",
+   "title": "李에게 \"골프보다 비즈니스\"라던 트럼프, 회담 전날 다음날 라운딩",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090006.html",
+   "publishedAt": "2026-12-19T21:28:55.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -10304,6 +10443,15 @@
    "source": "rss"
   },
   {
+   "id": "bxkphi",
+   "outletId": "tvchosun",
+   "title": "李대통령의 트럼프 맞춤 선물세트…국산 골프공, 황금 골프채에 신라 금관",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090007.html",
+   "publishedAt": "2026-12-19T21:35:41.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "c94ebb",
    "outletId": "tvchosun",
    "title": "'총선 野 다수 당선' 54%, 與는 31%…정당 지지율도 '희비'",
@@ -10328,6 +10476,24 @@
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890166.html",
    "publishedAt": "2026-12-18T04:38:51.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "g031an",
+   "outletId": "tvchosun",
+   "title": "법인이 내야 할 교직원 연금·보험료…학생 등록금으로 메우는 사립대",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090002.html",
+   "publishedAt": "2026-12-19T21:17:01.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
+   "id": "g146f1",
+   "outletId": "tvchosun",
+   "title": "尹변호인 \"고대 총회, 선물 같다\"…고대생들은 \"尹·국회 모두 위헌\"",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090008.html",
+   "publishedAt": "2026-12-19T21:47:52.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -10493,12 +10659,30 @@
    "source": "rss"
   },
   {
+   "id": "vz2eya",
+   "outletId": "tvchosun",
+   "title": "전국 흐리고 동부 지역 비·눈…강원 남부 산지 30㎝ 이상 폭설",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090003.html",
+   "publishedAt": "2026-12-19T21:19:29.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "w0q6qq",
    "outletId": "tvchosun",
    "title": "국방부, 일본 독도 영유권 억지 주장 되풀이에 \"단호히 대응할 것\"",
    "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890247.html",
    "publishedAt": "2026-12-18T08:47:29.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "w6xfb7",
+   "outletId": "tvchosun",
+   "title": "[티조챗] 트럼프, 정말 李대통령 홀대했나…골프 등 정상회담 논란 팩트체크",
+   "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/20/2026122090011.html",
+   "publishedAt": "2026-12-19T23:50:01.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -10688,6 +10872,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261218057000001",
    "publishedAt": "2026-12-18T01:45:42.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "14on89j",
+   "outletId": "yna",
+   "title": "美전문가 \"트럼프, 또 거래주의…북미회담 재개는 김정은 결정\"",
+   "link": "https://www.yna.co.kr/view/AKR20261220002500071",
+   "publishedAt": "2026-12-19T19:45:27.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -10922,6 +11115,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261218082400001",
    "publishedAt": "2026-12-18T03:01:05.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1fs0wo0",
+   "outletId": "yna",
+   "title": "본궤도 못 오른 조희대 탄핵심판…헌재 신속 심리 가능할까",
+   "link": "https://www.yna.co.kr/view/AKR20261218168400004",
+   "publishedAt": "2026-12-20T00:00:02.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -11267,6 +11469,15 @@
    "source": "rss"
   },
   {
+   "id": "1r2qfpk",
+   "outletId": "yna",
+   "title": "정부심판론 53%인데 중도층 지지는 24%…반사이익 못챙기는 국힘",
+   "link": "https://www.yna.co.kr/view/AKR20261219047200001",
+   "publishedAt": "2026-12-19T21:00:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1ri87os",
    "outletId": "yna",
    "title": "[속보] 李대통령, 전작권 질문에 \"모든 국가는 자기국가 국방 책임\"",
@@ -11489,6 +11700,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261219010600001",
    "publishedAt": "2026-12-18T21:26:07.000Z",
    "seenAt": "2026-12-19T01:14:34.547Z",
+   "source": "rss"
+  },
+  {
+   "id": "1yf8p4l",
+   "outletId": "yna",
+   "title": "진종오, 스토킹 행위자 접근금지 위반시 통지 의무화법 발의",
+   "link": "https://www.yna.co.kr/view/AKR20261220012100001",
+   "publishedAt": "2026-12-20T00:28:32.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -11753,6 +11973,15 @@
    "source": "rss"
   },
   {
+   "id": "ad4axf",
+   "outletId": "yna",
+   "title": "내일 닻 올리는 조작기소 특검…인력 구성·위헌 논란은 우려",
+   "link": "https://www.yna.co.kr/view/AKR20261218179900004",
+   "publishedAt": "2026-12-19T20:55:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "aymi15",
    "outletId": "yna",
    "title": "[한미정상회담]'거래적 동맹관' 트럼프, 주한미군 고리로 '돈 더내라' 압박",
@@ -11843,6 +12072,15 @@
    "source": "rss"
   },
   {
+   "id": "d8fpz7",
+   "outletId": "yna",
+   "title": "우주청, 내년 국가위성 통합운영 시동…다중위성 시대 관제 전환",
+   "link": "https://www.yna.co.kr/view/AKR20261218136800017",
+   "publishedAt": "2026-12-19T21:00:04.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "da8wwh",
    "outletId": "yna",
    "title": "서울남부지법 판사들 \"대법원장 탄핵 소추에 깊은 유감\"(종합)",
@@ -11906,6 +12144,15 @@
    "source": "rss"
   },
   {
+   "id": "gjen6w",
+   "outletId": "yna",
+   "title": "필버 대결 예고에 '曺탄핵' 여론전 격화…연말 '강 대 강' 대치",
+   "link": "https://www.yna.co.kr/view/AKR20261219039300001",
+   "publishedAt": "2026-12-19T21:01:01.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "gwhrl4",
    "outletId": "yna",
    "title": "[속보] 李대통령, 트럼프에 북미대화 당부…트럼프, 北과 대화의지 확인",
@@ -11948,6 +12195,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261218027800504",
    "publishedAt": "2026-12-17T23:33:29.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "ifwju9",
+   "outletId": "yna",
+   "title": "내주 曺탄핵심판 답변서…최태원-노소영 재산분할 재상고심 결론",
+   "link": "https://www.yna.co.kr/view/AKR20261219048900004",
+   "publishedAt": "2026-12-19T20:30:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -12074,6 +12330,15 @@
    "link": "https://www.yna.co.kr/view/AKR20261219014700001",
    "publishedAt": "2026-12-18T22:07:54.000Z",
    "seenAt": "2026-12-19T01:14:34.547Z",
+   "source": "rss"
+  },
+  {
+   "id": "nf5h5h",
+   "outletId": "yna",
+   "title": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산",
+   "link": "https://www.yna.co.kr/view/AKR20261219058700001",
+   "publishedAt": "2026-12-19T21:35:00.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -12392,6 +12657,15 @@
    "source": "rss"
   },
   {
+   "id": "ym7fd7",
+   "outletId": "yna",
+   "title": "'가스라이팅'으로 뜯긴 돈 돌려받는다…내년초 민법 개정 가능성",
+   "link": "https://www.yna.co.kr/view/AKR20261219055100004",
+   "publishedAt": "2026-12-19T22:00:02.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "ysu8y2",
    "outletId": "yna",
    "title": "정부, 日안보전략 개정 예의주시…\"역내 안보 영향 면밀 분석\"",
@@ -12455,6 +12729,24 @@
    "source": "rss"
   },
   {
+   "id": "14ir0sx",
+   "outletId": "yonhaptv",
+   "title": "與 \"동맹 미래 다져\"…野 \"참담한 성적표\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220094117sHx",
+   "publishedAt": "2026-12-20T00:41:17.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
+   "id": "14t0u01",
+   "outletId": "yonhaptv",
+   "title": "국힘, 오늘도 '탄핵 반대' 투쟁…오세훈도 참여",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220091654IVa",
+   "publishedAt": "2026-12-20T00:16:55.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "14xwtlf",
    "outletId": "yonhaptv",
    "title": "이 대통령 \"지방이전, 국가 백년지대계 위해 불가피\"",
@@ -12482,6 +12774,15 @@
    "source": "rss"
   },
   {
+   "id": "1ahpnum",
+   "outletId": "yonhaptv",
+   "title": "[일요와이드] \"안보 먼저\" \"투자 먼저\"…마러라고 회담 성과는?",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220092205GsT",
+   "publishedAt": "2026-12-20T00:22:07.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1bmbbvn",
    "outletId": "yonhaptv",
    "title": "與, 이 대통령 '강금실·홍익표 임명'에 \"환영…성과 기대\"",
@@ -12506,6 +12807,15 @@
    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261218171038HLf",
    "publishedAt": "2026-12-18T08:10:39.000Z",
    "seenAt": "2026-12-18T08:59:36.476Z",
+   "source": "rss"
+  },
+  {
+   "id": "1cw18c9",
+   "outletId": "yonhaptv",
+   "title": "다시 꺼낸 '동맹 청구서'…내년 전작권 협상 변수 주목",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220091042FEF",
+   "publishedAt": "2026-12-20T00:10:42.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -12599,6 +12909,15 @@
    "source": "rss"
   },
   {
+   "id": "1rnf2u1",
+   "outletId": "yonhaptv",
+   "title": "K-보너스 범여권 갑론을박…野 \"민심 나락 돈풀기\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220091116dmj",
+   "publishedAt": "2026-12-20T00:11:16.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "1rnlff8",
    "outletId": "yonhaptv",
    "title": "[뉴스1번지] 대학가 번지는 '조희대 탄핵 반대'…與, 민심 수습·野, 장외투쟁 총력",
@@ -12650,6 +12969,15 @@
    "link": "https://www.yonhapnewstv.co.kr/news/MYH20261218225327hNV",
    "publishedAt": "2026-12-18T13:53:29.000Z",
    "seenAt": "2026-12-18T16:10:36.873Z",
+   "source": "rss"
+  },
+  {
+   "id": "1x2uddu",
+   "outletId": "yonhaptv",
+   "title": "이 대통령 \"피스메이커 역할 뒷받침하겠다\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220091845dhO",
+   "publishedAt": "2026-12-20T00:18:47.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
@@ -12743,6 +13071,15 @@
    "source": "rss"
   },
   {
+   "id": "hirm7o",
+   "outletId": "yonhaptv",
+   "title": "민주, 오늘 조희대 탄핵 법률 대리인단 발표",
+   "link": "https://www.yonhapnewstv.co.kr/news/MYH20261220091543jrL",
+   "publishedAt": "2026-12-20T00:15:43.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
+   "source": "rss"
+  },
+  {
    "id": "ia6qen",
    "outletId": "yonhaptv",
    "title": "한미정상 네 번째 대좌…이 대통령, 전작권 문제에 \"스스로 방어\"",
@@ -12803,6 +13140,15 @@
    "link": "https://www.yonhapnewstv.co.kr/news/AKR20261219100453XU0",
    "publishedAt": "2026-12-19T01:04:55.000Z",
    "seenAt": "2026-12-19T01:14:34.547Z",
+   "source": "rss"
+  },
+  {
+   "id": "v75fk1",
+   "outletId": "yonhaptv",
+   "title": "김정은, 당 전원회의서 '중요 연설'…\"국가발전 투쟁 지침 명시\"",
+   "link": "https://www.yonhapnewstv.co.kr/news/AKR20261220070203CRl",
+   "publishedAt": "2026-12-19T22:02:06.000Z",
+   "seenAt": "2026-12-20T00:53:21.830Z",
    "source": "rss"
   },
   {
