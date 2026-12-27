@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T16:16:08.681Z",
+ "generatedAt": "2026-12-27T01:27:11.728Z",
  "window": {
-  "from": "2026-12-23T15:35:00.000Z",
-  "to": "2026-12-26T15:35:00.000Z"
+  "from": "2026-12-24T01:14:21.000Z",
+  "to": "2026-12-27T01:14:21.000Z"
  },
  "method": {
   "similarity": "제목 글자 2-gram TF-IDF 코사인 유사도, 평균 연결 군집화",
@@ -71,7 +71,7 @@
    "outletId": "newsis",
    "url": "https://newsis.com/RSS/politics.xml",
    "ok": true,
-   "items": 49
+   "items": 57
   },
   {
    "outletId": "sbs",
@@ -89,7 +89,7 @@
    "outletId": "mbc",
    "url": "https://imnews.imbc.com/news/2026/politics/",
    "ok": true,
-   "items": 44
+   "items": 45
   },
   {
    "outletId": "yonhaptv",
@@ -128,67 +128,67 @@
    "items": 20
   }
  ],
- "articleCount": 1268,
+ "articleCount": 1140,
  "outletSpans": {
   "chosun": {
-   "from": "2026-12-23T15:42:00.000Z",
-   "to": "2026-12-26T07:49:18.000Z",
-   "count": 47
+   "from": "2026-12-24T01:16:19.000Z",
+   "to": "2026-12-27T00:32:01.000Z",
+   "count": 42
   },
   "donga": {
-   "from": "2026-12-23T19:30:00.000Z",
-   "to": "2026-12-26T09:49:00.000Z",
-   "count": 108
+   "from": "2026-12-24T01:15:00.000Z",
+   "to": "2026-12-27T01:00:00.000Z",
+   "count": 78
   },
   "hani": {
    "from": "2026-12-24T15:00:00.000Z",
-   "to": "2026-12-26T16:16:08.681Z",
-   "count": 21
+   "to": "2026-12-27T01:27:11.728Z",
+   "count": 23
   },
   "hankyung": {
-   "from": "2026-12-23T22:32:43.000Z",
+   "from": "2026-12-24T02:02:47.000Z",
    "to": "2026-12-26T11:41:33.000Z",
-   "count": 50
+   "count": 45
   },
   "jtbc": {
-   "from": "2026-12-23T22:37:39.000Z",
+   "from": "2026-12-24T01:16:00.000Z",
    "to": "2026-12-26T10:59:24.000Z",
-   "count": 73
+   "count": 65
   },
   "khan": {
-   "from": "2026-12-23T21:01:00.000Z",
+   "from": "2026-12-24T01:45:00.000Z",
    "to": "2026-12-26T12:33:00.000Z",
-   "count": 60
+   "count": 53
   },
   "kmib": {
-   "from": "2026-12-23T16:13:04.000Z",
-   "to": "2026-12-26T06:59:06.000Z",
-   "count": 52
+   "from": "2026-12-24T01:22:19.000Z",
+   "to": "2026-12-26T23:22:59.000Z",
+   "count": 46
   },
   "mbc": {
    "from": "2026-12-24T15:00:00.000Z",
-   "to": "2026-12-26T16:16:08.681Z",
-   "count": 44
+   "to": "2026-12-27T01:27:11.728Z",
+   "count": 45
   },
   "mbn": {
-   "from": "2026-12-23T21:15:00.000Z",
-   "to": "2026-12-26T09:46:00.000Z",
-   "count": 67
+   "from": "2026-12-24T01:28:00.000Z",
+   "to": "2026-12-27T00:38:00.000Z",
+   "count": 60
   },
   "mediatoday": {
    "from": "2026-12-24T01:53:10.000Z",
-   "to": "2026-12-26T08:03:48.000Z",
-   "count": 13
+   "to": "2026-12-27T01:14:21.000Z",
+   "count": 14
   },
   "newsis": {
-   "from": "2026-12-23T20:00:00.000Z",
-   "to": "2026-12-26T13:33:35.000Z",
-   "count": 204
+   "from": "2026-12-24T01:14:27.000Z",
+   "to": "2026-12-27T01:10:43.000Z",
+   "count": 186
   },
   "ohmynews": {
-   "from": "2026-12-23T21:47:41.000Z",
+   "from": "2026-12-24T01:53:54.000Z",
    "to": "2026-12-26T10:34:45.000Z",
-   "count": 41
+   "count": 35
   },
   "pressian": {
    "from": "2026-12-24T05:58:33.000Z",
@@ -196,34 +196,34 @@
    "count": 3
   },
   "sbs": {
-   "from": "2026-12-23T21:18:00.000Z",
-   "to": "2026-12-26T15:35:00.000Z",
+   "from": "2026-12-24T01:15:00.000Z",
+   "to": "2026-12-27T01:09:00.000Z",
    "count": 78
   },
   "segye": {
-   "from": "2026-12-23T21:00:00.000Z",
-   "to": "2026-12-26T14:53:40.000Z",
-   "count": 65
+   "from": "2026-12-24T02:00:45.000Z",
+   "to": "2026-12-27T00:30:00.000Z",
+   "count": 61
   },
   "seoul": {
-   "from": "2026-12-23T15:38:12.000Z",
+   "from": "2026-12-24T02:54:59.000Z",
    "to": "2026-12-26T13:18:23.000Z",
-   "count": 16
+   "count": 13
   },
   "tvchosun": {
-   "from": "2026-12-23T21:22:56.000Z",
+   "from": "2026-12-24T01:23:50.000Z",
    "to": "2026-12-26T10:35:56.000Z",
-   "count": 110
+   "count": 96
   },
   "yna": {
-   "from": "2026-12-23T15:52:27.000Z",
-   "to": "2026-12-26T15:03:40.000Z",
-   "count": 155
+   "from": "2026-12-24T01:16:48.000Z",
+   "to": "2026-12-27T00:26:30.000Z",
+   "count": 138
   },
   "yonhaptv": {
-   "from": "2026-12-23T23:50:41.000Z",
-   "to": "2026-12-26T10:22:48.000Z",
-   "count": 61
+   "from": "2026-12-24T01:24:53.000Z",
+   "to": "2026-12-27T00:58:33.000Z",
+   "count": 59
   }
  },
  "events": [
@@ -408,17 +408,17 @@
    ]
   },
   {
-   "id": "9tx2ht",
-   "topicId": "9tx2ht",
+   "id": "2nii9d",
+   "topicId": "2nii9d",
    "title": "李대통령 \"'한은 춘천 이전 공약' 국힘, 세종은 반대…왜 안되나\"",
    "keywords": [
+    "한은",
     "춘천",
     "세종은",
-    "한은",
-    "되고"
+    "이전"
    ],
    "firstAt": "2026-12-26T06:16:08.000Z",
-   "lastAt": "2026-12-26T15:34:00.000Z",
+   "lastAt": "2026-12-27T00:29:34.000Z",
    "outletIds": [
     "donga",
     "newsis",
@@ -437,7 +437,7 @@
    "relatedOutletIds": [
     "hankyung",
     "kmib",
-    "tvchosun"
+    "seoul"
    ],
    "articles": [
     {
@@ -551,6 +551,24 @@
      "source": "rss"
     },
     {
+     "id": "7a5oe6",
+     "outletId": "yna",
+     "title": "野, 李대통령 '필버중단 요청·한은이전 반대비판'에 \"비겁·찌질\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261226032051001",
+     "publishedAt": "2026-12-26T09:10:24.000Z",
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "13ed8f6",
+     "outletId": "yna",
+     "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
+     "link": "https://www.yna.co.kr/view/AKR20261226028452001",
+     "publishedAt": "2026-12-26T09:54:17.000Z",
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
      "id": "11qjdf2",
      "outletId": "yonhaptv",
      "title": "이 대통령 \"野 필버 철회\"…한은 이전엔 공개질의",
@@ -594,6 +612,15 @@
      "publishedAt": "2026-12-26T15:34:00.000Z",
      "seenAt": "2026-12-26T16:16:08.681Z",
      "source": "rss"
+    },
+    {
+     "id": "khoh7u",
+     "outletId": "yonhaptv",
+     "title": "이 대통령 \"野 필버 철회\"…'한은 이전 반대' 비판도",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261227092933y2x",
+     "publishedAt": "2026-12-27T00:29:34.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
     }
    ]
   },
@@ -625,9 +652,8 @@
     "yna"
    ],
    "relatedOutletIds": [
-    "hankyung",
-    "yonhaptv",
-    "kmib"
+    "kmib",
+    "yonhaptv"
    ],
    "articles": [
     {
@@ -797,8 +823,8 @@
    ]
   },
   {
-   "id": "cwh9r",
-   "topicId": "cwh9r",
+   "id": "tiyqyv",
+   "topicId": "tiyqyv",
    "title": "배현진 '당원권 징계 무효' 1심 승소…장동혁 '징계 정치' 타격",
    "keywords": [
     "배현진",
@@ -806,7 +832,7 @@
     "무효",
     "장동혁"
    ],
-   "firstAt": "2026-12-24T01:09:31.000Z",
+   "firstAt": "2026-12-24T01:15:00.000Z",
    "lastAt": "2026-12-25T21:00:00.000Z",
    "outletIds": [
     "chosun",
@@ -817,8 +843,8 @@
     "mediatoday",
     "newsis",
     "yna",
-    "khan",
     "sbs",
+    "khan",
     "segye",
     "hankyung",
     "jtbc"
@@ -829,24 +855,6 @@
     "seoul"
    ],
    "articles": [
-    {
-     "id": "1g0xx6w",
-     "outletId": "newsis",
-     "title": "[속보]배현진, 국민의힘 상대 '당원권 정지' 징계무효 소송 승소",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922554",
-     "publishedAt": "2026-12-24T01:09:31.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "iqjflc",
-     "outletId": "tvchosun",
-     "title": "[속보] 배현진, '당원권 1년 정지 무효' 소송 1심 승소",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490078.html",
-     "publishedAt": "2026-12-24T01:13:21.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
     {
      "id": "45f9wu",
      "outletId": "donga",
@@ -1250,8 +1258,8 @@
    "topicId": "1w3fzhu",
    "title": "김주애, 이번엔 가죽코트 입고 활강...김정은은 '박수'",
    "keywords": [
-    "김정은",
     "입고",
+    "김정은",
     "김주애",
     "활강"
    ],
@@ -1446,8 +1454,8 @@
    "keywords": [
     "부부",
     "미사",
-    "참석",
-    "예배"
+    "예배",
+    "참석"
    ],
    "firstAt": "2026-12-25T09:05:49.000Z",
    "lastAt": "2026-12-25T23:28:16.000Z",
@@ -1622,158 +1630,6 @@
      "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226082816lbm",
      "publishedAt": "2026-12-25T23:28:16.000Z",
      "seenAt": "2026-12-26T02:17:36.554Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "16evevb",
-   "topicId": "16evevb",
-   "title": "장동혁 “가장 우울한 크리스마스…이 대통령 가망 없어”",
-   "keywords": [
-    "크리스마스",
-    "우울한",
-    "가장",
-    "장동혁"
-   ],
-   "firstAt": "2026-12-23T21:47:41.000Z",
-   "lastAt": "2026-12-25T12:33:24.000Z",
-   "outletIds": [
-    "chosun",
-    "newsis",
-    "donga",
-    "hani",
-    "seoul",
-    "kmib",
-    "tvchosun",
-    "mbn",
-    "hankyung",
-    "jtbc",
-    "ohmynews"
-   ],
-   "relatedOutletIds": [
-    "pressian",
-    "mbc",
-    "yna",
-    "yonhaptv"
-   ],
-   "articles": [
-    {
-     "id": "g1ghlj",
-     "outletId": "ohmynews",
-     "title": "중공군은 왜 미군에게 '화이트 크리스마스'를 들려줬을까",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294861",
-     "publishedAt": "2026-12-23T21:47:41.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1uvpmxg",
-     "outletId": "hankyung",
-     "title": "주진우 \"민주당에 크리스마스 선물로 귀후비개 주고 싶다\" [인터뷰]",
-     "link": "https://www.hankyung.com/article/202612249656H",
-     "publishedAt": "2026-12-24T02:52:09.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "z2ekvm",
-     "outletId": "jtbc",
-     "title": "정점식 \"청년들의 용기, 최고의 크리스마스 선물…국힘과 함께하도록 노력하겠다\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334691",
-     "publishedAt": "2026-12-24T06:40:05.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "hbtxva",
-     "outletId": "donga",
-     "title": "장동혁 대표가 가장 받고 싶은 크리스마스 선물은…",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135265062/2",
-     "publishedAt": "2026-12-24T13:09:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "6p3zhu",
-     "outletId": "tvchosun",
-     "title": "장동혁 \"받고 싶은 성탄절 선물은 李 재판 재개·曺 탄핵 기각\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490289.html",
-     "publishedAt": "2026-12-24T14:21:32.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "8acgp6",
-     "outletId": "hani",
-     "title": "장동혁 “가장 우울한 크리스마스…이 대통령 가망 없어”",
-     "link": "https://www.hani.co.kr/arti/politics/assembly/1293672.html",
-     "publishedAt": "2026-12-24T15:00:00.000Z",
-     "dateOnly": true,
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "5igobf",
-     "outletId": "newsis",
-     "title": "장동혁, 성탄절에도 이틀째 도보 행진…\"가장 우울한 크리스마스 맞이\"",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923902",
-     "publishedAt": "2026-12-25T00:25:06.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "1f91nyc",
-     "outletId": "kmib",
-     "title": "장동혁, 크리스마스에도 도보투쟁⋯“대법원장 탄핵, 즉시 기각”",
-     "link": "https://www.kmib.co.kr/article/20261225500048",
-     "publishedAt": "2026-12-25T00:47:47.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "1f8gtbr",
-     "outletId": "seoul",
-     "title": "성탄절 맞은 여야…한병도 “민생 챙길 것”·장동혁 “우울한 크리스마스”",
-     "link": "https://www.seoul.co.kr/news/newsView.php?id=20261225500055",
-     "publishedAt": "2026-12-25T01:24:35.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "18tswc9",
-     "outletId": "chosun",
-     "title": "“가장 우울한 크리스마스” 장동혁 이틀째 탄핵규탄 도보행진",
-     "link": "https://www.chosun.com/politics/assembly/2026/12/25/5LOGLXJULJEXXK4ST2DM7WV6PE/",
-     "publishedAt": "2026-12-25T05:34:46.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1uf1onv",
-     "outletId": "donga",
-     "title": "장동혁 “가장 우울한 크리스마스”…국힘은 ‘배현진 승소’ 내홍 격화",
-     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266589/1",
-     "publishedAt": "2026-12-25T06:33:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "v4sz3f",
-     "outletId": "mbn",
-     "title": "국힘, 크리스마스도 거리에서…장동혁 \"법치 무너지면 발가락 끊어내는 것보다 고통\"",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238298",
-     "publishedAt": "2026-12-25T08:53:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1ks2yzh",
-     "outletId": "tvchosun",
-     "title": "'도보투쟁' 장동혁 \"가장 우울한 성탄절\"…박수영 '張 사퇴론'에 대화방 '시끌'",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590136.html",
-     "publishedAt": "2026-12-25T12:33:24.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     }
    ]
@@ -1984,386 +1840,6 @@
    ]
   },
   {
-   "id": "1l1s0b1",
-   "topicId": "1l1s0b1",
-   "title": "임웅순, 루비오 미 국무장관과 첫 통화…“대미 무역 흑자, 불공정 무역 때문 아냐”",
-   "keywords": [
-    "루비오",
-    "임웅순",
-    "불공정",
-    "무역"
-   ],
-   "firstAt": "2026-12-23T23:43:29.000Z",
-   "lastAt": "2026-12-25T08:06:00.000Z",
-   "outletIds": [
-    "chosun",
-    "donga",
-    "newsis",
-    "mbn",
-    "sbs",
-    "yna",
-    "yonhaptv",
-    "segye",
-    "khan",
-    "tvchosun",
-    "jtbc"
-   ],
-   "relatedOutletIds": [
-    "seoul",
-    "hani",
-    "mbc"
-   ],
-   "articles": [
-    {
-     "id": "1gcq42i",
-     "outletId": "yna",
-     "title": "임웅순, 美 루비오와 취임 후 첫 통화…다음 달 방미",
-     "link": "https://www.yna.co.kr/view/AKR20261224026100504",
-     "publishedAt": "2026-12-23T23:43:29.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "33pogr",
-     "outletId": "khan",
-     "title": "임웅순 외교장관, 루비오에 “대미 무역 흑자, 불공정 무역 때문 아냐”",
-     "link": "https://www.khan.co.kr/article/202612240853001/",
-     "publishedAt": "2026-12-23T23:53:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "17anar3",
-     "outletId": "newsis",
-     "title": "임웅순, 美루비오와 첫 통화…\"대미 무역흑자, 불공정 무역관행 기인 아냐\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922256",
-     "publishedAt": "2026-12-23T23:57:22.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "19kgrd6",
-     "outletId": "chosun",
-     "title": "임웅순 외교장관, 루비오 美 국무장관과 통화서 “대미 무역 흑자는 불공정 관행 때문 아냐”",
-     "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/24/EZM5TISRJRADVNBQQYDMLSTJBQ/",
-     "publishedAt": "2026-12-24T00:02:47.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "17c7hw4",
-     "outletId": "donga",
-     "title": "임웅순, 美루비오와 첫 통화…“대미 무역흑자, 불공정 무역관행 기인 아냐”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135260059/1",
-     "publishedAt": "2026-12-24T00:02:54.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "18409dk",
-     "outletId": "mbn",
-     "title": "임웅순, 미 국무 루비오와 첫 통화…내년 1월 방미",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238053",
-     "publishedAt": "2026-12-24T00:25:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1rf9v9t",
-     "outletId": "yonhaptv",
-     "title": "임웅순 외교장관, 美 루비오와 취임 후 첫 통화…다음 달 미국 방문",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224093456ypm",
-     "publishedAt": "2026-12-24T00:34:58.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "14fxp2q",
-     "outletId": "segye",
-     "title": "임웅순, 루비오 미 국무장관과 첫 통화…“대미 무역 흑자, 불공정 무역 때문 아냐”",
-     "link": "https://www.segye.com/newsView/20261224506065",
-     "publishedAt": "2026-12-24T02:00:45.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "6q689y",
-     "outletId": "sbs",
-     "title": "임웅순, 미국 루비오와 취임 후 첫 통화…다음 달 방미",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908265",
-     "publishedAt": "2026-12-24T02:12:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1v7v2n7",
-     "outletId": "jtbc",
-     "title": "임웅순, 루비오에 “대미 무역 흑자, 불공정 무역 때문 아냐”…내년 1월 방미",
-     "link": "https://news.jtbc.co.kr/article/NB12334641",
-     "publishedAt": "2026-12-24T02:17:04.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1360hia",
-     "outletId": "tvchosun",
-     "title": "임웅순-루비오 한미 외교장관 통화…\"대미무역 흑자, 불공정 무역 때문 아냐\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490120.html",
-     "publishedAt": "2026-12-24T02:28:33.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "lvwe1n",
-     "outletId": "newsis",
-     "title": "임웅순, 美루비오와 첫 통화…\"대미 무역흑자, 불공정 무역 기인한 것 아냐\" (종합)",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923273",
-     "publishedAt": "2026-12-24T06:54:56.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "x79130",
-     "outletId": "yna",
-     "title": "임웅순, 美루비오와 첫 통화서 \"대미흑자, 불공정 무역 탓 아냐\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261224026151504",
-     "publishedAt": "2026-12-24T07:29:36.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "u19p06",
-     "outletId": "khan",
-     "title": "트럼프 ‘무역적자’ 공세에 부랴부랴 대응 나선 정부···“대미 무역 흑자, 불공정 무역 때문 아냐”",
-     "link": "https://www.khan.co.kr/article/202612241805011/",
-     "publishedAt": "2026-12-24T09:05:01.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "14xu78",
-     "outletId": "segye",
-     "title": "임웅순 “대미 흑자, 불공정 무역 무관”",
-     "link": "https://www.segye.com/newsView/20261224512471",
-     "publishedAt": "2026-12-24T09:21:12.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1mm0322",
-     "outletId": "donga",
-     "title": "임웅순 외교, 루비오에 “韓 대미 흑자는 불공정 무역 탓 아니다”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135264549/1",
-     "publishedAt": "2026-12-24T11:21:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "14nvnwc",
-     "outletId": "newsis",
-     "title": "임웅순, 美루비오와 첫 통화…\"내년 1월 만나 현안 논의하기로…확고한 한미동맹 재확인\"(종합2보)",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923768",
-     "publishedAt": "2026-12-24T11:28:17.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "vrlj5j",
-     "outletId": "khan",
-     "title": "“한국 대미흑자, 불공정 무역 때문 아냐”…정부, 미 ‘통상·안보 압박’ 뒷수습 진땀",
-     "link": "https://www.khan.co.kr/article/202612242137015/",
-     "publishedAt": "2026-12-24T12:37:01.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "13h7ox4",
-     "outletId": "yonhaptv",
-     "title": "李 주재 대미 현안회의…임웅순 \"대미흑자 불공정 무역 탓 아냐\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224230242DbY",
-     "publishedAt": "2026-12-24T14:02:42.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "g4tkh1",
-     "outletId": "donga",
-     "title": "임웅순, 루비오와 첫 통화 “대미흑자, 美산업 뒷받침하다 늘어나”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261225/135264915/2",
-     "publishedAt": "2026-12-24T16:40:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1cmpqo7",
-     "outletId": "newsis",
-     "title": "美국무부 \"북한 비핵화 공동 목표\"…루비오·임웅순 첫 통화 공개",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923832",
-     "publishedAt": "2026-12-24T18:23:19.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "17kg4ig",
-     "outletId": "chosun",
-     "title": "美국무부 “루비오, 임웅순 장관과 한·미·일 협력 및 北비핵화 논의”",
-     "link": "https://www.chosun.com/international/us/2026/12/25/TA7P2ABKAZA3ZGGCWSTE7XF4VY/",
-     "publishedAt": "2026-12-24T20:49:17.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "6m8z77",
-     "outletId": "donga",
-     "title": "“한미 동맹 강화-北비핵화 공동 목표”…루비오-임웅순 첫 통화 내용 공개",
-     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266826/1",
-     "publishedAt": "2026-12-25T08:06:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "gguw9d",
-   "topicId": "gguw9d",
-   "title": "이 대통령, 신년 연하장 발송…\"한겨울 추위에도 봄은 자란다\"",
-   "keywords": [
-    "연하장",
-    "신년",
-    "한겨울",
-    "추위에"
-   ],
-   "firstAt": "2026-12-24T00:11:59.000Z",
-   "lastAt": "2026-12-24T06:43:04.000Z",
-   "outletIds": [
-    "chosun",
-    "yonhaptv",
-    "jtbc",
-    "tvchosun",
-    "hankyung",
-    "sbs",
-    "segye",
-    "yna",
-    "seoul",
-    "donga",
-    "newsis"
-   ],
-   "relatedOutletIds": [
-    "kmib",
-    "khan"
-   ],
-   "articles": [
-    {
-     "id": "1ygwxvx",
-     "outletId": "chosun",
-     "title": "李대통령, 4만명에 새해 연하장… “모두가 잘사는 세상”",
-     "link": "https://www.chosun.com/politics/politics_general/2026/12/24/QLAATR4T3BHXZGJEZHUBAYDXBU/",
-     "publishedAt": "2026-12-24T00:11:59.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "8ft9z7",
-     "outletId": "yna",
-     "title": "李대통령, 신년 연하장 발송…\"한겨울 추위에도 봄은 자란다\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224035000001",
-     "publishedAt": "2026-12-24T00:19:31.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "lyxult",
-     "outletId": "yonhaptv",
-     "title": "이 대통령, 국가유공자 등 4만 명에게 새해 연하장…\"모두가 잘 사는 세상\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR202612240929368aC",
-     "publishedAt": "2026-12-24T00:29:39.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "14ppy9r",
-     "outletId": "newsis",
-     "title": "이 대통령, 신년 연하장 발송…\"손잡고 만들어 갈 내일 어제보다 밝으리라 믿어\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922388",
-     "publishedAt": "2026-12-24T00:31:13.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "11olqha",
-     "outletId": "sbs",
-     "title": "이 대통령, 신년 연하장 발송…\"한겨울 추위에도 봄은 자란다\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907956",
-     "publishedAt": "2026-12-24T00:33:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1j45aqb",
-     "outletId": "seoul",
-     "title": "李대통령 “한겨울 추위에도 봄은 자라나…선물같은 나날 되도록 살필 것”",
-     "link": "https://www.seoul.co.kr/news/newsView.php?id=20261224500036",
-     "publishedAt": "2026-12-24T00:33:51.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1f1yi1i",
-     "outletId": "donga",
-     "title": "李대통령, 새해 연하장 발송…“손잡고 만들어갈 내일, 더 밝고 따뜻할 것”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135260291/1",
-     "publishedAt": "2026-12-24T00:34:31.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "fp6x6x",
-     "outletId": "tvchosun",
-     "title": "\"한겨울 추위에도 봄은 자란다\" 李대통령, 신년 연하장 발송",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490066.html",
-     "publishedAt": "2026-12-24T00:40:55.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1id7p0s",
-     "outletId": "segye",
-     "title": "[속보] 李대통령, 신년 연하장 발송…”한겨울 추위에도 봄은 자란다”",
-     "link": "https://www.segye.com/newsView/20261224504542",
-     "publishedAt": "2026-12-24T00:57:59.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1pxw51c",
-     "outletId": "hankyung",
-     "title": "李대통령, 4만여명에 신년 연하장…\"한겨울 추위에도 봄은 자라난다\"",
-     "link": "https://www.hankyung.com/article/2026122400567",
-     "publishedAt": "2026-12-24T01:10:17.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "xxrw05",
-     "outletId": "jtbc",
-     "title": "이 대통령, 4만여 명에 신년 연하장…“국민 모두에게 선물 같은 나날 되도록 살피겠다”",
-     "link": "https://news.jtbc.co.kr/article/NB12334625",
-     "publishedAt": "2026-12-24T01:19:29.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "vdd234",
-     "outletId": "tvchosun",
-     "title": "李 \"국민 모두에게 선물 같은 나날\"…4만 명에 '신년 연하장'",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490135.html",
-     "publishedAt": "2026-12-24T06:43:04.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
    "id": "rejhv0",
    "topicId": "rejhv0",
    "title": "조희대 탄핵소추단, ‘격려금·업추비’ 사실조회 등 24건 헌재에 신청",
@@ -2488,6 +1964,149 @@
    ]
   },
   {
+   "id": "1sn5sbk",
+   "topicId": "1sn5sbk",
+   "title": "장동혁 “가장 우울한 크리스마스…이 대통령 가망 없어”",
+   "keywords": [
+    "크리스마스",
+    "우울한",
+    "가장",
+    "장동혁"
+   ],
+   "firstAt": "2026-12-24T02:52:09.000Z",
+   "lastAt": "2026-12-25T12:33:24.000Z",
+   "outletIds": [
+    "chosun",
+    "newsis",
+    "donga",
+    "hani",
+    "seoul",
+    "kmib",
+    "tvchosun",
+    "mbn",
+    "hankyung",
+    "jtbc"
+   ],
+   "relatedOutletIds": [
+    "pressian",
+    "mbc",
+    "sbs",
+    "yna",
+    "yonhaptv"
+   ],
+   "articles": [
+    {
+     "id": "1uvpmxg",
+     "outletId": "hankyung",
+     "title": "주진우 \"민주당에 크리스마스 선물로 귀후비개 주고 싶다\" [인터뷰]",
+     "link": "https://www.hankyung.com/article/202612249656H",
+     "publishedAt": "2026-12-24T02:52:09.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "z2ekvm",
+     "outletId": "jtbc",
+     "title": "정점식 \"청년들의 용기, 최고의 크리스마스 선물…국힘과 함께하도록 노력하겠다\"",
+     "link": "https://news.jtbc.co.kr/article/NB12334691",
+     "publishedAt": "2026-12-24T06:40:05.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "hbtxva",
+     "outletId": "donga",
+     "title": "장동혁 대표가 가장 받고 싶은 크리스마스 선물은…",
+     "link": "https://www.donga.com/news/Politics/article/all/20261224/135265062/2",
+     "publishedAt": "2026-12-24T13:09:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "6p3zhu",
+     "outletId": "tvchosun",
+     "title": "장동혁 \"받고 싶은 성탄절 선물은 李 재판 재개·曺 탄핵 기각\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490289.html",
+     "publishedAt": "2026-12-24T14:21:32.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "8acgp6",
+     "outletId": "hani",
+     "title": "장동혁 “가장 우울한 크리스마스…이 대통령 가망 없어”",
+     "link": "https://www.hani.co.kr/arti/politics/assembly/1293672.html",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "5igobf",
+     "outletId": "newsis",
+     "title": "장동혁, 성탄절에도 이틀째 도보 행진…\"가장 우울한 크리스마스 맞이\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923902",
+     "publishedAt": "2026-12-25T00:25:06.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "1f91nyc",
+     "outletId": "kmib",
+     "title": "장동혁, 크리스마스에도 도보투쟁⋯“대법원장 탄핵, 즉시 기각”",
+     "link": "https://www.kmib.co.kr/article/20261225500048",
+     "publishedAt": "2026-12-25T00:47:47.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "1f8gtbr",
+     "outletId": "seoul",
+     "title": "성탄절 맞은 여야…한병도 “민생 챙길 것”·장동혁 “우울한 크리스마스”",
+     "link": "https://www.seoul.co.kr/news/newsView.php?id=20261225500055",
+     "publishedAt": "2026-12-25T01:24:35.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "18tswc9",
+     "outletId": "chosun",
+     "title": "“가장 우울한 크리스마스” 장동혁 이틀째 탄핵규탄 도보행진",
+     "link": "https://www.chosun.com/politics/assembly/2026/12/25/5LOGLXJULJEXXK4ST2DM7WV6PE/",
+     "publishedAt": "2026-12-25T05:34:46.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "1uf1onv",
+     "outletId": "donga",
+     "title": "장동혁 “가장 우울한 크리스마스”…국힘은 ‘배현진 승소’ 내홍 격화",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266589/1",
+     "publishedAt": "2026-12-25T06:33:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "v4sz3f",
+     "outletId": "mbn",
+     "title": "국힘, 크리스마스도 거리에서…장동혁 \"법치 무너지면 발가락 끊어내는 것보다 고통\"",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238298",
+     "publishedAt": "2026-12-25T08:53:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "1ks2yzh",
+     "outletId": "tvchosun",
+     "title": "'도보투쟁' 장동혁 \"가장 우울한 성탄절\"…박수영 '張 사퇴론'에 대화방 '시끌'",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590136.html",
+     "publishedAt": "2026-12-25T12:33:24.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
    "id": "1ecgiyc",
    "topicId": "1ecgiyc",
    "title": "'전남대 출신' 與 이개호 \"조희대 따위 지키기 전남대답지 못해\"",
@@ -2512,8 +2131,8 @@
     "mbn"
    ],
    "relatedOutletIds": [
-    "donga",
-    "mbc"
+    "mbc",
+    "sbs"
    ],
    "articles": [
     {
@@ -2805,551 +2424,122 @@
    ]
   },
   {
-   "id": "jx86u0",
-   "topicId": "1l1s0b1",
-   "title": "임웅순, 일본 모테기와 통화‥\"내달 셔틀외교 성공개최 협력\"",
+   "id": "732l1o",
+   "topicId": "732l1o",
+   "title": "李대통령 “기득권 반발 따르기 마련…국민께 약속한 일 꼭 해내야”",
    "keywords": [
-    "통화",
-    "일본",
-    "임웅순",
-    "셔틀외교"
+    "해내야",
+    "따르기",
+    "마련",
+    "반발"
    ],
-   "firstAt": "2026-12-23T23:44:50.000Z",
-   "lastAt": "2026-12-25T07:41:00.000Z",
+   "firstAt": "2026-12-26T17:00:07.000Z",
+   "lastAt": "2026-12-27T01:14:21.000Z",
    "outletIds": [
     "chosun",
-    "segye",
-    "seoul",
-    "hani",
+    "donga",
     "mbc",
-    "sbs",
-    "yna",
-    "khan",
-    "tvchosun",
-    "newsis"
-   ],
-   "relatedOutletIds": [
-    "donga",
-    "mbn",
-    "yonhaptv",
-    "jtbc"
-   ],
-   "articles": [
-    {
-     "id": "1jy0yb9",
-     "outletId": "seoul",
-     "title": "한미 외교장관 통화…내년 1월 미국에서 정상회담 후속 협의",
-     "link": "https://www.seoul.co.kr/news/newsView.php?id=20261224500023",
-     "publishedAt": "2026-12-23T23:44:50.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1dfuox5",
-     "outletId": "hani",
-     "title": "임웅순 장관, 일본 외무상과 통화…“셔틀외교 성공적 개최 노력”",
-     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293684.html",
-     "publishedAt": "2026-12-24T15:00:00.000Z",
-     "dateOnly": true,
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "xsh3zc",
-     "outletId": "mbc",
-     "title": "임웅순, 일본 모테기와 통화‥\"내달 셔틀외교 성공개최 협력\"",
-     "link": "https://imnews.imbc.com/news/2026/politics/article/10003172_36911.html",
-     "publishedAt": "2026-12-24T15:00:00.000Z",
-     "dateOnly": true,
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "tpf2dm",
-     "outletId": "segye",
-     "title": "美국무부, 한·미 외교장관 통화 공개…‘무역 흑자’ 언급 없어",
-     "link": "https://www.segye.com/newsView/20261225502767",
-     "publishedAt": "2026-12-25T02:12:25.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "ps6p6w",
-     "outletId": "tvchosun",
-     "title": "임웅순 외교장관, 美·日 외교수장과 잇단 통화…中 왕이와는 내년 1월 추진",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590050.html",
-     "publishedAt": "2026-12-25T03:56:25.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "14cxzjq",
-     "outletId": "yna",
-     "title": "임웅순, 日모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225032100504",
-     "publishedAt": "2026-12-25T04:01:13.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "62xut0",
-     "outletId": "newsis",
-     "title": "임웅순, 日외교와 취임 후 첫 통화…中 왕이 통화는 다음달로 추진",
-     "link": "https://www.newsis.com/view/NISX20261225_0003923976",
-     "publishedAt": "2026-12-25T04:12:57.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "z5hbwr",
-     "outletId": "chosun",
-     "title": "한일 외교장관 통화서 “대외 환경 엄중… 양국 협력 중요”",
-     "link": "https://www.chosun.com/politics/diplomacy-defense/2026/12/25/42X43T6YTVGW3CVUMMTUQ5JLGI/",
-     "publishedAt": "2026-12-25T04:44:54.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1rmb0in",
-     "outletId": "sbs",
-     "title": "임웅순, 일본 모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909728",
-     "publishedAt": "2026-12-25T04:48:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1yl7dki",
-     "outletId": "segye",
-     "title": "임웅순 장관, 日외무와 첫 통화…“셔틀외교 성공위해 노력”",
-     "link": "https://www.segye.com/newsView/20261225503931",
-     "publishedAt": "2026-12-25T05:02:46.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "60n8zw",
-     "outletId": "khan",
-     "title": "임웅순, 미국 이어 일본 외교수장과 첫 통화…중국 왕이와 내년 1월 통화 조율",
-     "link": "https://www.khan.co.kr/article/202612251641001/",
-     "publishedAt": "2026-12-25T07:41:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1lg54th",
-   "topicId": "1lg54th",
-   "title": "김민석 ‘탄핵 철회론’ 일축... “선 넘으면 경고해야”",
-   "keywords": [
-    "넘으면",
-    "경고",
-    "김민석",
-    "철회론"
-   ],
-   "firstAt": "2026-12-23T23:35:00.000Z",
-   "lastAt": "2026-12-24T16:40:00.000Z",
-   "outletIds": [
-    "chosun",
-    "donga",
-    "yonhaptv",
-    "kmib",
-    "segye",
-    "jtbc",
-    "mbn",
-    "tvchosun",
     "newsis",
-    "ohmynews"
-   ],
-   "relatedOutletIds": [
+    "kmib",
+    "mediatoday",
+    "hani",
+    "yonhaptv",
     "sbs"
    ],
-   "articles": [
-    {
-     "id": "18xvwyi",
-     "outletId": "mbn",
-     "title": "대학생 행진 지켜본 김민석 \"숙의 부족 지적, 의미 있는 문제 제기\"",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238046",
-     "publishedAt": "2026-12-23T23:35:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1xx41cf",
-     "outletId": "ohmynews",
-     "title": "대학생 국회 행진 지켜본 김민석 \"민주주의의 한 과정\"",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297015",
-     "publishedAt": "2026-12-23T23:37:56.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "kbe63j",
-     "outletId": "jtbc",
-     "title": "\"철회론, 선 넘으면 경고 사안\"...김민석 \"당론과 다른 생각 절제해야\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334599",
-     "publishedAt": "2026-12-23T23:42:54.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "eq3tpm",
-     "outletId": "chosun",
-     "title": "김민석 ‘탄핵 철회론’ 일축... “선 넘으면 경고해야”",
-     "link": "https://www.chosun.com/politics/assembly/2026/12/24/AY4I5BTWXRDGDKEZNDDBH7HMVQ/",
-     "publishedAt": "2026-12-24T00:03:49.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "4w4bov",
-     "outletId": "newsis",
-     "title": "김민석, '曺탄핵 철회론'에 \"선 넘으면 주의·경고\"…대학생 집회엔 \"의미 있는 문제 제기\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922339",
-     "publishedAt": "2026-12-24T00:07:10.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1gsfwet",
-     "outletId": "donga",
-     "title": "김민석, 曺탄핵 철회론 일축…“선 넘으면 경고해야”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135260092/1",
-     "publishedAt": "2026-12-24T00:20:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "sgv2g0",
-     "outletId": "kmib",
-     "title": "김민석 “탄핵 철회론, 선 넘으면 경고⋯대학생들과는 대화”",
-     "link": "https://www.kmib.co.kr/article/20261224500117",
-     "publishedAt": "2026-12-24T00:40:53.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1xyuiz0",
-     "outletId": "tvchosun",
-     "title": "김민석 \"탄핵, 당론으로 결정…선 넘는 與 의원 경고\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490074.html",
-     "publishedAt": "2026-12-24T01:04:09.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "4pt7h8",
-     "outletId": "mbn",
-     "title": "이언주 \"여당의 품격은 고집 아닌 용기\"…김민석 \"선 넘으면 경고\"",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238075",
-     "publishedAt": "2026-12-24T01:28:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1mddvok",
-     "outletId": "yonhaptv",
-     "title": "與 탄핵 철회론 일축…\"선 넘으면 주의나 경고\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224111507SG7",
-     "publishedAt": "2026-12-24T02:15:07.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "u4wnhx",
-     "outletId": "segye",
-     "title": "자성론 쏟아져도… 김민석, 탄핵 철회론엔 “선 넘으면 경고” [대법원장 탄핵심판]",
-     "link": "https://www.segye.com/newsView/20261224512519",
-     "publishedAt": "2026-12-24T08:26:23.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "bz01kg",
-     "outletId": "donga",
-     "title": "김민석, 당내 탄핵 철회론에 “선 넘으면 경고”… 李는 2주째 침묵",
-     "link": "https://www.donga.com/news/Politics/article/all/20261225/135265133/2",
-     "publishedAt": "2026-12-24T16:40:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "13v10ii",
-   "topicId": "13v10ii",
-   "title": "李대통령 지지율 36%…2주 만에 7%p 하락해 취임 후 최저[NBS]",
-   "keywords": [
-    "지지율",
-    "36",
-    "2주",
-    "취임"
-   ],
-   "firstAt": "2026-12-24T02:19:00.000Z",
-   "lastAt": "2026-12-24T16:40:00.000Z",
-   "outletIds": [
-    "donga",
-    "jtbc",
-    "kmib",
-    "khan",
-    "newsis",
-    "segye",
-    "sbs",
-    "mbc",
-    "yonhaptv",
-    "yna"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "1ibeeyh",
-     "outletId": "kmib",
-     "title": "李 지지율 2주 만에 10% 빠진 28%⋯ 曺 탄핵 인용 26%, 기각·각하 64%",
-     "link": "https://www.kmib.co.kr/article/20261223501914",
-     "publishedAt": null,
-     "seenAt": "2026-12-23T17:12:03.842Z",
-     "source": "rss"
-    },
-    {
-     "id": "1t85azq",
-     "outletId": "donga",
-     "title": "李 지지율 7%p 급락하며 ‘취임 후 최저’ 36%…민주 30%-국힘 28%",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135261120/1",
-     "publishedAt": "2026-12-24T02:19:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1rcaqt6",
-     "outletId": "newsis",
-     "title": "이 대통령 지지율 36%…7%p 하락해 취임 후 최저치[NBS]",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922787",
-     "publishedAt": "2026-12-24T02:22:43.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "uf875i",
-     "outletId": "khan",
-     "title": "이 대통령 지지율 36%…2주새 7%P↓·취임 최저치 경신[NBS]",
-     "link": "https://www.khan.co.kr/article/202612241130001/",
-     "publishedAt": "2026-12-24T02:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1mgv2zb",
-     "outletId": "kmib",
-     "title": "李 지지율 2주 만에 7% 포인트 하락⋯36% 기록 [NBS]",
-     "link": "https://www.kmib.co.kr/article/20261224500361",
-     "publishedAt": "2026-12-24T02:40:07.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1wrfst",
-     "outletId": "segye",
-     "title": "[속보] 李대통령 지지율 36%…2주 만에 7%p 하락해 취임 후 최저[NBS]",
-     "link": "https://www.segye.com/newsView/20261224508185",
-     "publishedAt": "2026-12-24T04:11:32.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1x5ylhy",
-     "outletId": "jtbc",
-     "title": "이 대통령 지지율 36% 취임 후 최저, 2주 사이에 7%포인트 '뚝'",
-     "link": "https://news.jtbc.co.kr/article/NB12334664",
-     "publishedAt": "2026-12-24T05:10:15.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "11vx218",
-     "outletId": "yna",
-     "title": "민주당 지지율 하락에 전남광주 파고드는 야권",
-     "link": "https://www.yna.co.kr/view/AKR20261224131200054",
-     "publishedAt": "2026-12-24T07:17:16.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "15jsc48",
-     "outletId": "sbs",
-     "title": "[민심어때] \"40대·호남 하락폭 상당\" 2주 만에 7%p 급락한 이 대통령 지지율…10%대 박한 평가한 청년 세대",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908803",
-     "publishedAt": "2026-12-24T07:19:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1tx7m99",
-     "outletId": "yonhaptv",
-     "title": "침묵 길어지는 이 대통령…지지율 하락 계속",
-     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224185131mE2",
-     "publishedAt": "2026-12-24T09:51:32.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "eorj4y",
-     "outletId": "mbc",
-     "title": "계속되는 '선택적 침묵'‥지지율은 또 하락",
-     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003112_37012.html",
-     "publishedAt": "2026-12-24T15:00:00.000Z",
-     "dateOnly": true,
-     "seenAt": "2026-12-25T02:30:22.604Z",
-     "source": "rss"
-    },
-    {
-     "id": "1v4vor7",
-     "outletId": "donga",
-     "title": "NBS조사 李지지율 2주새 7%P 하락해 36%",
-     "link": "https://www.donga.com/news/Politics/article/all/20261225/135265129/2",
-     "publishedAt": "2026-12-24T16:40:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "ltgn7r",
-   "topicId": "ltgn7r",
-   "title": "장동혁 “학생들 열망에 독재의 둑 터져”…공주→국회 4박5일 도보행진",
-   "keywords": [
-    "터져",
-    "학생들",
-    "열망",
-    "도보행진"
-   ],
-   "firstAt": "2026-12-23T23:01:00.000Z",
-   "lastAt": "2026-12-24T09:08:00.000Z",
-   "outletIds": [
-    "chosun",
-    "khan",
-    "donga",
-    "tvchosun",
-    "newsis",
-    "segye",
-    "sbs",
-    "yna",
-    "mbn",
-    "mbc"
-   ],
    "relatedOutletIds": [
-    "hani",
-    "jtbc",
-    "yonhaptv"
+    "mbn"
    ],
    "articles": [
     {
-     "id": "161whg3",
-     "outletId": "donga",
-     "title": "장동혁 “민주주의의 밤이었다…학생들 마음 이어 4박5일 도보행진”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135259869/1",
-     "publishedAt": "2026-12-23T23:01:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "eefary",
-     "outletId": "khan",
-     "title": "장동혁 “민주주의 향한 학생 열망 이어 오늘부터 4박5일 도보행진”",
-     "link": "https://www.khan.co.kr/article/202612240803001/",
-     "publishedAt": "2026-12-23T23:03:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1n39h62",
-     "outletId": "newsis",
-     "title": "장동혁 \"학생들 열망으로 독재의 둑 터져\"…도보행진 돌입",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922413",
-     "publishedAt": "2026-12-24T00:28:33.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1uaazt4",
-     "outletId": "yna",
-     "title": "장동혁 \"학생들 열망으로 독재 둑 터져…국민이 이어받아야\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224039700001",
-     "publishedAt": "2026-12-24T00:33:56.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "13ju6n",
-     "outletId": "chosun",
-     "title": "장동혁, 공주서 국회까지 4박5일 도보행진... “대학생 열망 이어야”",
-     "link": "https://www.chosun.com/politics/assembly/2026/12/24/YCOJBBRJUNESZPITM6PHK3HF44/",
-     "publishedAt": "2026-12-24T00:47:40.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "uc5xcz",
-     "outletId": "sbs",
-     "title": "장동혁 \"역사적인 밤, 학생들 열망으로 독재의 둑 터져\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908002",
-     "publishedAt": "2026-12-24T00:50:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "moz7w",
-     "outletId": "donga",
-     "title": "장동혁 “학생들 열망에 독재의 둑 터져”…공주→국회 4박5일 도보행진",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135260486/1",
-     "publishedAt": "2026-12-24T01:04:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "k2ml0a",
-     "outletId": "tvchosun",
-     "title": "\"학생 열망으로 독재 둑 터져\"…장동혁, 4박 5일 도보 행진",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490083.html",
-     "publishedAt": "2026-12-24T01:30:40.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1fg7yqz",
-     "outletId": "tvchosun",
-     "title": "장동혁 \"학생들 열망에 독재의 둑 터져\"…4박 5일 도보행진 돌입",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490114.html",
-     "publishedAt": "2026-12-24T02:16:14.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "z1lpga",
-     "outletId": "segye",
-     "title": "장동혁 “독재의 둑 터져”… 4박5일 도보투쟁",
-     "link": "https://www.segye.com/newsView/20261224512345",
-     "publishedAt": "2026-12-24T08:37:06.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "xvxkfl",
-     "outletId": "mbn",
-     "title": "국힘 \"역사적인 밤, 학생들 새 희망 보여줘\"…공주에서 국회까지 4박 5일 도보 투쟁",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238212",
-     "publishedAt": "2026-12-24T09:08:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1acyryn",
+     "id": "1ylgbzl",
      "outletId": "mbc",
-     "title": "민주, '도보 행진' 장동혁 향해 \"학생들 이용 말고 성찰부터\"",
-     "link": "https://imnews.imbc.com/news/2026/politics/article/10003179_36911.html",
-     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "title": "이 대통령 \"기득권 반발 따르기 마련‥국민께 약속한 일 꼭 해내야\"",
+     "link": "https://imnews.imbc.com/news/2026/politics/article/10003335_36911.html",
+     "publishedAt": "2026-12-26T15:00:00.000Z",
      "dateOnly": true,
-     "seenAt": "2026-12-25T17:12:43.974Z",
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "fc2brj",
+     "outletId": "hani",
+     "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
+     "link": "https://www.hani.co.kr/arti/politics/bluehouse/1293765.html",
+     "publishedAt": "2026-12-26T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "st2zmh",
+     "outletId": "newsis",
+     "title": "이 대통령 \"기득권 반발 따르기 마련…국민께 약속한 일 꼭 해내야\"",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924521",
+     "publishedAt": "2026-12-26T17:00:07.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "17s287v",
+     "outletId": "donga",
+     "title": "李대통령 “기득권 반발 따르기 마련…국민께 약속한 일 꼭 해내야”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261227/135269425/1",
+     "publishedAt": "2026-12-26T22:07:17.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "4xw1gs",
+     "outletId": "sbs",
+     "title": "이 대통령 \"약속드린 일, 해야할 일은 꼭 해내야\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910899",
+     "publishedAt": "2026-12-26T23:21:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "14e2x9j",
+     "outletId": "kmib",
+     "title": "李 “변화에는 늘 기득권 반발 따라⋯해야할 일 할 것”",
+     "link": "https://www.kmib.co.kr/article/20261227500014",
+     "publishedAt": "2026-12-26T23:22:59.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "ip186l",
+     "outletId": "donga",
+     "title": "李 “비난하고 반발해도 해야할 일은 꼭 해내야 한다”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261227/135269749/2",
+     "publishedAt": "2026-12-26T23:51:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "8koba3",
+     "outletId": "yonhaptv",
+     "title": "이 대통령 \"선거 통해 권한 위임…비난·반발해도 해야할 일 해내야\"",
+     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227091550N7c",
+     "publishedAt": "2026-12-27T00:15:52.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "yue3em",
+     "outletId": "chosun",
+     "title": "李, X에 글 9개 “기득권 반발은 따르기 마련”...대학생 집회엔 침묵",
+     "link": "https://www.chosun.com/politics/politics_general/2026/12/27/PENIW7SB5JFATEP3JGFLQTOBMI/",
+     "publishedAt": "2026-12-27T00:32:01.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "11xlolu",
+     "outletId": "mediatoday",
+     "title": "李, ‘한은 이전’ 언론·국힘 반박 이어 “변화에 기득권 반발 따르기 마련”",
+     "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339375",
+     "publishedAt": "2026-12-27T01:14:21.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
      "source": "rss"
     }
    ]
@@ -3379,7 +2569,8 @@
    ],
    "relatedOutletIds": [
     "mbc",
-    "mbn"
+    "mbn",
+    "yonhaptv"
    ],
    "articles": [
     {
@@ -3480,20 +2671,20 @@
    "title": "李대통령 \"반대 무릅쓰고 필요한 일 하라고 국민이 권한 줘\"",
    "keywords": [
     "필요한",
-    "권한",
     "하라고",
-    "국민이"
+    "국민이",
+    "권한"
    ],
    "firstAt": "2026-12-26T05:45:01.000Z",
    "lastAt": "2026-12-26T09:38:45.000Z",
    "outletIds": [
     "hani",
     "newsis",
+    "tvchosun",
     "hankyung",
     "segye",
     "yna",
     "yonhaptv",
-    "tvchosun",
     "khan",
     "kmib"
    ],
@@ -3742,8 +2933,8 @@
    "keywords": [
     "진도",
     "선박",
-    "충돌에",
-    "방지"
+    "방지",
+    "충돌에"
    ],
    "firstAt": "2026-12-24T22:02:29.000Z",
    "lastAt": "2026-12-25T08:43:47.000Z",
@@ -3899,16 +3090,311 @@
    ]
   },
   {
-   "id": "pnczjz",
-   "topicId": "ax0sxw",
+   "id": "f6katy",
+   "topicId": "f6katy",
+   "title": "임웅순, 美루비오와 첫 통화서 \"대미흑자, 불공정 무역 탓 아냐\"",
+   "keywords": [
+    "임웅순",
+    "루비오",
+    "무역",
+    "불공정"
+   ],
+   "firstAt": "2026-12-24T02:00:45.000Z",
+   "lastAt": "2026-12-25T08:06:00.000Z",
+   "outletIds": [
+    "chosun",
+    "donga",
+    "newsis",
+    "segye",
+    "jtbc",
+    "tvchosun",
+    "yna",
+    "yonhaptv",
+    "khan"
+   ],
+   "relatedOutletIds": [
+    "hani",
+    "mbc",
+    "sbs"
+   ],
+   "articles": [
+    {
+     "id": "14fxp2q",
+     "outletId": "segye",
+     "title": "임웅순, 루비오 미 국무장관과 첫 통화…“대미 무역 흑자, 불공정 무역 때문 아냐”",
+     "link": "https://www.segye.com/newsView/20261224506065",
+     "publishedAt": "2026-12-24T02:00:45.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1v7v2n7",
+     "outletId": "jtbc",
+     "title": "임웅순, 루비오에 “대미 무역 흑자, 불공정 무역 때문 아냐”…내년 1월 방미",
+     "link": "https://news.jtbc.co.kr/article/NB12334641",
+     "publishedAt": "2026-12-24T02:17:04.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1360hia",
+     "outletId": "tvchosun",
+     "title": "임웅순-루비오 한미 외교장관 통화…\"대미무역 흑자, 불공정 무역 때문 아냐\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490120.html",
+     "publishedAt": "2026-12-24T02:28:33.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "lvwe1n",
+     "outletId": "newsis",
+     "title": "임웅순, 美루비오와 첫 통화…\"대미 무역흑자, 불공정 무역 기인한 것 아냐\" (종합)",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923273",
+     "publishedAt": "2026-12-24T06:54:56.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "x79130",
+     "outletId": "yna",
+     "title": "임웅순, 美루비오와 첫 통화서 \"대미흑자, 불공정 무역 탓 아냐\"(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261224026151504",
+     "publishedAt": "2026-12-24T07:29:36.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "u19p06",
+     "outletId": "khan",
+     "title": "트럼프 ‘무역적자’ 공세에 부랴부랴 대응 나선 정부···“대미 무역 흑자, 불공정 무역 때문 아냐”",
+     "link": "https://www.khan.co.kr/article/202612241805011/",
+     "publishedAt": "2026-12-24T09:05:01.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "14xu78",
+     "outletId": "segye",
+     "title": "임웅순 “대미 흑자, 불공정 무역 무관”",
+     "link": "https://www.segye.com/newsView/20261224512471",
+     "publishedAt": "2026-12-24T09:21:12.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1mm0322",
+     "outletId": "donga",
+     "title": "임웅순 외교, 루비오에 “韓 대미 흑자는 불공정 무역 탓 아니다”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261224/135264549/1",
+     "publishedAt": "2026-12-24T11:21:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "14nvnwc",
+     "outletId": "newsis",
+     "title": "임웅순, 美루비오와 첫 통화…\"내년 1월 만나 현안 논의하기로…확고한 한미동맹 재확인\"(종합2보)",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923768",
+     "publishedAt": "2026-12-24T11:28:17.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "vrlj5j",
+     "outletId": "khan",
+     "title": "“한국 대미흑자, 불공정 무역 때문 아냐”…정부, 미 ‘통상·안보 압박’ 뒷수습 진땀",
+     "link": "https://www.khan.co.kr/article/202612242137015/",
+     "publishedAt": "2026-12-24T12:37:01.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "13h7ox4",
+     "outletId": "yonhaptv",
+     "title": "李 주재 대미 현안회의…임웅순 \"대미흑자 불공정 무역 탓 아냐\"",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224230242DbY",
+     "publishedAt": "2026-12-24T14:02:42.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "g4tkh1",
+     "outletId": "donga",
+     "title": "임웅순, 루비오와 첫 통화 “대미흑자, 美산업 뒷받침하다 늘어나”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135264915/2",
+     "publishedAt": "2026-12-24T16:40:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1cmpqo7",
+     "outletId": "newsis",
+     "title": "美국무부 \"북한 비핵화 공동 목표\"…루비오·임웅순 첫 통화 공개",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923832",
+     "publishedAt": "2026-12-24T18:23:19.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "17kg4ig",
+     "outletId": "chosun",
+     "title": "美국무부 “루비오, 임웅순 장관과 한·미·일 협력 및 北비핵화 논의”",
+     "link": "https://www.chosun.com/international/us/2026/12/25/TA7P2ABKAZA3ZGGCWSTE7XF4VY/",
+     "publishedAt": "2026-12-24T20:49:17.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "tpf2dm",
+     "outletId": "segye",
+     "title": "美국무부, 한·미 외교장관 통화 공개…‘무역 흑자’ 언급 없어",
+     "link": "https://www.segye.com/newsView/20261225502767",
+     "publishedAt": "2026-12-25T02:12:25.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "6m8z77",
+     "outletId": "donga",
+     "title": "“한미 동맹 강화-北비핵화 공동 목표”…루비오-임웅순 첫 통화 내용 공개",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266826/1",
+     "publishedAt": "2026-12-25T08:06:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "1r1x0sy",
+   "topicId": "1r1x0sy",
+   "title": "李대통령 지지율 36%…2주 만에 7%p 하락해 취임 후 최저[NBS]",
+   "keywords": [
+    "지지율",
+    "36",
+    "취임",
+    "2주"
+   ],
+   "firstAt": "2026-12-24T02:19:00.000Z",
+   "lastAt": "2026-12-24T16:40:00.000Z",
+   "outletIds": [
+    "donga",
+    "jtbc",
+    "kmib",
+    "khan",
+    "newsis",
+    "segye",
+    "mbc",
+    "yonhaptv",
+    "sbs"
+   ],
+   "relatedOutletIds": [
+    "yna"
+   ],
+   "articles": [
+    {
+     "id": "1t85azq",
+     "outletId": "donga",
+     "title": "李 지지율 7%p 급락하며 ‘취임 후 최저’ 36%…민주 30%-국힘 28%",
+     "link": "https://www.donga.com/news/Politics/article/all/20261224/135261120/1",
+     "publishedAt": "2026-12-24T02:19:00.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1rcaqt6",
+     "outletId": "newsis",
+     "title": "이 대통령 지지율 36%…7%p 하락해 취임 후 최저치[NBS]",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922787",
+     "publishedAt": "2026-12-24T02:22:43.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "uf875i",
+     "outletId": "khan",
+     "title": "이 대통령 지지율 36%…2주새 7%P↓·취임 최저치 경신[NBS]",
+     "link": "https://www.khan.co.kr/article/202612241130001/",
+     "publishedAt": "2026-12-24T02:30:00.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1mgv2zb",
+     "outletId": "kmib",
+     "title": "李 지지율 2주 만에 7% 포인트 하락⋯36% 기록 [NBS]",
+     "link": "https://www.kmib.co.kr/article/20261224500361",
+     "publishedAt": "2026-12-24T02:40:07.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1wrfst",
+     "outletId": "segye",
+     "title": "[속보] 李대통령 지지율 36%…2주 만에 7%p 하락해 취임 후 최저[NBS]",
+     "link": "https://www.segye.com/newsView/20261224508185",
+     "publishedAt": "2026-12-24T04:11:32.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1x5ylhy",
+     "outletId": "jtbc",
+     "title": "이 대통령 지지율 36% 취임 후 최저, 2주 사이에 7%포인트 '뚝'",
+     "link": "https://news.jtbc.co.kr/article/NB12334664",
+     "publishedAt": "2026-12-24T05:10:15.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "15jsc48",
+     "outletId": "sbs",
+     "title": "[민심어때] \"40대·호남 하락폭 상당\" 2주 만에 7%p 급락한 이 대통령 지지율…10%대 박한 평가한 청년 세대",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908803",
+     "publishedAt": "2026-12-24T07:19:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1tx7m99",
+     "outletId": "yonhaptv",
+     "title": "침묵 길어지는 이 대통령…지지율 하락 계속",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224185131mE2",
+     "publishedAt": "2026-12-24T09:51:32.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "eorj4y",
+     "outletId": "mbc",
+     "title": "계속되는 '선택적 침묵'‥지지율은 또 하락",
+     "link": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003112_37012.html",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "1v4vor7",
+     "outletId": "donga",
+     "title": "NBS조사 李지지율 2주새 7%P 하락해 36%",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135265129/2",
+     "publishedAt": "2026-12-24T16:40:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "8w5p9v",
+   "topicId": "8w5p9v",
    "title": "정점식, 이 대통령 '필버 중단 요청'에 \"탄핵 취소하면 중단될 것\"",
    "keywords": [
     "필버",
-    "요청",
     "중단",
+    "입장",
     "정점식"
    ],
-   "firstAt": "2026-12-26T03:55:36.000Z",
+   "firstAt": "2026-12-24T13:16:38.000Z",
    "lastAt": "2026-12-26T10:22:48.000Z",
    "outletIds": [
     "hankyung",
@@ -3922,15 +3408,21 @@
    ],
    "relatedOutletIds": [
     "chosun",
-    "donga",
-    "mediatoday",
     "jtbc",
     "khan",
-    "tvchosun",
-    "hani",
-    "kmib"
+    "kmib",
+    "tvchosun"
    ],
    "articles": [
+    {
+     "id": "1mp3863",
+     "outletId": "newsis",
+     "title": "국힘 \"이 대통령, 청년 앞에선 왜 묵비권인가…대법원장 탄핵 입장 밝혀야\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923808",
+     "publishedAt": "2026-12-24T13:16:38.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
     {
      "id": "1vewe8",
      "outletId": "mbc",
@@ -3939,6 +3431,15 @@
      "publishedAt": "2026-12-25T15:00:00.000Z",
      "dateOnly": true,
      "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "55tea6",
+     "outletId": "newsis",
+     "title": "국힘 \"李, 불편한 민심에 선택적 침묵…曺탄핵 입장 밝혀야\"",
+     "link": "https://www.newsis.com/view/NISX20261226_0003924268",
+     "publishedAt": "2026-12-26T01:40:04.000Z",
+     "seenAt": "2026-12-26T02:17:36.554Z",
      "source": "rss"
     },
     {
@@ -3996,24 +3497,6 @@
      "source": "rss"
     },
     {
-     "id": "7a5oe6",
-     "outletId": "yna",
-     "title": "野, 李대통령 '필버중단 요청·한은이전 반대비판'에 \"비겁·찌질\"(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261226032051001",
-     "publishedAt": "2026-12-26T09:10:24.000Z",
-     "seenAt": "2026-12-26T16:16:08.681Z",
-     "source": "rss"
-    },
-    {
-     "id": "13ed8f6",
-     "outletId": "yna",
-     "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261226028452001",
-     "publishedAt": "2026-12-26T09:54:17.000Z",
-     "seenAt": "2026-12-26T16:16:08.681Z",
-     "source": "rss"
-    },
-    {
      "id": "sgcbqd",
      "outletId": "yonhaptv",
      "title": "野 \"탄핵 입장부터 밝혀야…소추 취소하면 필버 중단\"",
@@ -4029,8 +3512,8 @@
    "topicId": "19vpga0",
    "title": "李대통령 “국정 나침반 되는 국민께 성과로 보답하도록 최선”",
    "keywords": [
-    "국민께",
     "성과로",
+    "국민께",
     "나침반",
     "되는"
    ],
@@ -4140,101 +3623,115 @@
    ]
   },
   {
-   "id": "1516dnx",
-   "topicId": "1516dnx",
-   "title": "이언주 '曺탄핵 책임 통감' 현수막에 '발칵'…결국 철거",
+   "id": "1t790ra",
+   "topicId": "f6katy",
+   "title": "임웅순, 일본 모테기와 통화‥\"내달 셔틀외교 성공개최 협력\"",
    "keywords": [
-    "통감",
-    "현수막",
-    "이언주",
-    "책임"
+    "통화",
+    "임웅순",
+    "일본",
+    "셔틀외교"
    ],
-   "firstAt": "2026-12-24T00:44:39.000Z",
-   "lastAt": "2026-12-25T01:23:44.000Z",
+   "firstAt": "2026-12-24T02:12:00.000Z",
+   "lastAt": "2026-12-25T07:41:00.000Z",
    "outletIds": [
-    "donga",
+    "hani",
+    "segye",
+    "mbc",
+    "sbs",
+    "yna",
+    "khan",
     "tvchosun",
-    "hankyung",
-    "newsis",
-    "kmib",
-    "mbn",
-    "jtbc",
-    "seoul"
+    "newsis"
    ],
    "relatedOutletIds": [
-    "yna"
+    "chosun",
+    "donga",
+    "jtbc",
+    "yonhaptv"
    ],
    "articles": [
     {
-     "id": "1cg167q",
+     "id": "6q689y",
+     "outletId": "sbs",
+     "title": "임웅순, 미국 루비오와 취임 후 첫 통화…다음 달 방미",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908265",
+     "publishedAt": "2026-12-24T02:12:00.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1dfuox5",
+     "outletId": "hani",
+     "title": "임웅순 장관, 일본 외무상과 통화…“셔틀외교 성공적 개최 노력”",
+     "link": "https://www.hani.co.kr/arti/politics/politics_general/1293684.html",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "xsh3zc",
+     "outletId": "mbc",
+     "title": "임웅순, 일본 모테기와 통화‥\"내달 셔틀외교 성공개최 협력\"",
+     "link": "https://imnews.imbc.com/news/2026/politics/article/10003172_36911.html",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "ps6p6w",
      "outletId": "tvchosun",
-     "title": "이언주, 지역구 용인에 '탄핵소추 책임 통감' 현수막 내걸어…與 내부선 \"철회 없다\" 선 그어",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490065.html",
-     "publishedAt": "2026-12-24T00:44:39.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "title": "임웅순 외교장관, 美·日 외교수장과 잇단 통화…中 왕이와는 내년 1월 추진",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590050.html",
+     "publishedAt": "2026-12-25T03:56:25.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
     {
-     "id": "17jj2vz",
-     "outletId": "mbn",
-     "title": "[단독] 이언주 \"탄핵소추 책임 통감\" 현수막에 민주당 단체 대화방서 \"빨리 철거하라\" 성토",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238089",
-     "publishedAt": "2026-12-24T02:05:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "14cxzjq",
+     "outletId": "yna",
+     "title": "임웅순, 日모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
+     "link": "https://www.yna.co.kr/view/AKR20261225032100504",
+     "publishedAt": "2026-12-25T04:01:13.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
     {
-     "id": "1x6gkll",
-     "outletId": "jtbc",
-     "title": "\"조희대 탄핵 멈추지 못한 책임 통감\" 현수막 내건 이언주",
-     "link": "https://news.jtbc.co.kr/article/NB12334636",
-     "publishedAt": "2026-12-24T02:08:42.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "3ajbe0",
+     "id": "62xut0",
      "outletId": "newsis",
-     "title": "이언주, '대법원장 탄핵 책임 통감' 현수막에 당내 비판…결국 철거",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923157",
-     "publishedAt": "2026-12-24T05:51:24.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
+     "title": "임웅순, 日외교와 취임 후 첫 통화…中 왕이 통화는 다음달로 추진",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923976",
+     "publishedAt": "2026-12-25T04:12:57.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
     {
-     "id": "ytd29z",
-     "outletId": "seoul",
-     "title": "걸었다가 하루 만에 떼버린 ‘책임 통감’ 현수막…이언주 ‘소신 발언’에 與 내부 부글부글",
-     "link": "https://www.seoul.co.kr/news/newsView.php?id=20261224500216",
-     "publishedAt": "2026-12-24T07:04:34.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
+     "id": "1rmb0in",
+     "outletId": "sbs",
+     "title": "임웅순, 일본 모테기와 통화…\"내달 셔틀외교 성공개최 협력\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909728",
+     "publishedAt": "2026-12-25T04:48:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
     {
-     "id": "mokyd5",
-     "outletId": "donga",
-     "title": "이언주 ‘조희대 탄핵 못 멈춘 책임 통감’ 지역구 현수막 내렸다",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135264030/1",
-     "publishedAt": "2026-12-24T08:45:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
+     "id": "1yl7dki",
+     "outletId": "segye",
+     "title": "임웅순 장관, 日외무와 첫 통화…“셔틀외교 성공위해 노력”",
+     "link": "https://www.segye.com/newsView/20261225503931",
+     "publishedAt": "2026-12-25T05:02:46.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
     {
-     "id": "142wv7t",
-     "outletId": "kmib",
-     "title": "대학교 앞 ‘탄핵 책임 통감’ 현수막 걸었던 이언주, 논란에 철거",
-     "link": "https://www.kmib.co.kr/article/20261224501768",
-     "publishedAt": "2026-12-24T10:22:44.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1tbd0bm",
-     "outletId": "hankyung",
-     "title": "이언주 '曺탄핵 책임 통감' 현수막에 '발칵'…결국 철거",
-     "link": "https://www.hankyung.com/article/2026122519137",
-     "publishedAt": "2026-12-25T01:23:44.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
+     "id": "60n8zw",
+     "outletId": "khan",
+     "title": "임웅순, 미국 이어 일본 외교수장과 첫 통화…중국 왕이와 내년 1월 통화 조율",
+     "link": "https://www.khan.co.kr/article/202612251641001/",
+     "publishedAt": "2026-12-25T07:41:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     }
    ]
@@ -4530,265 +4027,16 @@
    ]
   },
   {
-   "id": "fnxcan",
-   "topicId": "fnxcan",
-   "title": "국힘 송언석, '한국은행 지방 이전 방지법' 발의",
-   "keywords": [
-    "한국은행",
-    "발의",
-    "방지법",
-    "송언석"
-   ],
-   "firstAt": "2026-12-23T23:00:07.000Z",
-   "lastAt": "2026-12-24T12:29:57.000Z",
-   "outletIds": [
-    "hankyung",
-    "segye",
-    "yna",
-    "yonhaptv",
-    "newsis",
-    "jtbc",
-    "mbn",
-    "tvchosun"
-   ],
-   "relatedOutletIds": [
-    "kmib",
-    "donga",
-    "mediatoday"
-   ],
-   "articles": [
-    {
-     "id": "qm7tlk",
-     "outletId": "yna",
-     "title": "국힘 송언석, '한국은행 지방 이전 방지법' 발의",
-     "link": "https://www.yna.co.kr/view/AKR20261223173900001",
-     "publishedAt": "2026-12-23T23:00:07.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "a2usqw",
-     "outletId": "segye",
-     "title": "국힘 송언석, '한국은행 지방 이전 방지법' 발의",
-     "link": "https://www.segye.com/newsView/20261224502337",
-     "publishedAt": "2026-12-23T23:17:21.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "j6wy8o",
-     "outletId": "hankyung",
-     "title": "국힘, '한은 지방 이전 방지법' 발의…\"즉각 전면 재검토해야\"",
-     "link": "https://www.hankyung.com/article/2026122495217",
-     "publishedAt": "2026-12-23T23:25:41.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1yxbybs",
-     "outletId": "tvchosun",
-     "title": "[아침에 PICK] 한국은행, 세종으로?…한은 노조 \"전면전\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490045.html",
-     "publishedAt": "2026-12-23T23:40:48.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "pep1o0",
-     "outletId": "yonhaptv",
-     "title": "국힘 송언석, '한국은행 지방 이전 방지법' 발의",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224085040Fof",
-     "publishedAt": "2026-12-23T23:50:41.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "aszc50",
-     "outletId": "mbn",
-     "title": "한은 노조 이전 반발 민주 \"한국은행, '서울은행' 아냐…기득권 지키려는 태도\"",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238093",
-     "publishedAt": "2026-12-24T02:11:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1xhgn4u",
-     "outletId": "newsis",
-     "title": "\"세종 가면 돈이 휴지조각 되나?\"…한국은행 지방이전 반발에 누리꾼들 '시끌'",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923065",
-     "publishedAt": "2026-12-24T05:41:57.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1h3s0w4",
-     "outletId": "newsis",
-     "title": "한국은행 세종 이전 입법 본격화…강준현, 개정안 대표 발의",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923557",
-     "publishedAt": "2026-12-24T07:59:27.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1s4o7dl",
-     "outletId": "jtbc",
-     "title": "[앵커 한마디] 한국은행에 어울립니까",
-     "link": "https://news.jtbc.co.kr/article/NB12334706",
-     "publishedAt": "2026-12-24T12:29:57.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "70kva4",
-   "topicId": "70kva4",
-   "title": "김의겸, 대학생 집회에 \"민주당 싫은 정서 축적…조희대는 핑계·빌미\"",
-   "keywords": [
-    "김의겸",
-    "집회에",
-    "핑계",
-    "조희대"
-   ],
-   "firstAt": "2026-12-24T00:00:33.000Z",
-   "lastAt": "2026-12-24T12:26:34.000Z",
-   "outletIds": [
-    "chosun",
-    "jtbc",
-    "tvchosun",
-    "mbn",
-    "newsis",
-    "yonhaptv",
-    "sbs",
-    "yna"
-   ],
-   "relatedOutletIds": [
-    "khan",
-    "donga",
-    "kmib"
-   ],
-   "articles": [
-    {
-     "id": "1dbefgy",
-     "outletId": "chosun",
-     "title": "김의겸, 대학생 집회행렬에 “민주당 싫은 정서 축적돼...조희대는 핑계고 빌미”",
-     "link": "https://www.chosun.com/politics/assembly/2026/12/24/PYA7FT5QUJGMTNY62M4H6CMHTA/",
-     "publishedAt": "2026-12-24T00:00:33.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1p9yvo2",
-     "outletId": "yonhaptv",
-     "title": "김의겸, 대학생 집회에 \"민주당 싫은 정서 축적…조희대는 핑계·빌미\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224100548YmF",
-     "publishedAt": "2026-12-24T01:05:50.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1x14k7y",
-     "outletId": "newsis",
-     "title": "與김의겸, 대학생 탄핵 반대 집회에 \"조희대는 핑계…'민주당 싫다'는 정서 축적\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922624",
-     "publishedAt": "2026-12-24T01:25:25.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1vathr",
-     "outletId": "yna",
-     "title": "與김의겸, 대학생 집회에 \"조희대는 핑계…'與싫다' 정서가 계기\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224061900001",
-     "publishedAt": "2026-12-24T01:48:48.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "aizqg1",
-     "outletId": "mbn",
-     "title": "김의겸, 대학생 집회에 \"조희대는 핑계…민주당이 싫다는 감정\"",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238094",
-     "publishedAt": "2026-12-24T02:11:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "14ea713",
-     "outletId": "tvchosun",
-     "title": "'대법 판결 첫 취소' 김의겸 \"조희대 탄핵 연장선상 결정 기대\"…소추단 \"공식 입장 아냐\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490103.html",
-     "publishedAt": "2026-12-24T02:11:39.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "16hnv24",
-     "outletId": "sbs",
-     "title": "김의겸, 대학생 집회에 \"조희대는 핑계…'민주당 싫다' 정서가 계기\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908292",
-     "publishedAt": "2026-12-24T02:20:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1x5sai0",
-     "outletId": "jtbc",
-     "title": "김의겸, 대학생 탄핵 반대 집회에 \"조희대는 핑계고 빌미\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334648",
-     "publishedAt": "2026-12-24T02:49:24.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "4hmvjb",
-     "outletId": "newsis",
-     "title": "與김의겸, 대학생 탄핵 반대 집회에 \"'민주당 싫다'는 정서 축적…제 자신부터 돌아봐\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922902",
-     "publishedAt": "2026-12-24T04:29:18.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "3e74ed",
-     "outletId": "tvchosun",
-     "title": "김의겸, 대학생 집회에 \"조희대는 핑계고 빌미…민주당이 싫은 것\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490211.html",
-     "publishedAt": "2026-12-24T08:12:42.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1xg1cow",
-     "outletId": "jtbc",
-     "title": "[오늘 한 컷] \"조희대는 핑계고 빌미고…\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334679",
-     "publishedAt": "2026-12-24T09:36:59.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1yuikz1",
-     "outletId": "tvchosun",
-     "title": "요지부동 與, '탄핵 철회 불가' 고수…김의겸 \"조희대는 핑계·빌미\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490255.html",
-     "publishedAt": "2026-12-24T12:26:34.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1bfuoyo",
-   "topicId": "1bfuoyo",
+   "id": "gz8z9a",
+   "topicId": "gz8z9a",
    "title": "조국, ‘탄핵 철회’ 주장 민주당 의원들에 “비겁 그 자체”",
    "keywords": [
-    "의원들",
-    "자체",
     "비겁",
-    "조국"
+    "조국",
+    "의원들",
+    "자체"
    ],
-   "firstAt": "2026-12-24T12:24:01.000Z",
+   "firstAt": "2026-12-25T05:05:00.000Z",
    "lastAt": "2026-12-26T02:26:32.000Z",
    "outletIds": [
     "hani",
@@ -4797,27 +4045,16 @@
     "tvchosun",
     "khan",
     "mbc",
-    "hankyung"
+    "mediatoday"
    ],
    "relatedOutletIds": [
-    "seoul",
     "chosun",
     "donga",
-    "mediatoday",
-    "ohmynews",
+    "hankyung",
     "sbs",
     "yna"
    ],
    "articles": [
-    {
-     "id": "13hx9dz",
-     "outletId": "khan",
-     "title": "대학생들 시위에 “충격 그 자체” 여 의원들 당혹·자괴감",
-     "link": "https://www.khan.co.kr/article/202612242124015/",
-     "publishedAt": "2026-12-24T12:24:01.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
     {
      "id": "7p6go2",
      "outletId": "hani",
@@ -4866,11 +4103,11 @@
      "source": "rss"
     },
     {
-     "id": "a73xh4",
-     "outletId": "hankyung",
-     "title": "'쉿'…자체 여론조사 돌리는 의원들",
-     "link": "https://www.hankyung.com/article/2026122523581",
-     "publishedAt": "2026-12-25T09:08:50.000Z",
+     "id": "zfm3v4",
+     "outletId": "mediatoday",
+     "title": "조국 “계엄과 曺탄핵, 같은 권한남용 아냐”…여권 내 탄핵 철회론엔 “비겁”",
+     "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339360",
+     "publishedAt": "2026-12-25T12:43:48.000Z",
      "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
@@ -5008,7 +4245,6 @@
     "yonhaptv"
    ],
    "relatedOutletIds": [
-    "donga",
     "sbs",
     "tvchosun"
    ],
@@ -5116,6 +4352,97 @@
    ]
   },
   {
+   "id": "oqt4s3",
+   "topicId": "oqt4s3",
+   "title": "이언주 '曺탄핵 책임 통감' 현수막에 '발칵'…결국 철거",
+   "keywords": [
+    "통감",
+    "현수막",
+    "이언주",
+    "책임"
+   ],
+   "firstAt": "2026-12-24T02:05:00.000Z",
+   "lastAt": "2026-12-25T01:23:44.000Z",
+   "outletIds": [
+    "donga",
+    "jtbc",
+    "hankyung",
+    "newsis",
+    "kmib",
+    "mbn",
+    "seoul"
+   ],
+   "relatedOutletIds": [
+    "khan",
+    "yna"
+   ],
+   "articles": [
+    {
+     "id": "17jj2vz",
+     "outletId": "mbn",
+     "title": "[단독] 이언주 \"탄핵소추 책임 통감\" 현수막에 민주당 단체 대화방서 \"빨리 철거하라\" 성토",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238089",
+     "publishedAt": "2026-12-24T02:05:00.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1x6gkll",
+     "outletId": "jtbc",
+     "title": "\"조희대 탄핵 멈추지 못한 책임 통감\" 현수막 내건 이언주",
+     "link": "https://news.jtbc.co.kr/article/NB12334636",
+     "publishedAt": "2026-12-24T02:08:42.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "3ajbe0",
+     "outletId": "newsis",
+     "title": "이언주, '대법원장 탄핵 책임 통감' 현수막에 당내 비판…결국 철거",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923157",
+     "publishedAt": "2026-12-24T05:51:24.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "ytd29z",
+     "outletId": "seoul",
+     "title": "걸었다가 하루 만에 떼버린 ‘책임 통감’ 현수막…이언주 ‘소신 발언’에 與 내부 부글부글",
+     "link": "https://www.seoul.co.kr/news/newsView.php?id=20261224500216",
+     "publishedAt": "2026-12-24T07:04:34.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "mokyd5",
+     "outletId": "donga",
+     "title": "이언주 ‘조희대 탄핵 못 멈춘 책임 통감’ 지역구 현수막 내렸다",
+     "link": "https://www.donga.com/news/Politics/article/all/20261224/135264030/1",
+     "publishedAt": "2026-12-24T08:45:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "142wv7t",
+     "outletId": "kmib",
+     "title": "대학교 앞 ‘탄핵 책임 통감’ 현수막 걸었던 이언주, 논란에 철거",
+     "link": "https://www.kmib.co.kr/article/20261224501768",
+     "publishedAt": "2026-12-24T10:22:44.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1tbd0bm",
+     "outletId": "hankyung",
+     "title": "이언주 '曺탄핵 책임 통감' 현수막에 '발칵'…결국 철거",
+     "link": "https://www.hankyung.com/article/2026122519137",
+     "publishedAt": "2026-12-25T01:23:44.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
    "id": "vjx0ch",
    "topicId": "vjx0ch",
    "title": "김민석 친형 김민웅, 탄핵 규탄 대학생에 \"반지성 극치…美 공작 의심\"",
@@ -5136,10 +4463,7 @@
     "mbn"
    ],
    "relatedOutletIds": [
-    "donga",
-    "kmib",
-    "ohmynews",
-    "yonhaptv"
+    "donga"
    ],
    "articles": [
     {
@@ -5232,8 +4556,8 @@
    "keywords": [
     "메시지",
     "정치의",
-    "성탄",
-    "책임"
+    "책임",
+    "성탄"
    ],
    "firstAt": "2026-12-25T01:15:45.000Z",
    "lastAt": "2026-12-25T16:40:00.000Z",
@@ -5404,7 +4728,7 @@
    ]
   },
   {
-   "id": "1bl1hy0",
+   "id": "883c5",
    "topicId": "19vpga0",
    "title": "이 대통령, 성탄 메시지 “매 순간 더 치열하게 국정 임하겠다”",
    "keywords": [
@@ -5413,7 +4737,7 @@
     "메시지",
     "성탄"
    ],
-   "firstAt": "2026-12-24T00:34:00.000Z",
+   "firstAt": "2026-12-25T01:09:57.000Z",
    "lastAt": "2026-12-25T02:04:13.000Z",
    "outletIds": [
     "donga",
@@ -5435,15 +4759,6 @@
     "mbn"
    ],
    "articles": [
-    {
-     "id": "1tfi7rb",
-     "outletId": "khan",
-     "title": "이 대통령, 새해 연하장 발송…“더 치열하게 임하고 세심히 살피겠다”",
-     "link": "https://www.khan.co.kr/article/202612240934001/",
-     "publishedAt": "2026-12-24T00:34:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
     {
      "id": "1w4t542",
      "outletId": "mbc",
@@ -5591,6 +4906,124 @@
    ]
   },
   {
+   "id": "11kcep4",
+   "topicId": "11kcep4",
+   "title": "與김의겸, 대학생 탄핵 반대 집회에 \"조희대는 핑계…'민주당 싫다'는 정서 축적\"",
+   "keywords": [
+    "김의겸",
+    "집회에",
+    "핑계",
+    "조희대"
+   ],
+   "firstAt": "2026-12-24T01:25:25.000Z",
+   "lastAt": "2026-12-24T12:26:34.000Z",
+   "outletIds": [
+    "jtbc",
+    "tvchosun",
+    "mbn",
+    "newsis",
+    "sbs",
+    "yna"
+   ],
+   "relatedOutletIds": [
+    "donga",
+    "khan",
+    "kmib"
+   ],
+   "articles": [
+    {
+     "id": "1x14k7y",
+     "outletId": "newsis",
+     "title": "與김의겸, 대학생 탄핵 반대 집회에 \"조희대는 핑계…'민주당 싫다'는 정서 축적\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922624",
+     "publishedAt": "2026-12-24T01:25:25.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1vathr",
+     "outletId": "yna",
+     "title": "與김의겸, 대학생 집회에 \"조희대는 핑계…'與싫다' 정서가 계기\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224061900001",
+     "publishedAt": "2026-12-24T01:48:48.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "aizqg1",
+     "outletId": "mbn",
+     "title": "김의겸, 대학생 집회에 \"조희대는 핑계…민주당이 싫다는 감정\"",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238094",
+     "publishedAt": "2026-12-24T02:11:00.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "14ea713",
+     "outletId": "tvchosun",
+     "title": "'대법 판결 첫 취소' 김의겸 \"조희대 탄핵 연장선상 결정 기대\"…소추단 \"공식 입장 아냐\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490103.html",
+     "publishedAt": "2026-12-24T02:11:39.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "16hnv24",
+     "outletId": "sbs",
+     "title": "김의겸, 대학생 집회에 \"조희대는 핑계…'민주당 싫다' 정서가 계기\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908292",
+     "publishedAt": "2026-12-24T02:20:00.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1x5sai0",
+     "outletId": "jtbc",
+     "title": "김의겸, 대학생 탄핵 반대 집회에 \"조희대는 핑계고 빌미\"",
+     "link": "https://news.jtbc.co.kr/article/NB12334648",
+     "publishedAt": "2026-12-24T02:49:24.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "4hmvjb",
+     "outletId": "newsis",
+     "title": "與김의겸, 대학생 탄핵 반대 집회에 \"'민주당 싫다'는 정서 축적…제 자신부터 돌아봐\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922902",
+     "publishedAt": "2026-12-24T04:29:18.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "3e74ed",
+     "outletId": "tvchosun",
+     "title": "김의겸, 대학생 집회에 \"조희대는 핑계고 빌미…민주당이 싫은 것\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490211.html",
+     "publishedAt": "2026-12-24T08:12:42.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1xg1cow",
+     "outletId": "jtbc",
+     "title": "[오늘 한 컷] \"조희대는 핑계고 빌미고…\"",
+     "link": "https://news.jtbc.co.kr/article/NB12334679",
+     "publishedAt": "2026-12-24T09:36:59.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1yuikz1",
+     "outletId": "tvchosun",
+     "title": "요지부동 與, '탄핵 철회 불가' 고수…김의겸 \"조희대는 핑계·빌미\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490255.html",
+     "publishedAt": "2026-12-24T12:26:34.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
    "id": "zdn2pz",
    "topicId": "s56vfp",
    "title": "張, 당내외 '탄핵반대 도보투쟁' 비판에 \"청년 열정 짓밟나…비겁\"",
@@ -5682,7 +5115,7 @@
     "민생법",
     "처리는",
     "막나",
-    "청년"
+    "학생"
    ],
    "firstAt": "2026-12-26T02:46:18.000Z",
    "lastAt": "2026-12-26T07:47:27.000Z",
@@ -5901,87 +5334,78 @@
    ]
   },
   {
-   "id": "vjmvez",
-   "topicId": "vjmvez",
-   "title": "與 탄핵소추단, 청년들과 만난다…\"29일 수원에서 만날 것\"",
+   "id": "zs4pfo",
+   "topicId": "zs4pfo",
+   "title": "‘명태균 무상 여론조사’ 尹도 무죄 확정",
    "keywords": [
-    "29일",
-    "만날",
-    "여당",
-    "탄핵소추단"
+    "여론조사",
+    "무죄",
+    "명태균",
+    "확정"
    ],
-   "firstAt": "2026-12-24T01:48:43.000Z",
-   "lastAt": "2026-12-25T23:38:54.000Z",
+   "firstAt": "2026-12-24T02:23:00.000Z",
+   "lastAt": "2026-12-25T09:08:50.000Z",
    "outletIds": [
-    "chosun",
+    "donga",
+    "mbn",
     "newsis",
-    "tvchosun",
-    "yonhaptv",
-    "yna"
+    "mediatoday",
+    "hankyung"
    ],
    "relatedOutletIds": [],
    "articles": [
     {
-     "id": "s7t8nj",
-     "outletId": "newsis",
-     "title": "與 \"오는 29일 본회의 개최…국힘, 민생법안 등 처리 협조해야\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922685",
-     "publishedAt": "2026-12-24T01:48:43.000Z",
+     "id": "kfeghx",
+     "outletId": "donga",
+     "title": "[속보]김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
+     "link": "https://www.donga.com/news/Politics/article/all/20261224/135261118/1",
+     "publishedAt": "2026-12-24T02:23:00.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "scry40",
-     "outletId": "yna",
-     "title": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
-     "link": "https://www.yna.co.kr/view/AKR20261224078800001",
-     "publishedAt": "2026-12-24T03:06:41.000Z",
+     "id": "9z0j23",
+     "outletId": "mbn",
+     "title": "[현장영상] 윤석열도 '명태균 여론조사 수수' 무죄 확정...선고 풀영상",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238096",
+     "publishedAt": "2026-12-24T02:37:00.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "9cmjo7",
-     "outletId": "chosun",
-     "title": "與 탄핵소추단, 직접 청년과 만난다...“29일 수원서 만날 것”",
-     "link": "https://www.chosun.com/politics/assembly/2026/12/25/CQMXBYDINJE5VJE5DDHSD76Z7Y/",
-     "publishedAt": "2026-12-25T05:38:33.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "77ojmx",
+     "id": "7veh3i",
      "outletId": "newsis",
-     "title": "與 탄핵소추단, 청년들과 만난다…\"29일 수원에서 만날 것\"",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924035",
-     "publishedAt": "2026-12-25T06:52:36.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
+     "title": "與, 尹 '명태균 무상 여론조사' 혐의 무죄 확정에 \"정치 브로커에 날개 달아줘\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922866",
+     "publishedAt": "2026-12-24T03:25:56.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "ewh1lk",
-     "outletId": "yonhaptv",
-     "title": "민주 \"국힘, 필버 철회하고 29일 본회의서 민생법안 표결 나서야\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225164404Q4Y",
-     "publishedAt": "2026-12-25T07:44:06.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
+     "id": "7z7fai",
+     "outletId": "mediatoday",
+     "title": "윤석열 여론조사 무상수수 무죄 확정 “정치활동 아니다”",
+     "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339331",
+     "publishedAt": "2026-12-24T03:59:11.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "b81ykm",
-     "outletId": "tvchosun",
-     "title": "與 탄핵소추단 \"29일 수원에서 청년들 만날 계획\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590092.html",
-     "publishedAt": "2026-12-25T08:08:08.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
+     "id": "1wgnmcn",
+     "outletId": "donga",
+     "title": "‘명태균 무상 여론조사’ 尹도 무죄 확정",
+     "link": "https://www.donga.com/news/Society/article/all/20261224/135265143/2",
+     "publishedAt": "2026-12-24T16:40:00.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
      "source": "rss"
     },
     {
-     "id": "19z7r5b",
-     "outletId": "yonhaptv",
-     "title": "일몰법 표류에 '네탓' 공방…29일 본회의 분수령",
-     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226083853Mp5",
-     "publishedAt": "2026-12-25T23:38:54.000Z",
-     "seenAt": "2026-12-26T02:17:36.554Z",
+     "id": "a73xh4",
+     "outletId": "hankyung",
+     "title": "'쉿'…자체 여론조사 돌리는 의원들",
+     "link": "https://www.hankyung.com/article/2026122523581",
+     "publishedAt": "2026-12-25T09:08:50.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     }
    ]
@@ -6339,77 +5763,6 @@
    ]
   },
   {
-   "id": "1evdpdu",
-   "topicId": "1evdpdu",
-   "title": "이 대통령, 오늘 대미 현안회의 주재… 트럼프 '무역적자 청구서' 대응 논의",
-   "keywords": [
-    "대응",
-    "논의",
-    "청구서",
-    "대미"
-   ],
-   "firstAt": "2026-12-23T19:30:00.000Z",
-   "lastAt": "2026-12-24T11:05:02.000Z",
-   "outletIds": [
-    "donga",
-    "hankyung",
-    "newsis",
-    "yna",
-    "segye"
-   ],
-   "relatedOutletIds": [
-    "khan",
-    "yonhaptv"
-   ],
-   "articles": [
-    {
-     "id": "1y56lgd",
-     "outletId": "donga",
-     "title": "李, 오늘 대미 현안회의… ‘마러라고 청구서’ 대응 논의",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135259279/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1kam0ms",
-     "outletId": "newsis",
-     "title": "이 대통령, 오늘 대미 현안회의 주재… 트럼프 '무역적자 청구서' 대응 논의",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922499",
-     "publishedAt": "2026-12-24T00:53:56.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1ctl3he",
-     "outletId": "hankyung",
-     "title": "李, 극비 對美 현안회의…'마러라고 청구서' 대응 논의",
-     "link": "https://www.hankyung.com/article/2026122413271",
-     "publishedAt": "2026-12-24T08:39:44.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1frr9y1",
-     "outletId": "yna",
-     "title": "李대통령, 대미 현안 회의 주재…'트럼프 압박' 대응 논의",
-     "link": "https://www.yna.co.kr/view/AKR20261224163600001",
-     "publishedAt": "2026-12-24T10:01:37.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "17363k4",
-     "outletId": "segye",
-     "title": "李대통령, 대미 현안 회의 주재…韓美회담 후속 조치 논의한 듯",
-     "link": "https://www.segye.com/newsView/20261224515012",
-     "publishedAt": "2026-12-24T11:05:02.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
    "id": "f8pq91",
    "topicId": "f8pq91",
    "title": "정점식, 민주당에 \"여야 합의로 '조희대 탄핵안' 철회하자\" 제안",
@@ -6429,8 +5782,8 @@
     "yna"
    ],
    "relatedOutletIds": [
-    "mbn",
     "donga",
+    "mbn",
     "hankyung",
     "jtbc",
     "mbc",
@@ -6486,153 +5839,148 @@
    ]
   },
   {
-   "id": "14yjasv",
-   "topicId": "14yjasv",
-   "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해와 국회 파행 책임, 국힘에\"",
+   "id": "f6e7iy",
+   "topicId": "f6e7iy",
+   "title": "'조희대 탄핵 규탄' 대학 22곳으로 늘어…오늘 중고생 400명 교복 입고 국회로",
    "keywords": [
-    "한병도",
-    "처리",
-    "파행",
-    "책임은"
+    "중고생",
+    "27일",
+    "22곳",
+    "늘어"
    ],
-   "firstAt": "2026-12-24T01:09:18.000Z",
-   "lastAt": "2026-12-24T02:48:23.000Z",
+   "firstAt": "2026-12-24T12:37:43.000Z",
+   "lastAt": "2026-12-27T00:38:00.000Z",
    "outletIds": [
-    "kmib",
-    "tvchosun",
+    "hankyung",
     "sbs",
-    "yna",
-    "newsis"
+    "mbn",
+    "yna"
    ],
    "relatedOutletIds": [
-    "khan",
-    "yonhaptv",
-    "donga",
-    "mbc",
-    "segye",
-    "seoul"
+    "yonhaptv"
    ],
    "articles": [
     {
-     "id": "1e2uec5",
-     "outletId": "newsis",
-     "title": "한병도 \"국회 파행 송구…국힘, 민생법안 처리 막겠다고 본회의 열라니 황당\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922531",
-     "publishedAt": "2026-12-24T01:09:18.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "5573mx",
-     "outletId": "yna",
-     "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해 책임은 국힘에\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224051000001",
-     "publishedAt": "2026-12-24T01:09:36.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "152zqjy",
-     "outletId": "sbs",
-     "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해와 국회 파행 책임, 국힘에\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908117",
-     "publishedAt": "2026-12-24T01:24:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "56slcq",
-     "outletId": "tvchosun",
-     "title": "한병도 \"국회 파행 책임은 국민의힘에…일몰법안 연내 처리 끝까지 책임\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490102.html",
-     "publishedAt": "2026-12-24T02:07:28.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1mgy8ha",
-     "outletId": "kmib",
-     "title": "한병도 “일몰법안 처리 약속 어겨 민생…국회 파행 책임은 국힘에”",
-     "link": "https://www.kmib.co.kr/article/20261224500375",
-     "publishedAt": "2026-12-24T02:48:23.000Z",
+     "id": "10uepvm",
+     "outletId": "hankyung",
+     "title": "대학생 이어 청소년도 거리로…27일 '曺 탄핵 반대' 교복행진",
+     "link": "https://www.hankyung.com/article/2026122416027",
+     "publishedAt": "2026-12-24T12:37:43.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1suamxu",
+     "outletId": "sbs",
+     "title": "중고생도 '탄핵 반대'…27일 낮 국회 앞 행진",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909943",
+     "publishedAt": "2026-12-25T14:26:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "1sl9pl9",
+     "outletId": "mbn",
+     "title": "'조희대 탄핵 규탄' 대학생 과잠에 이어 중고생도 교복입고 거리로 나선다 [MBN 토요와이드]",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238388",
+     "publishedAt": "2026-12-26T08:17:00.000Z",
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "1lka9dq",
+     "outletId": "yna",
+     "title": "'탄핵규탄' 결의 대학 22곳으로 늘어…오후 국회앞 중고생 집회",
+     "link": "https://www.yna.co.kr/view/AKR20261227012200004",
+     "publishedAt": "2026-12-26T23:37:30.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "r14zmh",
+     "outletId": "mbn",
+     "title": "'조희대 탄핵 규탄' 대학 22곳으로 늘어…오늘 중고생 400명 교복 입고 국회로",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238425",
+     "publishedAt": "2026-12-27T00:38:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
      "source": "rss"
     }
    ]
   },
   {
-   "id": "waf8zz",
-   "topicId": "waf8zz",
-   "title": "북 \"日 군사적 준동, 심각한 도전…실천적 대응조치 강구\"",
+   "id": "1dfuvsz",
+   "topicId": "1dfuvsz",
+   "title": "북한 함북 명간군 공장·봉사소 준공 \"수도와 먼 곳에도 준공계절\"",
    "keywords": [
-    "실천적",
-    "대응조치",
-    "강구",
-    "군사적"
+    "준공",
+    "지방공장",
+    "공장",
+    "봉사소"
    ],
-   "firstAt": "2026-12-23T22:37:00.000Z",
-   "lastAt": "2026-12-24T02:28:33.000Z",
+   "firstAt": "2026-12-25T04:57:00.000Z",
+   "lastAt": "2026-12-26T23:27:00.000Z",
    "outletIds": [
     "donga",
-    "newsis",
-    "khan",
     "sbs",
-    "tvchosun"
+    "yonhaptv",
+    "newsis"
    ],
-   "relatedOutletIds": [],
+   "relatedOutletIds": [
+    "hani"
+   ],
    "articles": [
     {
-     "id": "10a62ns",
-     "outletId": "khan",
-     "title": "북한 “일본, 악의 제국 미국 업고 재침 발판…실천적 대응조치 강구”",
-     "link": "https://www.khan.co.kr/article/202612240737001/",
-     "publishedAt": "2026-12-23T22:37:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "6em4lf",
-     "outletId": "newsis",
-     "title": "북 \"일 군사적 준동, 심각한 도전…실천적 대응조치 강구\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922223",
-     "publishedAt": "2026-12-23T23:10:39.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "l2k12s",
-     "outletId": "donga",
-     "title": "北 “일 군사적 준동, 심각한 도전…실천적 대응조치 강구”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135259925/1",
-     "publishedAt": "2026-12-23T23:21:07.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "vv3sdb",
-     "outletId": "newsis",
-     "title": "북 \"日 군사적 준동, 심각한 도전…실천적 대응조치 강구\"(종합)",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922678",
-     "publishedAt": "2026-12-24T01:49:40.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "5m4o03",
+     "id": "1sq69sk",
      "outletId": "sbs",
-     "title": "북한 \"일본, 악의 제국 미국 업고 재침 발판…실천적 대응조치 강구\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908275",
-     "publishedAt": "2026-12-24T02:18:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "title": "북한 함북 명간군 공장·봉사소 준공 \"수도와 먼 곳에도 준공계절\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909736",
+     "publishedAt": "2026-12-25T04:57:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     },
     {
-     "id": "1wlak8v",
-     "outletId": "tvchosun",
-     "title": "北 \"日, 악의 제국 美 등에 업고 재침 발판…신군국주의 분쇄하겠다\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490121.html",
-     "publishedAt": "2026-12-24T02:28:33.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "1qlmfuh",
+     "outletId": "donga",
+     "title": "北, 명간군 지방공장 준공…내년 경제 ‘안정·질적 발전’ 강조",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266846/1",
+     "publishedAt": "2026-12-25T07:16:51.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "1i8qxa9",
+     "outletId": "yonhaptv",
+     "title": "北, 지방 공장·봉사소 잇따라 준공…\"수도와 먼 곳에도\"",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH202612261033355FE",
+     "publishedAt": "2026-12-26T01:33:36.000Z",
+     "seenAt": "2026-12-26T02:17:36.554Z",
+     "source": "rss"
+    },
+    {
+     "id": "3vxzbc",
+     "outletId": "sbs",
+     "title": "북, 삼수군 공장·봉사소 준공…\"두메산골에도 전변의 새 역사\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910323",
+     "publishedAt": "2026-12-26T01:40:00.000Z",
+     "seenAt": "2026-12-26T02:17:36.554Z",
+     "source": "rss"
+    },
+    {
+     "id": "sshv0v",
+     "outletId": "newsis",
+     "title": "北 김정은, 낙원군 지방공장 준공식 참석…\"전국 균형적 발전 이룩\"",
+     "link": "https://www.newsis.com/view/NISX20261227_0003924545",
+     "publishedAt": "2026-12-26T22:43:53.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "19gk41",
+     "outletId": "sbs",
+     "title": "김정은, 낙원군 지방공장 준공식 참석…\"사회주의 무릉도원으로\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910900",
+     "publishedAt": "2026-12-26T23:27:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
      "source": "rss"
     }
    ]
@@ -6798,8 +6146,8 @@
    "keywords": [
     "이언주",
     "직시해야",
-    "비판",
-    "민주당"
+    "민주당",
+    "비판"
    ],
    "firstAt": "2026-12-26T10:56:50.000Z",
    "lastAt": "2026-12-26T11:51:00.000Z",
@@ -6813,8 +6161,7 @@
     "donga",
     "jtbc",
     "kmib",
-    "mbn",
-    "tvchosun"
+    "mbn"
    ],
    "articles": [
     {
@@ -6874,7 +6221,6 @@
     "jtbc"
    ],
    "relatedOutletIds": [
-    "kmib",
     "mbn",
     "sbs",
     "segye",
@@ -6928,7 +6274,7 @@
     "현대화",
     "동맹",
     "미국",
-    "각측"
+    "외교부"
    ],
    "firstAt": "2026-12-24T22:46:51.000Z",
    "lastAt": "2026-12-26T06:29:30.000Z",
@@ -6939,10 +6285,9 @@
     "tvchosun"
    ],
    "relatedOutletIds": [
-    "yonhaptv",
     "chosun",
     "segye",
-    "seoul"
+    "yonhaptv"
    ],
    "articles": [
     {
@@ -7008,8 +6353,8 @@
    "keywords": [
     "자해적",
     "방치가",
-    "공방",
-    "계획"
+    "계획",
+    "전면"
    ],
    "firstAt": "2026-12-26T04:02:28.000Z",
    "lastAt": "2026-12-26T06:04:45.000Z",
@@ -7023,10 +6368,8 @@
     "khan",
     "yna",
     "ohmynews",
-    "hankyung",
     "kmib",
-    "sbs",
-    "tvchosun"
+    "sbs"
    ],
    "articles": [
     {
@@ -7272,158 +6615,27 @@
    ]
   },
   {
-   "id": "10yw8bl",
-   "topicId": "10yw8bl",
-   "title": "북한 고중량 신형 탄도미사일 우크라서 실전 발사 시험",
-   "keywords": [
-    "탄도미사일",
-    "고중량",
-    "신형",
-    "우크라서"
-   ],
-   "firstAt": "2026-12-23T21:42:35.000Z",
-   "lastAt": "2026-12-25T08:53:00.000Z",
-   "outletIds": [
-    "donga",
-    "newsis",
-    "yna",
-    "mbn"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "vn1dst",
-     "outletId": "newsis",
-     "title": "북한 고중량 신형 탄도미사일 우크라서 실전 발사 시험",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922157",
-     "publishedAt": "2026-12-23T21:42:35.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1qvjild",
-     "outletId": "donga",
-     "title": "북한 고중량 신형 탄도미사일 우크라서 실전 발사 시험",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135259812/1",
-     "publishedAt": "2026-12-23T21:56:40.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "j55ojq",
-     "outletId": "yna",
-     "title": "[쇼츠] 러시아군 기지 쾅!…우크라산 탄도미사일 첫 타격 성공",
-     "link": "https://www.yna.co.kr/view/AKR20261224086500704",
-     "publishedAt": "2026-12-24T04:50:56.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1suhvoo",
-     "outletId": "mbn",
-     "title": "성탄 휴전 첫날부터…러·우크라 \"합의 위반\" 공방",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238307",
-     "publishedAt": "2026-12-25T08:53:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "16lxl60",
-   "topicId": "16lxl60",
-   "title": "국민의힘, 충남 공주서 최고위…장동혁, 국토대장정 동참",
-   "keywords": [
-    "공주서",
-    "최고위",
-    "동참",
-    "충남"
-   ],
-   "firstAt": "2026-12-23T20:00:00.000Z",
-   "lastAt": "2026-12-25T04:18:41.000Z",
-   "outletIds": [
-    "newsis",
-    "ohmynews",
-    "sbs",
-    "yna"
-   ],
-   "relatedOutletIds": [
-    "donga",
-    "chosun",
-    "mbc"
-   ],
-   "articles": [
-    {
-     "id": "17yfqlt",
-     "outletId": "newsis",
-     "title": "국힘, 충남 공주서 현장 최고위…'曺탄핵 기각' 청년 행진도",
-     "link": "https://www.newsis.com/view/NISX20261223_0003921975",
-     "publishedAt": "2026-12-23T20:00:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1s5bi5p",
-     "outletId": "yna",
-     "title": "국힘, 오늘 공주서 최고위…장동혁, 탄핵규탄 국토대장정 동참",
-     "link": "https://www.yna.co.kr/view/AKR20261223183300001",
-     "publishedAt": "2026-12-23T20:00:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "16uw279",
-     "outletId": "sbs",
-     "title": "국민의힘, 충남 공주서 최고위…장동혁, 국토대장정 동참",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907849",
-     "publishedAt": "2026-12-23T23:41:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "i49qy3",
-     "outletId": "ohmynews",
-     "title": "국민의힘, 공주서 첫 현장 최고위 개최",
-     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297301",
-     "publishedAt": "2026-12-25T04:18:41.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "18hdrap",
-   "topicId": "18hdrap",
+   "id": "n62f6w",
+   "topicId": "n62f6w",
    "title": "대학 공동행동, 정치권 접촉 추진 \"응답 요구할 것\"",
    "keywords": [
     "정치권",
     "공동행동",
-    "응답",
-    "탄핵"
+    "응답"
    ],
-   "firstAt": "2026-12-23T19:30:00.000Z",
-   "lastAt": "2026-12-25T00:12:50.000Z",
+   "firstAt": "2026-12-24T07:36:14.000Z",
+   "lastAt": "2026-12-25T06:38:14.000Z",
    "outletIds": [
-    "donga",
-    "yonhaptv",
     "hankyung",
-    "yna"
+    "yna",
+    "segye",
+    "yonhaptv"
    ],
    "relatedOutletIds": [
     "chosun",
-    "newsis",
-    "segye"
+    "newsis"
    ],
    "articles": [
-    {
-     "id": "3n7s21",
-     "outletId": "donga",
-     "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
     {
      "id": "p0hwog",
      "outletId": "yna",
@@ -7450,74 +6662,76 @@
      "publishedAt": "2026-12-25T00:12:50.000Z",
      "seenAt": "2026-12-25T02:30:22.604Z",
      "source": "rss"
+    },
+    {
+     "id": "ywq71n",
+     "outletId": "segye",
+     "title": "성탄절에도 신경전 벌이는 정치권…“공동해법 찾는 게 정치”, “청년 목소리 응답해야”",
+     "link": "https://www.segye.com/newsView/20261225504397",
+     "publishedAt": "2026-12-25T06:38:14.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
     }
    ]
   },
   {
-   "id": "13o96b9",
-   "topicId": "13o96b9",
-   "title": "‘명태균 무상 여론조사’ 尹도 무죄 확정",
+   "id": "1nh7idz",
+   "topicId": "1nh7idz",
+   "title": "김민석, 당내 탄핵 철회론에 “선 넘으면 경고”… 李는 2주째 침묵",
    "keywords": [
-    "여론조사",
-    "무죄",
-    "명태균",
-    "확정"
+    "넘으면",
+    "경고",
+    "김민석",
+    "철회론"
    ],
-   "firstAt": "2026-12-24T02:23:00.000Z",
+   "firstAt": "2026-12-24T01:28:00.000Z",
    "lastAt": "2026-12-24T16:40:00.000Z",
    "outletIds": [
     "donga",
-    "newsis",
-    "mbn",
-    "mediatoday"
+    "segye",
+    "yonhaptv",
+    "mbn"
    ],
    "relatedOutletIds": [
-    "hankyung"
+    "hankyung",
+    "kmib",
+    "sbs"
    ],
    "articles": [
     {
-     "id": "kfeghx",
-     "outletId": "donga",
-     "title": "[속보]김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135261118/1",
-     "publishedAt": "2026-12-24T02:23:00.000Z",
+     "id": "4pt7h8",
+     "outletId": "mbn",
+     "title": "이언주 \"여당의 품격은 고집 아닌 용기\"…김민석 \"선 넘으면 경고\"",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238075",
+     "publishedAt": "2026-12-24T01:28:00.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "9z0j23",
-     "outletId": "mbn",
-     "title": "[현장영상] 윤석열도 '명태균 여론조사 수수' 무죄 확정...선고 풀영상",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238096",
-     "publishedAt": "2026-12-24T02:37:00.000Z",
+     "id": "1mddvok",
+     "outletId": "yonhaptv",
+     "title": "與 탄핵 철회론 일축…\"선 넘으면 주의나 경고\"",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224111507SG7",
+     "publishedAt": "2026-12-24T02:15:07.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "u4wnhx",
+     "outletId": "segye",
+     "title": "자성론 쏟아져도… 김민석, 탄핵 철회론엔 “선 넘으면 경고” [대법원장 탄핵심판]",
+     "link": "https://www.segye.com/newsView/20261224512519",
+     "publishedAt": "2026-12-24T08:26:23.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "7veh3i",
-     "outletId": "newsis",
-     "title": "與, 尹 '명태균 무상 여론조사' 혐의 무죄 확정에 \"정치 브로커에 날개 달아줘\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922866",
-     "publishedAt": "2026-12-24T03:25:56.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "7z7fai",
-     "outletId": "mediatoday",
-     "title": "윤석열 여론조사 무상수수 무죄 확정 “정치활동 아니다”",
-     "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339331",
-     "publishedAt": "2026-12-24T03:59:11.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1wgnmcn",
+     "id": "bz01kg",
      "outletId": "donga",
-     "title": "‘명태균 무상 여론조사’ 尹도 무죄 확정",
-     "link": "https://www.donga.com/news/Society/article/all/20261224/135265143/2",
+     "title": "김민석, 당내 탄핵 철회론에 “선 넘으면 경고”… 李는 2주째 침묵",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135265133/2",
      "publishedAt": "2026-12-24T16:40:00.000Z",
-     "seenAt": "2026-12-25T02:30:22.604Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     }
    ]
@@ -7599,6 +6813,81 @@
    ]
   },
   {
+   "id": "1a5mqy0",
+   "topicId": "1a5mqy0",
+   "title": "\"학생 열망으로 독재 둑 터져\"…장동혁, 4박 5일 도보 행진",
+   "keywords": [
+    "4박",
+    "5일",
+    "터져",
+    "학생들"
+   ],
+   "firstAt": "2026-12-24T01:30:40.000Z",
+   "lastAt": "2026-12-24T09:08:00.000Z",
+   "outletIds": [
+    "mbc",
+    "mbn",
+    "segye",
+    "tvchosun"
+   ],
+   "relatedOutletIds": [
+    "chosun",
+    "hani",
+    "jtbc",
+    "sbs",
+    "yna",
+    "yonhaptv"
+   ],
+   "articles": [
+    {
+     "id": "k2ml0a",
+     "outletId": "tvchosun",
+     "title": "\"학생 열망으로 독재 둑 터져\"…장동혁, 4박 5일 도보 행진",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490083.html",
+     "publishedAt": "2026-12-24T01:30:40.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "1fg7yqz",
+     "outletId": "tvchosun",
+     "title": "장동혁 \"학생들 열망에 독재의 둑 터져\"…4박 5일 도보행진 돌입",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490114.html",
+     "publishedAt": "2026-12-24T02:16:14.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "z1lpga",
+     "outletId": "segye",
+     "title": "장동혁 “독재의 둑 터져”… 4박5일 도보투쟁",
+     "link": "https://www.segye.com/newsView/20261224512345",
+     "publishedAt": "2026-12-24T08:37:06.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "xvxkfl",
+     "outletId": "mbn",
+     "title": "국힘 \"역사적인 밤, 학생들 새 희망 보여줘\"…공주에서 국회까지 4박 5일 도보 투쟁",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238212",
+     "publishedAt": "2026-12-24T09:08:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1acyryn",
+     "outletId": "mbc",
+     "title": "민주, '도보 행진' 장동혁 향해 \"학생들 이용 말고 성찰부터\"",
+     "link": "https://imnews.imbc.com/news/2026/politics/article/10003179_36911.html",
+     "publishedAt": "2026-12-24T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
    "id": "d61c2u",
    "topicId": "1756tu6",
    "title": "국힘 \"공공기관 지방이전 기준 '고무줄'…전면 백지화해야\"",
@@ -7661,130 +6950,6 @@
      "title": "국힘, 정부 공공기관 이전 계획에 \"공정한 기준 없는 고무줄 잣대가 문제\"",
      "link": "https://www.newsis.com/view/NISX20261224_0003923576",
      "publishedAt": "2026-12-24T08:09:38.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "14r7zvo",
-   "topicId": "14r7zvo",
-   "title": "개혁신당, '조희대 파면 저지' 1호 당론…\"전남대, 마지막 기회준 것\"",
-   "keywords": [
-    "개혁신당",
-    "당론",
-    "1호",
-    "마지막"
-   ],
-   "firstAt": "2026-12-24T00:52:06.000Z",
-   "lastAt": "2026-12-24T07:58:00.000Z",
-   "outletIds": [
-    "sbs",
-    "yna",
-    "tvchosun",
-    "yonhaptv"
-   ],
-   "relatedOutletIds": [
-    "mediatoday",
-    "ohmynews",
-    "hani"
-   ],
-   "articles": [
-    {
-     "id": "jqpc2g",
-     "outletId": "yonhaptv",
-     "title": "개혁신당, '조희대 대법원장 파면 저지' 첫 당론 채택",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224095205VtM",
-     "publishedAt": "2026-12-24T00:52:06.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1u0yct5",
-     "outletId": "yna",
-     "title": "개혁신당, '曺파면저지' 1호 당론…\"전남대, 마지막 기회준것\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224061300001",
-     "publishedAt": "2026-12-24T01:46:26.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "ket45t",
-     "outletId": "tvchosun",
-     "title": "개혁신당, '曺파면저지' 1호 당론…천하람 \"전남대, 與에 마지막 기회\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490130.html",
-     "publishedAt": "2026-12-24T03:41:18.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "178uvx1",
-     "outletId": "sbs",
-     "title": "개혁신당, '조희대 파면 저지' 1호 당론…\"전남대, 마지막 기회준 것\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908967",
-     "publishedAt": "2026-12-24T07:58:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1p12jz9",
-   "topicId": "1p12jz9",
-   "title": "대학생 총궐기에도 침묵 이어간 대통령",
-   "keywords": [
-    "총궐기에",
-    "민주",
-    "대학생"
-   ],
-   "firstAt": "2026-12-23T21:18:00.000Z",
-   "lastAt": "2026-12-24T07:47:00.000Z",
-   "outletIds": [
-    "jtbc",
-    "kmib",
-    "mbn",
-    "sbs"
-   ],
-   "relatedOutletIds": [
-    "newsis",
-    "yonhaptv",
-    "yna",
-    "tvchosun"
-   ],
-   "articles": [
-    {
-     "id": "43v5pz",
-     "outletId": "sbs",
-     "title": "대학생 궐기에 '촉각'…국회 대치는 '여전'",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907627",
-     "publishedAt": "2026-12-23T21:18:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1mbyvmp",
-     "outletId": "jtbc",
-     "title": "민주, '대화 거절'에 \"존중\"…국힘 \"학생 용기에 경의\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334584",
-     "publishedAt": "2026-12-23T22:43:22.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "12pubrc",
-     "outletId": "mbn",
-     "title": "\"국면 바뀔 것\" \"조희대는 빌미\"…민주, 총궐기에도 '철회 불가'",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238163",
-     "publishedAt": "2026-12-24T07:47:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "4au3u1",
-     "outletId": "kmib",
-     "title": "대학생 총궐기에도 침묵 이어간 대통령",
-     "link": "https://www.kmib.co.kr/article/20261224501719",
-     "publishedAt": null,
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     }
@@ -7876,16 +7041,16 @@
    ]
   },
   {
-   "id": "1au8jsd",
-   "topicId": "1au8jsd",
+   "id": "1r9bntp",
+   "topicId": "1r9bntp",
    "title": "조희대측 \"재판관 기피신청 보류…직무정지 가처분은 추후 결론\"",
    "keywords": [
     "재판관",
     "기피신청",
-    "보류",
-    "조희대측"
+    "조희대측",
+    "보류"
    ],
-   "firstAt": "2026-12-24T01:04:39.000Z",
+   "firstAt": "2026-12-24T01:26:26.000Z",
    "lastAt": "2026-12-24T04:52:00.000Z",
    "outletIds": [
     "mbn",
@@ -7893,29 +7058,8 @@
     "yna",
     "newsis"
    ],
-   "relatedOutletIds": [
-    "ohmynews",
-    "khan"
-   ],
+   "relatedOutletIds": [],
    "articles": [
-    {
-     "id": "1sj7acr",
-     "outletId": "yna",
-     "title": "[속보] 조희대 측 \"탄핵심판 재판관 기피 신청 잠정 보류\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224051900004",
-     "publishedAt": "2026-12-24T01:04:39.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "q5rctj",
-     "outletId": "yna",
-     "title": "[속보] 조희대 측 \"대법원장 직무정지 가처분은 추후 결론\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224052000004",
-     "publishedAt": "2026-12-24T01:04:47.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
     {
      "id": "x2y45u",
      "outletId": "yna",
@@ -8024,308 +7168,225 @@
    ]
   },
   {
-   "id": "1dw5zjd",
-   "topicId": "14yjasv",
-   "title": "韓총리 \"필버 존중하나 민생 우선\"…국회에 '일몰법 연장' 촉구",
+   "id": "iqhfvr",
+   "topicId": "iqhfvr",
+   "title": "한병도 “일몰법안 처리 약속 어겨 민생…국회 파행 책임은 국힘에”",
    "keywords": [
-    "촉구",
-    "일몰법",
-    "우선할",
-    "존중하나"
+    "한병도",
+    "파행",
+    "처리",
+    "책임은"
    ],
-   "firstAt": "2026-12-24T00:01:22.000Z",
-   "lastAt": "2026-12-24T02:14:00.000Z",
+   "firstAt": "2026-12-24T01:18:32.000Z",
+   "lastAt": "2026-12-24T02:48:23.000Z",
    "outletIds": [
-    "khan",
-    "newsis",
-    "sbs",
-    "yna"
-   ],
-   "relatedOutletIds": [
     "kmib",
     "tvchosun",
-    "yonhaptv",
+    "sbs",
+    "newsis"
+   ],
+   "relatedOutletIds": [
+    "khan",
+    "donga",
     "mbc",
-    "segye"
-   ],
-   "articles": [
-    {
-     "id": "605vyq",
-     "outletId": "newsis",
-     "title": "韓총리 \"정치적 차이, 국민보다 우선할 수 없어\"…일몰 법안 처리 요청",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922329",
-     "publishedAt": "2026-12-24T00:01:22.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "sw3bmh",
-     "outletId": "yna",
-     "title": "韓총리 \"필버 존중하나 민생 우선\"…국회에 '일몰법 연장' 촉구",
-     "link": "https://www.yna.co.kr/view/AKR20261224028800001",
-     "publishedAt": "2026-12-24T00:02:31.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1qbp24p",
-     "outletId": "khan",
-     "title": "한성숙 “정치적 입장차, 국민 삶 우선할 수 없어”…일몰법 처리 촉구",
-     "link": "https://www.khan.co.kr/article/202612241045001/",
-     "publishedAt": "2026-12-24T01:45:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "6g6mkz",
-     "outletId": "sbs",
-     "title": "한 총리 \"필버 존중하나 민생 우선\"…국회에 '일몰법 연장' 촉구",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908266",
-     "publishedAt": "2026-12-24T02:14:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1w8nlm5",
-   "topicId": "1w8nlm5",
-   "title": "윤건영 \"조희대 탄핵, 당 책임…대표 개인에 책임 물을 것 아냐\"",
-   "keywords": [
-    "윤건영",
-    "무너져",
-    "트리거",
-    "개인에"
-   ],
-   "firstAt": "2026-12-23T23:52:33.000Z",
-   "lastAt": "2026-12-24T01:24:53.000Z",
-   "outletIds": [
-    "jtbc",
-    "newsis",
-    "yna",
-    "yonhaptv"
-   ],
-   "relatedOutletIds": [
-    "tvchosun"
-   ],
-   "articles": [
-    {
-     "id": "10g6z7",
-     "outletId": "newsis",
-     "title": "윤건영 \"與, 지난 6개월 속절없이 무너져…曺 탄핵이 트리거\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922313",
-     "publishedAt": "2026-12-23T23:52:33.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1ywu65e",
-     "outletId": "yna",
-     "title": "與친문 윤건영 \"曺탄핵, 당 책임…대표 개인에 책임물을 것 아냐\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224047800001",
-     "publishedAt": "2026-12-24T00:57:37.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "x3t2x8",
-     "outletId": "jtbc",
-     "title": "윤건영 \"무너져 내린 민주당, 대법원장 탄핵은 트리거…철회는 어렵다\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334626",
-     "publishedAt": "2026-12-24T01:21:11.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "6m2cv4",
-     "outletId": "yonhaptv",
-     "title": "윤건영 \"조희대 탄핵, 당 책임…대표 개인에 책임 물을 것 아냐\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261224102451tXY",
-     "publishedAt": "2026-12-24T01:24:53.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "j3vsou",
-   "topicId": "j3vsou",
-   "title": "장동혁 \"당게, 드루킹보다 심각\"…한동훈 \"진흙탕 싸움 참전 안 해\" [아침&매일경제]",
-   "keywords": [
-    "드루킹보다",
-    "심각",
-    "진흙탕",
-    "싸움"
-   ],
-   "firstAt": "2026-12-23T15:42:00.000Z",
-   "lastAt": "2026-12-24T00:56:00.000Z",
-   "outletIds": [
-    "chosun",
-    "mbn",
-    "tvchosun",
-    "segye"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "a0xrth",
-     "outletId": "chosun",
-     "title": "張 “당게, 드루킹보다 심각”… 韓 “진흙탕 싸움 참전 안해”",
-     "link": "https://www.chosun.com/politics/politics_general/2026/12/24/F7MPLOSRDVGKJCOTF7MAHUTORI/",
-     "publishedAt": "2026-12-23T15:42:00.000Z",
-     "seenAt": "2026-12-23T17:12:03.842Z",
-     "source": "rss"
-    },
-    {
-     "id": "yw5mvm",
-     "outletId": "segye",
-     "title": "한동훈 감싸며 ‘드루킹’ 비유 반박했던 장동혁…2년 만에 ‘댓글팀’ 의혹 제기",
-     "link": "https://www.segye.com/newsView/20261224501987",
-     "publishedAt": "2026-12-23T22:28:18.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "c3ltk9",
-     "outletId": "tvchosun",
-     "title": "'한동훈 제명' 가처분 첫 심문…張 \"드루킹보다 심각\"·韓 \"진흙탕 싸움 참전 안해\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490039.html",
-     "publishedAt": "2026-12-23T23:17:36.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1ac08fb",
-     "outletId": "mbn",
-     "title": "장동혁 \"당게, 드루킹보다 심각\"…한동훈 \"진흙탕 싸움 참전 안 해\" [아침&매일경제]",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238063",
-     "publishedAt": "2026-12-24T00:56:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1ychqtq",
-   "topicId": "1ychqtq",
-   "title": "김민석, 조희대 측 대법관 증인채택 반대에 “굉장히 오만”",
-   "keywords": [
-    "오만",
-    "대법관",
-    "증인채택",
-    "김민석"
-   ],
-   "firstAt": "2026-12-23T23:12:44.000Z",
-   "lastAt": "2026-12-24T00:25:47.000Z",
-   "outletIds": [
-    "khan",
-    "yna",
     "segye",
-    "yonhaptv"
-   ],
-   "relatedOutletIds": [
-    "donga",
-    "mbn",
-    "newsis",
-    "sbs",
-    "tvchosun"
+    "seoul",
+    "yna"
    ],
    "articles": [
     {
-     "id": "1xg3zdc",
-     "outletId": "yna",
-     "title": "金, 曺측 '대법관 증인채택 반대'에 \"'어떻게 감히'식 접근…오만\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224021200001",
-     "publishedAt": "2026-12-23T23:12:44.000Z",
+     "id": "1gbfhzi",
+     "outletId": "newsis",
+     "title": "한병도 \"한은법 개정 착수…국힘, 법안 신속처리 협력해야\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922581",
+     "publishedAt": "2026-12-24T01:18:32.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "8s15rd",
-     "outletId": "khan",
-     "title": "김민석, 조희대 측 대법관 증인채택 반대에 “굉장히 오만”",
-     "link": "https://www.khan.co.kr/article/202612240824001/",
-     "publishedAt": "2026-12-23T23:24:00.000Z",
+     "id": "152zqjy",
+     "outletId": "sbs",
+     "title": "한병도, '일몰법 연내 처리 비상'에 \"모든 피해와 국회 파행 책임, 국힘에\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908117",
+     "publishedAt": "2026-12-24T01:24:00.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "yjz1pg",
-     "outletId": "segye",
-     "title": "김민석, 탄핵 반대 대학생엔 “경청”…조희대 측 증인 반대엔 “오만”",
-     "link": "https://www.segye.com/newsView/20261224502526",
-     "publishedAt": "2026-12-23T23:29:44.000Z",
+     "id": "56slcq",
+     "outletId": "tvchosun",
+     "title": "한병도 \"국회 파행 책임은 국민의힘에…일몰법안 연내 처리 끝까지 책임\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490102.html",
+     "publishedAt": "2026-12-24T02:07:28.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "17w1kui",
-     "outletId": "yonhaptv",
-     "title": "김민석 \"대학생 소통 적극적으로…조희대 측 '대법관 증인' 거부, 오만\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR202612240925455f4",
-     "publishedAt": "2026-12-24T00:25:47.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "1mgy8ha",
+     "outletId": "kmib",
+     "title": "한병도 “일몰법안 처리 약속 어겨 민생…국회 파행 책임은 국힘에”",
+     "link": "https://www.kmib.co.kr/article/20261224500375",
+     "publishedAt": "2026-12-24T02:48:23.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     }
    ]
   },
   {
-   "id": "1x9c53k",
-   "topicId": "1x9c53k",
-   "title": "한은 세종, 농협 전북行… 174개 공공기관 지방 이전",
+   "id": "1bpbzoc",
+   "topicId": "1bpbzoc",
+   "title": "장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"",
    "keywords": [
-    "174개",
-    "전북",
-    "지방",
-    "세종"
+    "독재",
+    "선언",
+    "권한",
+    "장동혁"
    ],
-   "firstAt": "2026-12-23T19:30:00.000Z",
-   "lastAt": "2026-12-23T22:54:41.000Z",
+   "firstAt": "2026-12-27T00:56:38.000Z",
+   "lastAt": "2026-12-27T01:09:00.000Z",
    "outletIds": [
-    "donga",
+    "mbc",
     "sbs",
-    "mbn",
-    "jtbc"
+    "yonhaptv"
    ],
    "relatedOutletIds": [
-    "khan",
-    "mediatoday"
+    "newsis",
+    "jtbc",
+    "segye",
+    "tvchosun",
+    "yna"
    ],
    "articles": [
     {
-     "id": "bsozn7",
-     "outletId": "donga",
-     "title": "한은 세종, 농협 전북行… 174개 공공기관 지방 이전",
-     "link": "https://www.donga.com/news/Economy/article/all/20261224/135259348/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "5tm5pl",
+     "outletId": "mbc",
+     "title": "국힘, '해야 할 일 할 것' 밝힌 이 대통령에 \"독재 선언하나\"",
+     "link": "https://imnews.imbc.com/news/2026/politics/article/10003362_36911.html",
+     "publishedAt": "2026-12-26T15:00:00.000Z",
+     "dateOnly": true,
+     "seenAt": "2026-12-27T01:27:11.728Z",
      "source": "rss"
     },
     {
-     "id": "63xiy1",
-     "outletId": "mbn",
-     "title": "한은 결국 세종으로…174개 기관 내년 하반기부터 지방행",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238014",
-     "publishedAt": "2026-12-23T21:15:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "ky0su9",
+     "outletId": "yonhaptv",
+     "title": "장동혁 \"이 대통령 '권한 발언', 하고 싶은 대로 다 하겠다는 ‘독재 선언’\"",
+     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227095635ogh",
+     "publishedAt": "2026-12-27T00:56:38.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
      "source": "rss"
     },
     {
-     "id": "146inec",
+     "id": "1336fzz",
      "outletId": "sbs",
-     "title": "한은 세종, 농협 전북…174개 기관 지방으로",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907631",
-     "publishedAt": "2026-12-23T21:28:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "title": "장동혁, 이 대통령 어젯밤 '권한' 글에 \"독재 선언\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911017",
+     "publishedAt": "2026-12-27T01:09:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "dcqhy5",
+   "topicId": "u7bnx6",
+   "title": "여야, 29일 '필버 대치' 예고…'일몰법 안되면 네 탓' 공방",
+   "keywords": [
+    "공방",
+    "29일",
+    "일몰법",
+    "안되면"
+   ],
+   "firstAt": "2026-12-25T23:38:54.000Z",
+   "lastAt": "2026-12-27T00:52:00.000Z",
+   "outletIds": [
+    "sbs",
+    "yna",
+    "yonhaptv"
+   ],
+   "relatedOutletIds": [
+    "chosun",
+    "newsis",
+    "tvchosun",
+    "donga",
+    "jtbc",
+    "mbc"
+   ],
+   "articles": [
+    {
+     "id": "19z7r5b",
+     "outletId": "yonhaptv",
+     "title": "일몰법 표류에 '네탓' 공방…29일 본회의 분수령",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261226083853Mp5",
+     "publishedAt": "2026-12-25T23:38:54.000Z",
+     "seenAt": "2026-12-26T02:17:36.554Z",
      "source": "rss"
     },
     {
-     "id": "1mlyhbo",
-     "outletId": "jtbc",
-     "title": "세종에 27곳 최다 배치…174개 공공기관 지방 이전",
-     "link": "https://news.jtbc.co.kr/article/NB12334583",
-     "publishedAt": "2026-12-23T22:54:41.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "qwuk8g",
+     "outletId": "yna",
+     "title": "여야, 29일 필버 대치 예고…세밑 '일몰법 안되면 네 탓' 공방",
+     "link": "https://www.yna.co.kr/view/AKR20261226045200001",
+     "publishedAt": "2026-12-26T20:00:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    },
+    {
+     "id": "1y1wcxt",
+     "outletId": "sbs",
+     "title": "여야, 29일 '필버 대치' 예고…'일몰법 안되면 네 탓' 공방",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910988",
+     "publishedAt": "2026-12-27T00:52:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "toelm5",
+   "topicId": "toelm5",
+   "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+   "keywords": [
+    "동국대",
+    "학생총회"
+   ],
+   "firstAt": "2026-12-26T05:18:03.000Z",
+   "lastAt": "2026-12-26T23:24:00.000Z",
+   "outletIds": [
+    "donga",
+    "yna",
+    "tvchosun"
+   ],
+   "relatedOutletIds": [
+    "mbc",
+    "newsis"
+   ],
+   "articles": [
+    {
+     "id": "kwso9s",
+     "outletId": "tvchosun",
+     "title": "한파에도 꺼지지 않는 '탄핵규탄' 학생총회…與 \"인용 자신\"↔野 \"국민 외면\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/26/2026122690049.html",
+     "publishedAt": "2026-12-26T05:18:03.000Z",
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "yh8i9y",
+     "outletId": "yna",
+     "title": "동국대 학생총회, 한파속 '曺탄핵소추 규탄' 결의안 채택",
+     "link": "https://www.yna.co.kr/view/AKR20261226052300004",
+     "publishedAt": "2026-12-26T15:03:40.000Z",
+     "seenAt": "2026-12-26T16:16:08.681Z",
+     "source": "rss"
+    },
+    {
+     "id": "1y6tr8x",
+     "outletId": "donga",
+     "title": "체감온도 영하 20도 한파 속…동국대, 탄핵 규탄안 97.5% 결의",
+     "link": "https://www.donga.com/news/Society/article/all/20261227/135269674/2",
+     "publishedAt": "2026-12-26T23:24:00.000Z",
+     "seenAt": "2026-12-27T01:27:11.728Z",
      "source": "rss"
     }
    ]
@@ -8440,7 +7501,7 @@
   {
    "id": "1ulqlvy",
    "topicId": "1ulqlvy",
-   "title": "국제사회 대북지원금 29억원…스위스, 87% 약정하고도 미집행",
+   "title": "올해 국제사회 대북지원금 29억원‥'북한과 마찰' 스위스는 미집행",
    "keywords": [
     "국제사회",
     "대북지원금",
@@ -8483,111 +7544,6 @@
      "title": "김정은 '유학 인연' 스위스마저…북러 밀착에 지원금 지급 '제로'",
      "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238412",
      "publishedAt": "2026-12-26T09:22:00.000Z",
-     "seenAt": "2026-12-26T16:16:08.681Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1a0vtqs",
-   "topicId": "1a0vtqs",
-   "title": "한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"",
-   "keywords": [
-    "86운동권",
-    "종말",
-    "한동훈",
-    "탄핵"
-   ],
-   "firstAt": "2026-12-24T12:28:26.000Z",
-   "lastAt": "2026-12-26T08:54:04.000Z",
-   "outletIds": [
-    "jtbc",
-    "yonhaptv",
-    "tvchosun"
-   ],
-   "relatedOutletIds": [
-    "chosun",
-    "newsis",
-    "mbn",
-    "yna"
-   ],
-   "articles": [
-    {
-     "id": "186fwon",
-     "outletId": "tvchosun",
-     "title": "[정치더] 운동권 정치 OUT",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490257.html",
-     "publishedAt": "2026-12-24T12:28:26.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1j05q2k",
-     "outletId": "yonhaptv",
-     "title": "한동훈 \"이 대통령, 탄핵 결자해지해야…86운동권 종말\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261226172036kIy",
-     "publishedAt": "2026-12-26T08:20:39.000Z",
-     "seenAt": "2026-12-26T16:16:08.681Z",
-     "source": "rss"
-    },
-    {
-     "id": "al4ilf",
-     "outletId": "jtbc",
-     "title": "한동훈, 탄핵 반대 집회서 \"86운동권 세대의 종말…26세대가 열렸다\"",
-     "link": "https://news.jtbc.co.kr/article/NB12334946",
-     "publishedAt": "2026-12-26T08:54:04.000Z",
-     "seenAt": "2026-12-26T16:16:08.681Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1vcgi2v",
-   "topicId": "1vcgi2v",
-   "title": "대학생 이어 청소년도 거리로…27일 '曺 탄핵 반대' 교복행진",
-   "keywords": [
-    "중고생",
-    "27일",
-    "거리로",
-    "이어"
-   ],
-   "firstAt": "2026-12-24T12:37:43.000Z",
-   "lastAt": "2026-12-26T08:17:00.000Z",
-   "outletIds": [
-    "hankyung",
-    "sbs",
-    "mbn"
-   ],
-   "relatedOutletIds": [
-    "donga",
-    "yna",
-    "yonhaptv"
-   ],
-   "articles": [
-    {
-     "id": "10uepvm",
-     "outletId": "hankyung",
-     "title": "대학생 이어 청소년도 거리로…27일 '曺 탄핵 반대' 교복행진",
-     "link": "https://www.hankyung.com/article/2026122416027",
-     "publishedAt": "2026-12-24T12:37:43.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1suamxu",
-     "outletId": "sbs",
-     "title": "중고생도 '탄핵 반대'…27일 낮 국회 앞 행진",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909943",
-     "publishedAt": "2026-12-25T14:26:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1sl9pl9",
-     "outletId": "mbn",
-     "title": "'조희대 탄핵 규탄' 대학생 과잠에 이어 중고생도 교복입고 거리로 나선다 [MBN 토요와이드]",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238388",
-     "publishedAt": "2026-12-26T08:17:00.000Z",
      "seenAt": "2026-12-26T16:16:08.681Z",
      "source": "rss"
     }
@@ -8698,120 +7654,6 @@
    ]
   },
   {
-   "id": "132rq62",
-   "topicId": "132rq62",
-   "title": "북한 함북 명간군 공장·봉사소 준공 \"수도와 먼 곳에도 준공계절\"",
-   "keywords": [
-    "준공",
-    "공장",
-    "봉사소",
-    "명간군"
-   ],
-   "firstAt": "2026-12-25T04:57:00.000Z",
-   "lastAt": "2026-12-26T01:40:00.000Z",
-   "outletIds": [
-    "donga",
-    "sbs",
-    "yonhaptv"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "1sq69sk",
-     "outletId": "sbs",
-     "title": "북한 함북 명간군 공장·봉사소 준공 \"수도와 먼 곳에도 준공계절\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909736",
-     "publishedAt": "2026-12-25T04:57:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1qlmfuh",
-     "outletId": "donga",
-     "title": "北, 명간군 지방공장 준공…내년 경제 ‘안정·질적 발전’ 강조",
-     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266846/1",
-     "publishedAt": "2026-12-25T07:16:51.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1i8qxa9",
-     "outletId": "yonhaptv",
-     "title": "北, 지방 공장·봉사소 잇따라 준공…\"수도와 먼 곳에도\"",
-     "link": "https://www.yonhapnewstv.co.kr/news/MYH202612261033355FE",
-     "publishedAt": "2026-12-26T01:33:36.000Z",
-     "seenAt": "2026-12-26T02:17:36.554Z",
-     "source": "rss"
-    },
-    {
-     "id": "3vxzbc",
-     "outletId": "sbs",
-     "title": "북, 삼수군 공장·봉사소 준공…\"두메산골에도 전변의 새 역사\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910323",
-     "publishedAt": "2026-12-26T01:40:00.000Z",
-     "seenAt": "2026-12-26T02:17:36.554Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1fozok2",
-   "topicId": "1fozok2",
-   "title": "\"대학생들을 어린애 취급\" vs \"내란 사과부터\"",
-   "keywords": [
-    "원주캠",
-    "사과하라",
-    "어린애",
-    "사과"
-   ],
-   "firstAt": "2026-12-23T22:54:48.000Z",
-   "lastAt": "2026-12-25T21:39:00.000Z",
-   "outletIds": [
-    "donga",
-    "hankyung",
-    "sbs"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "otd1vl",
-     "outletId": "hankyung",
-     "title": "연대 원주캠 학생들 \"한준호, 공식 사과하라\"…총회 안건 상정",
-     "link": "https://www.hankyung.com/article/2026122494587",
-     "publishedAt": "2026-12-23T22:54:48.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "7qlg6w",
-     "outletId": "donga",
-     "title": "연세대 원주캠 학생들 “한준호, 공식 사과하라”…총회 안건 올렸다",
-     "link": "https://www.donga.com/news/Society/article/all/20261224/135260021/1",
-     "publishedAt": "2026-12-23T23:50:01.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1qbpxli",
-     "outletId": "sbs",
-     "title": "\"대학생들을 어린애 취급\" vs \"내란 사과부터\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909932",
-     "publishedAt": "2026-12-25T14:11:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "1vx2zpq",
-     "outletId": "sbs",
-     "title": "\"어린애 취급한다\" vs \"내란 사과부터 하라\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910088",
-     "publishedAt": "2026-12-25T21:39:00.000Z",
-     "seenAt": "2026-12-26T02:17:36.554Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
    "id": "yxl1ev",
    "topicId": "yxl1ev",
    "title": "여야 탄핵 대치에 '일몰 법안' 폐기 비상",
@@ -8894,16 +7736,16 @@
    ]
   },
   {
-   "id": "1tvksdt",
-   "topicId": "1tvksdt",
+   "id": "1519yvw",
+   "topicId": "1nh7idz",
    "title": "당내 잇단 ‘탄핵 철회론’에, 與 “이해 못할 정치 공세” 일축",
    "keywords": [
     "철회론",
     "이해",
-    "여당",
-    "탄핵"
+    "공세",
+    "정치"
    ],
-   "firstAt": "2026-12-25T07:01:23.000Z",
+   "firstAt": "2026-12-25T04:05:43.000Z",
    "lastAt": "2026-12-25T16:40:00.000Z",
    "outletIds": [
     "donga",
@@ -8911,15 +7753,24 @@
     "kmib"
    ],
    "relatedOutletIds": [
-    "tvchosun",
-    "sbs",
+    "segye",
     "yonhaptv",
-    "chosun",
-    "hani",
     "mbn",
-    "newsis"
+    "hani",
+    "mediatoday",
+    "newsis",
+    "sbs"
    ],
    "articles": [
+    {
+     "id": "alxl8r",
+     "outletId": "kmib",
+     "title": "“탄핵 철회론은 정치 공세” 단일대오 강조한 민주당",
+     "link": "https://www.kmib.co.kr/article/20261225500131",
+     "publishedAt": "2026-12-25T04:05:43.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
     {
      "id": "5ut3tb",
      "outletId": "kmib",
@@ -8950,54 +7801,94 @@
    ]
   },
   {
-   "id": "qgqhwg",
-   "topicId": "qgqhwg",
-   "title": "“민주주의는 그런 것이 아닙니다”",
+   "id": "1a1jbax",
+   "topicId": "1a1jbax",
+   "title": "조국 \"'曺탄핵', 한준호 임명 맞물려 반대의견 증폭…나쁜 여론 '원인' 해소해야\"",
    "keywords": [
-    "민주주의",
-    "그런",
-    "아닙니다",
-    "것이"
+    "여론",
+    "한준호",
+    "임명",
+    "증폭"
    ],
-   "firstAt": "2026-12-23T19:30:00.000Z",
-   "lastAt": "2026-12-25T08:49:00.000Z",
+   "firstAt": "2026-12-25T01:31:50.000Z",
+   "lastAt": "2026-12-25T15:37:00.000Z",
    "outletIds": [
+    "chosun",
     "donga",
-    "mbn",
-    "hankyung"
+    "newsis"
    ],
    "relatedOutletIds": [
-    "ohmynews",
-    "chosun",
-    "khan",
-    "newsis"
+    "hankyung",
+    "kmib"
    ],
    "articles": [
     {
-     "id": "o5tr5f",
+     "id": "62j17c",
+     "outletId": "newsis",
+     "title": "조국 \"'曺탄핵', 한준호 임명 맞물려 반대의견 증폭…나쁜 여론 '원인' 해소해야\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003923936",
+     "publishedAt": "2026-12-25T01:31:50.000Z",
+     "seenAt": "2026-12-25T02:30:22.604Z",
+     "source": "rss"
+    },
+    {
+     "id": "wh9f0",
      "outletId": "donga",
-     "title": "“민주주의는 그런 것이 아닙니다”",
-     "link": "https://www.donga.com/news/Society/article/all/20261224/135259351/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
+     "title": "조국 “한준호 임명 탓에 ‘反탄핵’ 여론 증폭…9월에 했어야”",
+     "link": "https://www.donga.com/news/Politics/article/all/20261225/135266346/1",
+     "publishedAt": "2026-12-25T05:30:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "1hdyryr",
+     "outletId": "chosun",
+     "title": "‘탄핵 역풍’ 탈출구 찾는 민주당… “여론 악화 진짜 원인은 한준호”",
+     "link": "https://www.chosun.com/politics/assembly/2026/12/26/Q773UQ6WQNAMFNKFW2TDTVPLGY/",
+     "publishedAt": "2026-12-25T15:37:00.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "162lgzk",
+   "topicId": "162lgzk",
+   "title": "\"민주주의가 당신들 것입니까?\"…586 운동권에 민주주의 되물은 대학생들[뉴스와이드]",
+   "keywords": [
+    "민주주의",
+    "민주주"
+   ],
+   "firstAt": "2026-12-24T01:26:40.000Z",
+   "lastAt": "2026-12-25T08:49:00.000Z",
+   "outletIds": [
+    "mbn",
+    "newsis",
+    "ohmynews"
+   ],
+   "relatedOutletIds": [
+    "sbs",
+    "chosun",
+    "donga",
+    "jtbc"
+   ],
+   "articles": [
+    {
+     "id": "h2qte2",
+     "outletId": "newsis",
+     "title": "국힘, 대학생 '曺탄핵 규탄'에 \"민주주의 희망\"…당내선 쇄신 공방",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922596",
+     "publishedAt": "2026-12-24T01:26:40.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "rm7wl1",
-     "outletId": "hankyung",
-     "title": "금태섭, 與 지지층에 \"민주주의, 당신들만 만든 게 아니다\"",
-     "link": "https://www.hankyung.com/article/202612249648H",
-     "publishedAt": "2026-12-23T23:56:56.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1a20mqc",
-     "outletId": "mbn",
-     "title": "\"민주주의는 그런 것이 아닙니다\"…전국 32개 大 총학 '대법원장 탄핵 규탄' 공동 시국선언 [아침&매일경제]",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238062",
-     "publishedAt": "2026-12-24T00:56:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "17elde0",
+     "outletId": "ohmynews",
+     "title": "민주주의의 수혜자에서 수호자가 되고 싶은 세대의 외침",
+     "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297173",
+     "publishedAt": "2026-12-24T08:24:27.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
@@ -9069,6 +7960,60 @@
    ]
   },
   {
+   "id": "u7bnx6",
+   "topicId": "u7bnx6",
+   "title": "與 탄핵소추단, 청년들과 만난다…\"29일 수원에서 만날 것\"",
+   "keywords": [
+    "만날",
+    "29일",
+    "만난다",
+    "수원"
+   ],
+   "firstAt": "2026-12-25T05:38:33.000Z",
+   "lastAt": "2026-12-25T08:08:08.000Z",
+   "outletIds": [
+    "chosun",
+    "newsis",
+    "tvchosun"
+   ],
+   "relatedOutletIds": [
+    "yonhaptv",
+    "yna",
+    "sbs",
+    "hankyung",
+    "mbc"
+   ],
+   "articles": [
+    {
+     "id": "9cmjo7",
+     "outletId": "chosun",
+     "title": "與 탄핵소추단, 직접 청년과 만난다...“29일 수원서 만날 것”",
+     "link": "https://www.chosun.com/politics/assembly/2026/12/25/CQMXBYDINJE5VJE5DDHSD76Z7Y/",
+     "publishedAt": "2026-12-25T05:38:33.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "77ojmx",
+     "outletId": "newsis",
+     "title": "與 탄핵소추단, 청년들과 만난다…\"29일 수원에서 만날 것\"",
+     "link": "https://www.newsis.com/view/NISX20261225_0003924035",
+     "publishedAt": "2026-12-25T06:52:36.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    },
+    {
+     "id": "b81ykm",
+     "outletId": "tvchosun",
+     "title": "與 탄핵소추단 \"29일 수원에서 청년들 만날 계획\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/25/2026122590092.html",
+     "publishedAt": "2026-12-25T08:08:08.000Z",
+     "seenAt": "2026-12-25T17:12:43.974Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
    "id": "djoia6",
    "topicId": "djoia6",
    "title": "조희대 탄핵 정국에 신경전 고조… 일몰법안 처리 안갯속",
@@ -9119,290 +8064,158 @@
    ]
   },
   {
-   "id": "rdolny",
-   "topicId": "1njwf75",
-   "title": "김어준, '조희대 탄핵 규탄' 대학생들에 \"이렇게까지 무지한가\"",
+   "id": "acp6zc",
+   "topicId": "u7bnx6",
+   "title": "與 \"오는 29일 본회의 개최…국힘, 민생법안 등 처리 협조해야\"",
    "keywords": [
-    "김어준",
-    "대학생들",
-    "조희대",
-    "규탄"
+    "29일",
+    "민생법안",
+    "국힘",
+    "필버"
    ],
-   "firstAt": "2026-12-23T23:41:50.000Z",
-   "lastAt": "2026-12-25T07:40:00.000Z",
+   "firstAt": "2026-12-24T01:48:43.000Z",
+   "lastAt": "2026-12-25T07:44:06.000Z",
    "outletIds": [
-    "kmib",
-    "tvchosun",
-    "newsis"
+    "newsis",
+    "yonhaptv",
+    "yna"
    ],
    "relatedOutletIds": [
     "chosun",
-    "khan",
-    "jtbc"
+    "tvchosun",
+    "sbs",
+    "kmib",
+    "mbc",
+    "segye"
    ],
    "articles": [
     {
-     "id": "y8psw2",
-     "outletId": "tvchosun",
-     "title": "김민석 \"탄핵 대상은 조희대 개인\"…김어준 \"대학생 논리에 핵심 빠져\"",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490047.html",
-     "publishedAt": "2026-12-23T23:41:50.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "d4m1ks",
-     "outletId": "kmib",
-     "title": "김어준, 대학생 향해 “시위의 이유에 동의가 안 된다”",
-     "link": "https://www.kmib.co.kr/article/20261224500221",
-     "publishedAt": "2026-12-24T01:22:19.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "xlz69r",
+     "id": "s7t8nj",
      "outletId": "newsis",
-     "title": "김어준 \"조희대 탄핵 규탄 집회에 조희대는 없어…깃발부터 잘못 들어\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922955",
-     "publishedAt": "2026-12-24T05:00:00.000Z",
+     "title": "與 \"오는 29일 본회의 개최…국힘, 민생법안 등 처리 협조해야\"",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922685",
+     "publishedAt": "2026-12-24T01:48:43.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "scry40",
+     "outletId": "yna",
+     "title": "與, 29일 일몰법 일괄처리 추진…'전면 필버' 국힘, 대응수위 주목",
+     "link": "https://www.yna.co.kr/view/AKR20261224078800001",
+     "publishedAt": "2026-12-24T03:06:41.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "b6hx8b",
-     "outletId": "kmib",
-     "title": "김어준 “대학생들, 말도 안 되는 소리에 자기들끼리 박수 쳐”",
-     "link": "https://www.kmib.co.kr/article/20261225500153",
-     "publishedAt": "2026-12-25T04:46:20.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "bdlqjh",
-     "outletId": "newsis",
-     "title": "김어준, '조희대 탄핵 규탄' 대학생들에 \"이렇게까지 무지한가\"",
-     "link": "https://www.newsis.com/view/NISX20261225_0003924026",
-     "publishedAt": "2026-12-25T07:40:00.000Z",
+     "id": "ewh1lk",
+     "outletId": "yonhaptv",
+     "title": "민주 \"국힘, 필버 철회하고 29일 본회의서 민생법안 표결 나서야\"",
+     "link": "https://www.yonhapnewstv.co.kr/news/AKR20261225164404Q4Y",
+     "publishedAt": "2026-12-25T07:44:06.000Z",
      "seenAt": "2026-12-25T17:12:43.974Z",
      "source": "rss"
     }
    ]
   },
   {
-   "id": "rahrzc",
-   "topicId": "rahrzc",
-   "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
+   "id": "mln46g",
+   "topicId": "mln46g",
+   "title": "한은 노조 이전 반발 민주 \"한국은행, '서울은행' 아냐…기득권 지키려는 태도\"",
    "keywords": [
-    "헌정질서",
-    "권한엔",
-    "돌아보게",
-    "국힘은"
+    "한국은행"
    ],
-   "firstAt": "2026-12-23T19:30:00.000Z",
-   "lastAt": "2026-12-25T04:20:00.000Z",
+   "firstAt": "2026-12-24T02:11:00.000Z",
+   "lastAt": "2026-12-24T12:29:57.000Z",
    "outletIds": [
-    "donga",
-    "sbs",
-    "yna"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "88g564",
-     "outletId": "donga",
-     "title": "통제 따르며 “헌정질서 수호” 국회로 행진… 시민들도 함께해",
-     "link": "https://www.donga.com/news/Society/article/all/20261224/135259332/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "157ss8x",
-     "outletId": "yna",
-     "title": "與, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
-     "link": "https://www.yna.co.kr/view/AKR20261225028100001",
-     "publishedAt": "2026-12-25T02:29:18.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    },
-    {
-     "id": "y0qz4x",
-     "outletId": "sbs",
-     "title": "민주당, 성탄절에 \"권한엔 큰 책임\"…국힘은 \"헌정질서 돌아보게 돼\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909692",
-     "publishedAt": "2026-12-25T04:20:00.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "byg1ix",
-   "topicId": "byg1ix",
-   "title": "與, '조희대 탄핵' 단일대오 강조…'철회' 주장 나오자 내부 입단속·소통 강화",
-   "keywords": [
-    "단일대오",
-    "입단속",
-    "강화",
-    "철회론"
-   ],
-   "firstAt": "2026-12-23T20:00:00.000Z",
-   "lastAt": "2026-12-25T04:05:43.000Z",
-   "outletIds": [
-    "kmib",
-    "newsis",
-    "mbn"
+    "jtbc",
+    "mbn",
+    "newsis"
    ],
    "relatedOutletIds": [
-    "donga",
-    "hankyung",
-    "sbs",
+    "hani",
+    "mbc",
+    "mediatoday",
     "segye",
     "tvchosun",
     "yonhaptv"
    ],
    "articles": [
     {
-     "id": "17dyk48",
-     "outletId": "newsis",
-     "title": "與, '조희대 탄핵' 단일대오 강조…'철회' 주장 나오자 내부 입단속·소통 강화",
-     "link": "https://www.newsis.com/view/NISX20261223_0003921987",
-     "publishedAt": "2026-12-23T20:00:00.000Z",
+     "id": "aszc50",
+     "outletId": "mbn",
+     "title": "한은 노조 이전 반발 민주 \"한국은행, '서울은행' 아냐…기득권 지키려는 태도\"",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238093",
+     "publishedAt": "2026-12-24T02:11:00.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "xvuexm",
-     "outletId": "mbn",
-     "title": "'탄핵 철회론'에 오히려 입단속 강화…\"그냥 민주당 싫어서\" 발언도",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238208",
-     "publishedAt": "2026-12-24T09:02:00.000Z",
+     "id": "1xhgn4u",
+     "outletId": "newsis",
+     "title": "\"세종 가면 돈이 휴지조각 되나?\"…한국은행 지방이전 반발에 누리꾼들 '시끌'",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923065",
+     "publishedAt": "2026-12-24T05:41:57.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "alxl8r",
-     "outletId": "kmib",
-     "title": "“탄핵 철회론은 정치 공세” 단일대오 강조한 민주당",
-     "link": "https://www.kmib.co.kr/article/20261225500131",
-     "publishedAt": "2026-12-25T04:05:43.000Z",
-     "seenAt": "2026-12-25T17:12:43.974Z",
+     "id": "1s4o7dl",
+     "outletId": "jtbc",
+     "title": "[앵커 한마디] 한국은행에 어울립니까",
+     "link": "https://news.jtbc.co.kr/article/NB12334706",
+     "publishedAt": "2026-12-24T12:29:57.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     }
    ]
   },
   {
-   "id": "1kqwkpz",
-   "topicId": "1kqwkpz",
-   "title": "국힘 “李대통령, 청년 앞에선 왜 묵비권인가”",
+   "id": "10wms84",
+   "topicId": "10wms84",
+   "title": "李대통령, 대미 현안 회의 주재…'트럼프 압박' 대응 논의",
    "keywords": [
-    "앞에선",
-    "묵비권인",
-    "청년",
-    "국힘"
+    "현안",
+    "회의",
+    "주재",
+    "대응"
    ],
-   "firstAt": "2026-12-23T23:56:00.000Z",
-   "lastAt": "2026-12-24T13:16:38.000Z",
+   "firstAt": "2026-12-24T08:39:44.000Z",
+   "lastAt": "2026-12-24T11:05:02.000Z",
    "outletIds": [
-    "donga",
-    "newsis",
-    "segye"
+    "hankyung",
+    "segye",
+    "yna"
    ],
    "relatedOutletIds": [
-    "chosun",
-    "khan"
+    "newsis",
+    "yonhaptv"
    ],
    "articles": [
     {
-     "id": "1j1u5nc",
-     "outletId": "donga",
-     "title": "국힘 “李대통령, 청년 앞에선 왜 묵비권인가”",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135260011/1",
-     "publishedAt": "2026-12-23T23:56:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
+     "id": "1ctl3he",
+     "outletId": "hankyung",
+     "title": "李, 극비 對美 현안회의…'마러라고 청구서' 대응 논의",
+     "link": "https://www.hankyung.com/article/2026122413271",
+     "publishedAt": "2026-12-24T08:39:44.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "mjedle",
+     "id": "1frr9y1",
+     "outletId": "yna",
+     "title": "李대통령, 대미 현안 회의 주재…'트럼프 압박' 대응 논의",
+     "link": "https://www.yna.co.kr/view/AKR20261224163600001",
+     "publishedAt": "2026-12-24T10:01:37.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "17363k4",
      "outletId": "segye",
-     "title": "밖에선 조희대 탄핵 저지, 안에선 ‘지도부 사퇴’…배현진 승소에 국민의힘 내홍",
-     "link": "https://www.segye.com/newsView/20261224511982",
-     "publishedAt": "2026-12-24T06:48:53.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1mp3863",
-     "outletId": "newsis",
-     "title": "국힘 \"이 대통령, 청년 앞에선 왜 묵비권인가…대법원장 탄핵 입장 밝혀야\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003923808",
-     "publishedAt": "2026-12-24T13:16:38.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "1kpfe8r",
-   "topicId": "1kpfe8r",
-   "title": "'외유성 출장 의혹' 노태악 전 선관위원장, 피의자 조사 출석",
-   "keywords": [
-    "외유성",
-    "출장",
-    "노태악",
-    "선관위원장"
-   ],
-   "firstAt": "2026-12-23T19:30:00.000Z",
-   "lastAt": "2026-12-24T11:38:17.000Z",
-   "outletIds": [
-    "donga",
-    "yna",
-    "mbn"
-   ],
-   "relatedOutletIds": [],
-   "articles": [
-    {
-     "id": "1il3a5w",
-     "outletId": "donga",
-     "title": "특검, 외유성 출장 의혹 노태악 오늘 첫 소환",
-     "link": "https://www.donga.com/news/Society/article/all/20261223/135258822/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "dxmesb",
-     "outletId": "yna",
-     "title": "'외유성 출장 의혹' 노태악 전 선관위원장, 피의자 조사 출석",
-     "link": "https://www.yna.co.kr/view/AKR20261224037900004",
-     "publishedAt": "2026-12-24T00:30:10.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "8caiut",
-     "outletId": "yna",
-     "title": "'외유성 출장 의혹' 노태악 전 선관위원장, 피의자 조사 출석(종합)",
-     "link": "https://www.yna.co.kr/view/AKR20261224037951004",
-     "publishedAt": "2026-12-24T01:06:29.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "9p0xd4",
-     "outletId": "mbn",
-     "title": "대학생 총궐기 본 김민석 \"굉장히 중한 상황\" / 전 선관위장, '피의자 신분' 특검 출석 [정오블핑]",
-     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238097",
-     "publishedAt": "2026-12-24T03:00:00.000Z",
-     "seenAt": "2026-12-24T17:11:49.471Z",
-     "source": "rss"
-    },
-    {
-     "id": "1jvq572",
-     "outletId": "yna",
-     "title": "'외유성 출장' 노태악 전 선관위원장 특검출석…11시간 조사(종합2보)",
-     "link": "https://www.yna.co.kr/view/AKR20261224037952004",
-     "publishedAt": "2026-12-24T11:38:17.000Z",
+     "title": "李대통령, 대미 현안 회의 주재…韓美회담 후속 조치 논의한 듯",
+     "link": "https://www.segye.com/newsView/20261224515012",
+     "publishedAt": "2026-12-24T11:05:02.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     }
@@ -9457,12 +8270,74 @@
    ]
   },
   {
+   "id": "lg1d9p",
+   "topicId": "lg1d9p",
+   "title": "與, 공공기관 2차 지방이전 사수에 사활⋯한은법 개정안 논의 본격 착수",
+   "keywords": [
+    "세종",
+    "개정안",
+    "한은법",
+    "발의"
+   ],
+   "firstAt": "2026-12-24T05:29:00.000Z",
+   "lastAt": "2026-12-24T07:59:27.000Z",
+   "outletIds": [
+    "donga",
+    "newsis",
+    "kmib"
+   ],
+   "relatedOutletIds": [
+    "hani",
+    "jtbc",
+    "segye",
+    "yna"
+   ],
+   "articles": [
+    {
+     "id": "10nnagi",
+     "outletId": "donga",
+     "title": "한은법 개정 놓고…與 “세종 이전” 野 “대상 제외” 상반된 발의",
+     "link": "https://www.donga.com/news/Politics/article/all/20261224/135261270/1",
+     "publishedAt": "2026-12-24T05:29:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "n0w6k9",
+     "outletId": "kmib",
+     "title": "與, 공공기관 2차 지방이전 사수에 사활⋯한은법 개정안 논의 본격 착수",
+     "link": "https://www.kmib.co.kr/article/20261224501382",
+     "publishedAt": "2026-12-24T07:55:10.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "1h3s0w4",
+     "outletId": "newsis",
+     "title": "한국은행 세종 이전 입법 본격화…강준현, 개정안 대표 발의",
+     "link": "https://www.newsis.com/view/NISX20261224_0003923557",
+     "publishedAt": "2026-12-24T07:59:27.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    },
+    {
+     "id": "fdd3a9",
+     "outletId": "kmib",
+     "title": "與, ‘한은 세종 이전’ 법개정 착수⋯ “정부안 사수”",
+     "link": "https://www.kmib.co.kr/article/20261224501801",
+     "publishedAt": null,
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
    "id": "1j5qoj0",
-   "topicId": "16lxl60",
+   "topicId": "1j5qoj0",
    "title": "당정, 28일 청년연석회의 개최…최고위 대신 청년 일자리 논의",
    "keywords": [
-    "일자리",
     "28일",
+    "일자리",
     "대신",
     "연석회"
    ],
@@ -9474,8 +8349,7 @@
     "yna"
    ],
    "relatedOutletIds": [
-    "ohmynews",
-    "sbs"
+    "ohmynews"
    ],
    "articles": [
     {
@@ -9508,60 +8382,102 @@
    ]
   },
   {
-   "id": "1ca5q8i",
-   "topicId": "1ca5q8i",
-   "title": "與, 공공기관 2차 지방이전 사수에 사활⋯한은법 개정안 논의 본격 착수",
+   "id": "1vbjz57",
+   "topicId": "1vbjz57",
+   "title": "개혁신당, '曺파면저지' 1호 당론…\"전남대, 마지막 기회준것\"",
    "keywords": [
-    "한은법",
-    "착수",
-    "개정",
-    "세종"
+    "개혁신당",
+    "1호",
+    "당론",
+    "마지막"
    ],
-   "firstAt": "2026-12-24T01:18:32.000Z",
-   "lastAt": "2026-12-24T07:55:10.000Z",
+   "firstAt": "2026-12-24T01:46:26.000Z",
+   "lastAt": "2026-12-24T07:58:00.000Z",
    "outletIds": [
-    "donga",
-    "kmib",
-    "newsis"
+    "sbs",
+    "yna",
+    "tvchosun"
    ],
    "relatedOutletIds": [
-    "hani",
-    "segye",
-    "yna"
+    "hani"
    ],
    "articles": [
     {
-     "id": "1gbfhzi",
-     "outletId": "newsis",
-     "title": "한병도 \"한은법 개정 착수…국힘, 법안 신속처리 협력해야\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922581",
-     "publishedAt": "2026-12-24T01:18:32.000Z",
+     "id": "1u0yct5",
+     "outletId": "yna",
+     "title": "개혁신당, '曺파면저지' 1호 당론…\"전남대, 마지막 기회준것\"",
+     "link": "https://www.yna.co.kr/view/AKR20261224061300001",
+     "publishedAt": "2026-12-24T01:46:26.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "10nnagi",
-     "outletId": "donga",
-     "title": "한은법 개정 놓고…與 “세종 이전” 野 “대상 제외” 상반된 발의",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135261270/1",
-     "publishedAt": "2026-12-24T05:29:00.000Z",
+     "id": "ket45t",
+     "outletId": "tvchosun",
+     "title": "개혁신당, '曺파면저지' 1호 당론…천하람 \"전남대, 與에 마지막 기회\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490130.html",
+     "publishedAt": "2026-12-24T03:41:18.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "n0w6k9",
-     "outletId": "kmib",
-     "title": "與, 공공기관 2차 지방이전 사수에 사활⋯한은법 개정안 논의 본격 착수",
-     "link": "https://www.kmib.co.kr/article/20261224501382",
-     "publishedAt": "2026-12-24T07:55:10.000Z",
+     "id": "178uvx1",
+     "outletId": "sbs",
+     "title": "개혁신당, '조희대 파면 저지' 1호 당론…\"전남대, 마지막 기회준 것\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908967",
+     "publishedAt": "2026-12-24T07:58:00.000Z",
+     "seenAt": "2026-12-24T17:11:49.471Z",
+     "source": "rss"
+    }
+   ]
+  },
+  {
+   "id": "lm23sp",
+   "topicId": "12bqvdo",
+   "title": "대학생 총궐기에도 침묵 이어간 대통령",
+   "keywords": [
+    "총궐기에",
+    "대학생"
+   ],
+   "firstAt": "2026-12-24T01:30:07.000Z",
+   "lastAt": "2026-12-24T07:47:00.000Z",
+   "outletIds": [
+    "kmib",
+    "mbn",
+    "yonhaptv"
+   ],
+   "relatedOutletIds": [
+    "jtbc",
+    "newsis",
+    "sbs",
+    "yna",
+    "chosun",
+    "tvchosun"
+   ],
+   "articles": [
+    {
+     "id": "584xgv",
+     "outletId": "yonhaptv",
+     "title": "[뉴스포커스] 대학생 총궐기, 충돌 없이 마무리…여야 내홍 격화",
+     "link": "https://www.yonhapnewstv.co.kr/news/MYH20261224103005XLL",
+     "publishedAt": "2026-12-24T01:30:07.000Z",
+     "seenAt": "2026-12-24T02:32:38.008Z",
+     "source": "rss"
+    },
+    {
+     "id": "12pubrc",
+     "outletId": "mbn",
+     "title": "\"국면 바뀔 것\" \"조희대는 빌미\"…민주, 총궐기에도 '철회 불가'",
+     "link": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5238163",
+     "publishedAt": "2026-12-24T07:47:00.000Z",
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
     },
     {
-     "id": "fdd3a9",
+     "id": "4au3u1",
      "outletId": "kmib",
-     "title": "與, ‘한은 세종 이전’ 법개정 착수⋯ “정부안 사수”",
-     "link": "https://www.kmib.co.kr/article/20261224501801",
+     "title": "대학생 총궐기에도 침묵 이어간 대통령",
+     "link": "https://www.kmib.co.kr/article/20261224501719",
      "publishedAt": null,
      "seenAt": "2026-12-24T17:11:49.471Z",
      "source": "rss"
@@ -9570,7 +8486,7 @@
   },
   {
    "id": "16irbyk",
-   "topicId": "rejhv0",
+   "topicId": "16irbyk",
    "title": "탄핵소추단 \"전·현직 대법관 출석이 모욕적? 사법행정권 남용 재판 당시 이미 출석\"",
    "keywords": [
     "탄핵소추단",
@@ -9587,16 +8503,11 @@
    ],
    "relatedOutletIds": [
     "chosun",
-    "segye",
-    "mbn",
-    "jtbc",
-    "yonhaptv",
-    "mbc",
-    "hani",
     "donga",
     "hankyung",
-    "tvchosun",
-    "khan"
+    "mbc",
+    "segye",
+    "tvchosun"
    ],
    "articles": [
     {
@@ -9644,8 +8555,8 @@
    "keywords": [
     "피켓시위",
     "194km",
-    "여론전",
-    "서울"
+    "서울",
+    "여론전"
    ],
    "firstAt": "2026-12-24T01:34:32.000Z",
    "lastAt": "2026-12-24T06:59:38.000Z",
@@ -9654,9 +8565,7 @@
     "sbs",
     "yna"
    ],
-   "relatedOutletIds": [
-    "hankyung"
-   ],
+   "relatedOutletIds": [],
    "articles": [
     {
      "id": "12bisw3",
@@ -9698,7 +8607,7 @@
   },
   {
    "id": "1g0yprv",
-   "topicId": "v94lcm",
+   "topicId": "1g0yprv",
    "title": "국힘, 전남대 탄핵규탄 결의에 \"정치가 넘지 못한 지역 벽 넘어\"",
    "keywords": [
     "넘지",
@@ -9714,10 +8623,8 @@
     "sbs"
    ],
    "relatedOutletIds": [
-    "jtbc",
-    "tvchosun",
-    "kmib",
-    "newsis"
+    "newsis",
+    "tvchosun"
    ],
    "articles": [
     {
@@ -9808,7 +8715,7 @@
   },
   {
    "id": "12bqvdo",
-   "topicId": "1p12jz9",
+   "topicId": "12bqvdo",
    "title": "대학생 총궐기에 \"쓴소리 겸허히\"…\"독재 둑 터져\"",
    "keywords": [
     "쓴소리",
@@ -9877,9 +8784,7 @@
     "newsis",
     "yna"
    ],
-   "relatedOutletIds": [
-    "khan"
-   ],
+   "relatedOutletIds": [],
    "articles": [
     {
      "id": "i0joia",
@@ -9911,151 +8816,48 @@
    ]
   },
   {
-   "id": "1bev8hi",
-   "topicId": "1bev8hi",
-   "title": "홍익표, '이산가족 상봉에 역할' 스틸 미국 대사에 \"깊이 공감\"",
+   "id": "ntxztv",
+   "topicId": "ntxztv",
+   "title": "북한 \"일본, 악의 제국 미국 업고 재침 발판…실천적 대응조치 강구\"",
    "keywords": [
-    "이산가족",
-    "홍익표",
-    "상봉에",
-    "역할"
+    "일본",
+    "실천적",
+    "대응조치",
+    "강구"
    ],
-   "firstAt": "2026-12-24T01:04:26.000Z",
-   "lastAt": "2026-12-24T02:11:00.000Z",
+   "firstAt": "2026-12-24T01:49:40.000Z",
+   "lastAt": "2026-12-24T02:28:33.000Z",
    "outletIds": [
     "newsis",
     "sbs",
-    "yna"
+    "tvchosun"
    ],
    "relatedOutletIds": [],
    "articles": [
     {
-     "id": "132skl1",
-     "outletId": "yna",
-     "title": "홍익표, '이산가족 상봉에 역할' 스틸 美대사에 \"깊이 공감\"",
-     "link": "https://www.yna.co.kr/view/AKR20261224050300504",
-     "publishedAt": "2026-12-24T01:04:26.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "1qstiiv",
+     "id": "vv3sdb",
      "outletId": "newsis",
-     "title": "홍익표 \"통일부 장관으로서 이산가족 상봉 기회 만드는 데 최선\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922735",
-     "publishedAt": "2026-12-24T02:02:08.000Z",
+     "title": "북 \"日 군사적 준동, 심각한 도전…실천적 대응조치 강구\"(종합)",
+     "link": "https://www.newsis.com/view/NISX20261224_0003922678",
+     "publishedAt": "2026-12-24T01:49:40.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     },
     {
-     "id": "705tyx",
+     "id": "5m4o03",
      "outletId": "sbs",
-     "title": "홍익표, '이산가족 상봉에 역할' 스틸 미국 대사에 \"깊이 공감\"",
-     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908264",
-     "publishedAt": "2026-12-24T02:11:00.000Z",
+     "title": "북한 \"일본, 악의 제국 미국 업고 재침 발판…실천적 대응조치 강구\"",
+     "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008908275",
+     "publishedAt": "2026-12-24T02:18:00.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "v94lcm",
-   "topicId": "v94lcm",
-   "title": "\"'인연 끊고 싶냐' 아버지 전화왔지만\" 전남대도 \"탄핵 규탄\" 91% 찬성",
-   "keywords": [
-    "아버지",
-    "인연",
-    "91",
-    "끊고"
-   ],
-   "firstAt": "2026-12-23T16:13:04.000Z",
-   "lastAt": "2026-12-24T01:02:35.000Z",
-   "outletIds": [
-    "jtbc",
-    "tvchosun",
-    "kmib"
-   ],
-   "relatedOutletIds": [
-    "mbn",
-    "yna",
-    "sbs"
-   ],
-   "articles": [
-    {
-     "id": "rilxfb",
-     "outletId": "kmib",
-     "title": "“아버지가 인연 끊자더라” 발언에도 전남대, ‘탄핵규탄’ 91%",
-     "link": "https://www.kmib.co.kr/article/20261224500017",
-     "publishedAt": "2026-12-23T16:13:04.000Z",
-     "seenAt": "2026-12-23T17:12:03.842Z",
      "source": "rss"
     },
     {
-     "id": "16v5v8d",
+     "id": "1wlak8v",
      "outletId": "tvchosun",
-     "title": "\"'인연 끊고 싶냐' 아버지 전화왔지만\" 전남대도 \"탄핵 규탄\" 91% 찬성",
-     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490008.html",
-     "publishedAt": "2026-12-23T21:22:56.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "11jjkit",
-     "outletId": "jtbc",
-     "title": "\"인연 끊고 싶냐 아버지 전화 받아\", \"5.18 정신도 극우 취급 할거냐\"…전남대도 '탄핵 규탄' 91%",
-     "link": "https://news.jtbc.co.kr/article/NB12334618",
-     "publishedAt": "2026-12-24T01:02:35.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    }
-   ]
-  },
-  {
-   "id": "11wndwt",
-   "topicId": "11wndwt",
-   "title": "편가르는 정치에 거리 둔 대학생들…국회 앞 '공존'을 말하다",
-   "keywords": [
-    "거리",
-    "정치에",
-    "대학생들"
-   ],
-   "firstAt": "2026-12-23T15:52:27.000Z",
-   "lastAt": "2026-12-24T00:00:00.000Z",
-   "outletIds": [
-    "donga",
-    "yna",
-    "newsis"
-   ],
-   "relatedOutletIds": [
-    "chosun",
-    "hankyung",
-    "mbn"
-   ],
-   "articles": [
-    {
-     "id": "s8fpyb",
-     "outletId": "yna",
-     "title": "편가르는 정치에 거리 둔 대학생들…국회 앞 '공존'을 말하다",
-     "link": "https://www.yna.co.kr/view/AKR20261223186500004",
-     "publishedAt": "2026-12-23T15:52:27.000Z",
-     "seenAt": "2026-12-23T17:12:03.842Z",
-     "source": "rss"
-    },
-    {
-     "id": "12klyj1",
-     "outletId": "donga",
-     "title": "거리 행진 대학생들, “정치권 만날 뜻 없다”… 與-국힘에 모두 ‘거리’",
-     "link": "https://www.donga.com/news/Politics/article/all/20261224/135259158/2",
-     "publishedAt": "2026-12-23T19:30:00.000Z",
-     "seenAt": "2026-12-24T02:32:38.008Z",
-     "source": "rss"
-    },
-    {
-     "id": "8d4h1u",
-     "outletId": "newsis",
-     "title": "진중권 \"거리 나선 대학생들, 86세대·낡은 정치에 '레드카드'\"",
-     "link": "https://www.newsis.com/view/NISX20261224_0003922282",
-     "publishedAt": "2026-12-24T00:00:00.000Z",
+     "title": "北 \"日, 악의 제국 美 등에 업고 재침 발판…신군국주의 분쇄하겠다\"",
+     "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/24/2026122490121.html",
+     "publishedAt": "2026-12-24T02:28:33.000Z",
      "seenAt": "2026-12-24T02:32:38.008Z",
      "source": "rss"
     }
